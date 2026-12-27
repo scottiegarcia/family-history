@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+
+<html lang="en" data-research-default="0" data-family="Garcia">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Rarick — Garcia Family History</title>
+  
+  <link rel="icon" type="image/png" href="/family-history/favicon/favicon-96x96.png?v=1798386257" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/family-history/favicon/favicon.svg?v=1798386257">
+  <link rel="shortcut icon" href="/family-history/favicon/favicon.ico?v=1798386257">
+  <link rel="apple-touch-icon" sizes="180x180" href="/family-history/favicon/apple-touch-icon.png?v=1798386257">
+  
+  <meta name="apple-mobile-web-app-title" content="Genealogy">
+  <link rel="manifest" href="/family-history/favicon/site.webmanifest">
+  <link rel="stylesheet" href="/family-history/static/style.css?v=1798386257">
+  
+  <style>:root { --bg: #f6f1e9; --surface: color-mix(in srgb, #f6f1e9 95%, #2b211b); --highlight: color-mix(in srgb, #f6f1e9 90%, #2b211b); --border: #e4d9cb; --text: #2b211b; --text-muted: #75685e; --extlink: #75685e; --accent: #2b211b; --link: #2b211b; --link-hover: #2b211b; --link-underline: color-mix(in srgb, #2b211b 32%, transparent); --link-seen: color-mix(in srgb, #75685e 88%, #f6f1e9); --link-seen-underline: color-mix(in srgb, #75685e 30%, transparent); --ornament: #b0884f; }
+[data-theme="dark"] { --bg: #1b1613; --surface: color-mix(in srgb, #1b1613 95%, #efe6dc); --highlight: color-mix(in srgb, #1b1613 90%, #efe6dc); --border: #3a312a; --text: #efe6dc; --text-muted: #ad9f92; --extlink: #ad9f92; --accent: #efe6dc; --link: #efe6dc; --link-hover: #efe6dc; --link-underline: color-mix(in srgb, #efe6dc 32%, transparent); --link-seen: color-mix(in srgb, #ad9f92 88%, #1b1613); --link-seen-underline: color-mix(in srgb, #ad9f92 30%, transparent); --ornament: #c49a5e; }</style>
+  
+  <script src="/family-history/static/settings.js?v=1798386257"></script>
+  <script src="/family-history/static/multi-filter.js?v=1798386257"></script>
+  <script src="/family-history/static/tree-filter.js?v=1798386257"></script>
+  <script src="/family-history/static/lens.js?v=1798386257"></script>
+  <script src="/family-history/static/focal-filter.js?v=1798386257"></script>
+  <script src="/family-history/static/search.js?v=1798386257"></script>
+  <script src="/family-history/static/ec.js?v=1798386257"></script>
+  <script src="/family-history/static/seen.js?v=1798386257"></script>
+  <script src="/family-history/static/tree-fold.js?v=1798386257"></script>
+  <script src="/family-history/static/mark-read.js?v=1798386257"></script>
+  <script src="/family-history/static/media.js?v=1798386257"></script>
+  <script src="/family-history/static/lightbox.js?v=1798386257"></script>
+  <script src="/family-history/static/vitals.js?v=1798386257"></script>
+  <script src="/family-history/static/panel.js?v=1798386257"></script>
+  <script src="/family-history/static/welcome.js?v=1798386257"></script>
+  
+  <link rel="stylesheet" href="/family-history/ext/research-ring/research.css?v=1798386257">
+  <script>
+    // The sub-path the site is served under ("" at a domain root). Scripts that
+    // build URLs must prefix it; see config.BASE_PATH.
+    window.BASE_PATH = "/family-history";
+    window.sitePath = function (p) { return (window.BASE_PATH || '') + p; };
+
+    // Apply the saved theme (or the OS preference on first visit) before paint to
+    // avoid a flash of the wrong theme.
+    try {
+      var t = localStorage.getItem('theme');
+      if (t !== 'dark' && t !== 'light') {
+        t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-left">
+    
+    
+    <a href="/family-history/" class="topbar-name"><span class="topbar-brand" data-family-brand>Garcia Family</span></a>
+  </div>
+  
+  
+  <nav class="topbar-center" id="topbar-nav" aria-label="Tree navigation">
+    <button type="button" class="nav-menu-btn" id="nav-menu-btn" aria-controls="nav-menu-links" aria-expanded="false" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+    <div class="nav-menu-links" id="nav-menu-links">
+      <a href="/family-history/" class="topbar-btn ">Tree</a>
+
+      <div class="nav-group">
+        <a href="/family-history/explore" class="topbar-btn nav-parent ">Explore
+<svg class="dd-caret" aria-hidden="true" viewBox="0 0 10 6"><path d="M1.5 1.25 5 4.75 8.5 1.25"/></svg></a>
+        <div class="nav-dropdown">
+          <a href="/family-history/generations" class="">Generations</a>
+          <a href="/family-history/attributes" class="">Attributes</a>
+          <a href="/family-history/names" class="">Names</a>
+          <a href="/family-history/calendar" class="">Days</a>
+          <a href="/family-history/timeline" class="">Timeline</a>
+          <a href="/family-history/lifespans" class="">Lifespans</a>
+          <a href="/family-history/regions" class="">Regions</a>
+        </div>
+      </div>
+
+      <div class="nav-group">
+        <a href="/family-history/library" class="topbar-btn nav-parent ">Library
+<svg class="dd-caret" aria-hidden="true" viewBox="0 0 10 6"><path d="M1.5 1.25 5 4.75 8.5 1.25"/></svg></a>
+        <div class="nav-dropdown">
+          <a href="/family-history/sources" class="">Sources</a>
+          <a href="/family-history/context" class="">Context</a>
+          <a href="/family-history/questions" class="">Open questions</a>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+  <div class="topbar-right">
+    
+<style>
+  body {
+    --branch-Garcia: #c68196; --branch-Fallon: #ae9654; --branch-Moyer: #51ab9a; --branch-Hudkins: #8296d0; 
+  }
+  [data-theme="dark"] body {
+    --branch-Garcia: #a86c7e; --branch-Fallon: #937e45; --branch-Moyer: #429082; --branch-Hudkins: #6d7eb1; 
+  }
+  
+  .lens-menu .fname-swatch[data-branch="Garcia"],
+  .lens-bar .fname-swatch[data-branch="Garcia"] { background: var(--branch-Garcia); }
+  
+  .lens-menu .fname-swatch[data-branch="Fallon"],
+  .lens-bar .fname-swatch[data-branch="Fallon"] { background: var(--branch-Fallon); }
+  
+  .lens-menu .fname-swatch[data-branch="Moyer"],
+  .lens-bar .fname-swatch[data-branch="Moyer"] { background: var(--branch-Moyer); }
+  
+  .lens-menu .fname-swatch[data-branch="Hudkins"],
+  .lens-bar .fname-swatch[data-branch="Hudkins"] { background: var(--branch-Hudkins); }
+  
+</style>
+
+
+<div class="lens-menu" id="lens-menu">
+  <button type="button" class="lens-btn" aria-controls="lens-panel" aria-expanded="false"
+          title="Filter who's shown across the site">
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8.5V19l-4-2v-3.5z"/></svg>
+    <span class="lens-btn-label">Filter</span>
+    <span class="lens-count" hidden></span>
+  </button>
+  <div class="lens-panel hidden" id="lens-panel" role="group" aria-label="Filter">
+    <section class="lens-section lens-focal" hidden>
+      <h4 class="lens-head">Focused on</h4>
+      <div class="lens-focal-row">
+        <span class="lens-focal-name"></span>
+        <button type="button" class="lens-focal-clear">Clear</button>
+      </div>
+      <p class="lens-note">This person and their ancestors only.</p>
+    </section>
+    
+    <section class="lens-section" id="branch-filter">
+      <h4 class="lens-head">Families</h4>
+      <div class="lens-opts">
+        
+        <label class="lens-opt branch-filter-option">
+          <input type="checkbox" value="Garcia" data-side="Garcia">
+          <span class="lens-opt-text"><span class="fname-swatch" data-branch="Garcia" aria-hidden="true"></span>Garcia</span>
+        </label>
+        
+        <label class="lens-opt branch-filter-option">
+          <input type="checkbox" value="Fallon" data-side="Garcia">
+          <span class="lens-opt-text"><span class="fname-swatch" data-branch="Fallon" aria-hidden="true"></span>Fallon</span>
+        </label>
+        
+        <label class="lens-opt branch-filter-option">
+          <input type="checkbox" value="Moyer" data-side="Moyer">
+          <span class="lens-opt-text"><span class="fname-swatch" data-branch="Moyer" aria-hidden="true"></span>Moyer</span>
+        </label>
+        
+        <label class="lens-opt branch-filter-option">
+          <input type="checkbox" value="Hudkins" data-side="Moyer">
+          <span class="lens-opt-text"><span class="fname-swatch" data-branch="Hudkins" aria-hidden="true"></span>Hudkins</span>
+        </label>
+        
+      </div>
+    </section>
+    
+    <section class="lens-section">
+      <h4 class="lens-head">Sex</h4>
+      
+<div class="lens-opts">
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="sex" value="M"><span class="lens-opt-text">Men</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="sex" value="F"><span class="lens-opt-text">Women</span></label>
+  
+</div>
+
+
+    </section>
+    
+    
+    <section class="lens-section">
+      <h4 class="lens-head">Generations back</h4>
+      
+      
+      
+      
+<div class="lens-opts lens-opts-gens">
+  
+  <label class="lens-opt" title="0 · Focal person"><input type="checkbox" data-kind="gens" value="0"><span class="lens-opt-text">0</span></label>
+  
+  <label class="lens-opt" title="1 · Parents"><input type="checkbox" data-kind="gens" value="1"><span class="lens-opt-text">1</span></label>
+  
+  <label class="lens-opt" title="2 · Grandparents"><input type="checkbox" data-kind="gens" value="2"><span class="lens-opt-text">2</span></label>
+  
+  <label class="lens-opt" title="3 · Great-grandparents"><input type="checkbox" data-kind="gens" value="3"><span class="lens-opt-text">3</span></label>
+  
+  <label class="lens-opt" title="4 · 2×great-grandparents"><input type="checkbox" data-kind="gens" value="4"><span class="lens-opt-text">4</span></label>
+  
+  <label class="lens-opt" title="5 · 3×great-grandparents"><input type="checkbox" data-kind="gens" value="5"><span class="lens-opt-text">5</span></label>
+  
+  <label class="lens-opt" title="6 · 4×great-grandparents"><input type="checkbox" data-kind="gens" value="6"><span class="lens-opt-text">6</span></label>
+  
+  <label class="lens-opt" title="7 · 5×great-grandparents"><input type="checkbox" data-kind="gens" value="7"><span class="lens-opt-text">7</span></label>
+  
+  <label class="lens-opt" title="8 · 6×great-grandparents"><input type="checkbox" data-kind="gens" value="8"><span class="lens-opt-text">8</span></label>
+  
+  <label class="lens-opt" title="9 · 7×great-grandparents"><input type="checkbox" data-kind="gens" value="9"><span class="lens-opt-text">9</span></label>
+  
+  <label class="lens-opt" title="10 · 8×great-grandparents"><input type="checkbox" data-kind="gens" value="10"><span class="lens-opt-text">10</span></label>
+  
+  <label class="lens-opt" title="Unknown"><input type="checkbox" data-kind="gens" value=""><span class="lens-opt-text">Unknown</span></label>
+  
+</div>
+<p class="lens-note">1 is parents, 2 grandparents, and so on.</p>
+
+      
+    </section>
+    
+    
+    
+    <section class="lens-section">
+      <h4 class="lens-head">Attributes</h4>
+      
+      
+      <div class="lens-sub">Wars</div>
+      
+<div class="lens-opts">
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="tags" value="rev_war"><span class="tag-badge" style="--tag-bg:#7a3430;--tag-fg:#ffdfdc;--tag-bgd:#f6c2bd;--tag-fgd:#472a27">Rev. War</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="tags" value="war_1812"><span class="tag-badge" style="--tag-bg:#79371e;--tag-fg:#ffe0d6;--tag-bgd:#f5c5b4;--tag-fgd:#472b21">War of 1812</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="tags" value="civil_war"><span class="tag-badge" style="--tag-bg:#753b07;--tag-fg:#ffe1ce;--tag-bgd:#f1c7ac;--tag-fgd:#452d1c">Civil War</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="tags" value="military"><span class="tag-badge" style="--tag-bg:#3a5713;--tag-fg:#deeecf;--tag-bgd:#c4d9b0;--tag-fgd:#2b371f">Military</span></label>
+  
+</div>
+
+
+      
+      <div class="lens-sub">Other</div>
+      
+<div class="lens-opts">
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="tags" value="local_office"><span class="tag-badge" style="--tag-bg:#00566e;--tag-fg:#c9efff;--tag-bgd:#a7daef;--tag-fgd:#163844">Local Office</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="tags" value="clergy"><span class="tag-badge" style="--tag-bg:#00537c;--tag-fg:#d2ecff;--tag-bgd:#aed7f5;--tag-fgd:#1c3648">Clergy</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="tags" value="founder"><span class="tag-badge" style="--tag-bg:#52407d;--tag-fg:#e9e3ff;--tag-bgd:#d3caf5;--tag-fgd:#342e47">Founder</span></label>
+  
+</div>
+
+
+      
+    </section>
+    
+    
+    
+    <section class="lens-section">
+      <h4 class="lens-head">Regions</h4>
+      
+      
+<div class="lens-opts">
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="Immigrants"><span class="region-badge immigrant-badge">Old World → New World</span></label>
+  
+</div>
+
+
+      
+      
+      <div class="lens-sub">USA</div>
+      
+<div class="lens-opts">
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="WA"><span class="lens-opt-text" style="--rb-bg:#eceac8;--rb-fg:#554f00;--rb-bgd:#363418;--rb-fgd:#d6d4a7">WA</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="MI"><span class="lens-opt-text" style="--rb-bg:#f1e8c7;--rb-fg:#5c4c00;--rb-bgd:#3a3316;--rb-fgd:#dcd1a5">MI</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="NY"><span class="lens-opt-text" style="--rb-bg:#f5e7c6;--rb-fg:#624900;--rb-bgd:#3d3116;--rb-fgd:#e2cfa5">NY</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="PA"><span class="lens-opt-text" style="--rb-bg:#f9e5c7;--rb-fg:#684500;--rb-bgd:#403017;--rb-fgd:#e7cda5">PA</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="OH"><span class="lens-opt-text" style="--rb-bg:#fde3c8;--rb-fg:#6e4200;--rb-bgd:#422e18;--rb-fgd:#eccaa7">OH</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="IL"><span class="lens-opt-text" style="--rb-bg:#ffe2cb;--rb-fg:#743d00;--rb-bgd:#442d1b;--rb-fgd:#f0c8aa">IL</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="IN"><span class="lens-opt-text" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="MD"><span class="lens-opt-text" style="--rb-bg:#ffe0d5;--rb-fg:#79371d;--rb-bgd:#462b21;--rb-fgd:#f5c5b3">MD</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="WV"><span class="lens-opt-text" style="--rb-bg:#ffe0d9;--rb-fg:#7a3529;--rb-bgd:#472a24;--rb-fgd:#f6c3b9">WV</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="VA"><span class="lens-opt-text" style="--rb-bg:#ffdfdd;--rb-fg:#7a3333;--rb-bgd:#472928;--rb-fgd:#f6c2bf">VA</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="AZ"><span class="lens-opt-text" style="--rb-bg:#ffdfe1;--rb-fg:#7a323d;--rb-bgd:#47292c;--rb-fgd:#f6c2c6">AZ</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="SC"><span class="lens-opt-text" style="--rb-bg:#ffdee5;--rb-fg:#783247;--rb-bgd:#462930;--rb-fgd:#f4c1cc">SC</span></label>
+  
+</div>
+
+
+      
+      <div class="lens-sub">North America</div>
+      
+<div class="lens-opts">
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="Mexico"><span class="lens-opt-text" style="--rb-bg:#ffdde9;--rb-fg:#763350;--rb-bgd:#452934;--rb-fgd:#f2c1d3">Mexico</span></label>
+  
+</div>
+
+
+      
+      <div class="lens-sub">Europe</div>
+      
+<div class="lens-opts">
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="Ireland"><span class="lens-opt-text" style="--rb-bg:#dbefd1;--rb-fg:#34591b;--rb-bgd:#293820;--rb-fgd:#c0dab3">Ireland</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="France"><span class="lens-opt-text" style="--rb-bg:#c7f2ec;--rb-fg:#005a53;--rb-bgd:#123a36;--rb-fgd:#a4ded7">France</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="Netherlands"><span class="lens-opt-text" style="--rb-bg:#d1ecff;--rb-fg:#00537a;--rb-bgd:#1b3647;--rb-fgd:#add8f4">Netherlands</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="Switzerland"><span class="lens-opt-text" style="--rb-bg:#e6e5ff;--rb-fg:#4c4280;--rb-bgd:#322f48;--rb-fgd:#cfcbf7">Switzerland</span></label>
+  
+  <label class="lens-opt"><input type="checkbox" data-kind="regions" value="Germany"><span class="lens-opt-text" style="--rb-bg:#feddf1;--rb-fg:#70355e;--rb-bgd:#422a3a;--rb-fgd:#edc2dd">Germany</span></label>
+  
+</div>
+
+
+      
+    </section>
+    
+    
+    <div class="lens-foot">
+      <button type="button" class="lens-copy" title="Copy a link that opens this page with this filter">Copy link to this view</button>
+      <button type="button" class="lens-clear-all">Clear all</button>
+    </div>
+  </div>
+</div>
+    
+<div class="settings-menu" id="settings-menu">
+  <button type="button" class="settings-btn" aria-controls="settings-panel" aria-expanded="false"
+          title="Settings" aria-label="Settings">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="3"/>
+      <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+    </svg>
+    <span class="settings-btn-label">Display settings</span>
+    
+<svg class="dd-caret" aria-hidden="true" viewBox="0 0 10 6"><path d="M1.5 1.25 5 4.75 8.5 1.25"/></svg>
+  </button>
+  <div class="settings-panel hidden" id="settings-panel">
+    <button type="button" class="settings-action" id="theme-toggle" title="Switch to dark mode" aria-label="Switch to dark mode">
+      <svg class="theme-ic theme-ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <svg class="theme-ic theme-ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="5"/>
+        <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+        <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </svg>
+      <span class="theme-text">Switch to dark mode</span>
+    </button>
+    
+    <a class="settings-action" href="/family-history/help">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+      </svg>
+      Help
+    </a>
+    <div class="settings-sep"></div>
+    <label class="settings-option"
+           title="Show only the direct ancestral line on the Explore pages — hide siblings, cousins, and other collateral relatives">
+      <input type="checkbox" data-setting="directOnly">
+      Direct ancestors only
+    </label>
+    <label class="settings-option"
+           title="Show the colored attribute badges (war service, public office, and the like) beside names across the site">
+      <input type="checkbox" data-setting="showAttributes">
+      Show attributes
+    </label>
+    <label class="settings-option"
+           title="Show the research markers: how confident each profile and parent link is, and how far the research has gone">
+      <input type="checkbox" data-setting="showResearch">
+      Show research details
+    </label>
+    <label class="settings-option"
+           title="Gray out people you've already opened, and offer mark-read buttons on the tree. Off, nothing is tracked or grayed; what you've read is kept for when you turn it back on.">
+      <input type="checkbox" data-setting="trackRead">
+      Track who I've read
+    </label>
+  </div>
+</div>
+  </div>
+</header>
+
+<div class="layout">
+  <div class="content-wrapper">
+    <main class="content">
+      
+      <div class="lens-bar" id="lens-bar" hidden></div>
+      
+
+<div class="person-split" id="person-split">
+  <div class="person-main-col" id="person-main-col" data-lb-gallery>
+
+    <div class="person-sticky-header">
+      
+      <div class="person-page-actions">
+        
+<button type="button" class="mr-btn" data-mr-state="unread" data-mr-label="this person" data-mr-slug="John_Rarick" title="Mark this person as read" aria-label="Mark this person as read">
+  <svg class="mr-ic mr-ic-markread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+    <circle cx="12" cy="12" r="3"/>
+  </svg>
+  <svg class="mr-ic mr-ic-markunread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/>
+    <line x1="1" y1="1" x2="23" y2="23"/>
+  </svg>
+</button>
+
+        
+<span class="ec-control" data-ec-scope="self-sections">
+  <button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button>
+  <button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button>
+</span>
+
+        
+<button type="button" class="focal-btn" data-focal-slug="John_Rarick" data-focal-name="John Rarick"
+        title="Focus the site on John Rarick and their ancestors"
+        aria-label="Focus the site on John Rarick and their ancestors" aria-pressed="false">
+  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="7"/>
+    <line x1="12" y1="2" x2="12" y2="5"/>
+    <line x1="12" y1="19" x2="12" y2="22"/>
+    <line x1="2" y1="12" x2="5" y2="12"/>
+    <line x1="19" y1="12" x2="22" y2="12"/>
+    <circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/>
+  </svg>
+</button>
+
+      </div>
+      
+      <nav class="breadcrumb">
+        <a href="/family-history/">Family Tree</a>
+        
+        <span class="crumb-sep">›</span>
+        <a href="/family-history/?branches=Moyer">Moyer</a>
+        
+        <span class="crumb-sep">›</span>
+        <a href="/family-history/?highlight=Rarick">Rarick</a>
+      </nav>
+      <div class="person-header">
+        
+        <div class="person-header-text">
+        <h1 class="person-name">John Rarick</h1>
+        
+        <p class="person-description">Pennsylvania-born; died in Indiana</p>
+        <div class="person-meta">
+          
+          <div class="person-meta-data">
+          
+          <span class="person-dates">1784–1856 <span class="person-age" title="Age at death, from recorded dates">(aged 72)</span></span>
+          
+          <span class="region-tags" title="PA → IN"><span class="region-badge" style="--rb-bg:#f9e5c7;--rb-fg:#684500;--rb-bgd:#403017;--rb-fgd:#e7cda5">PA</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span>
+          
+          <span class="branch-tag" style="--bs-bg:#51ab9a;--bs-bgd:#429082;--bs-fg:#003d34" title="Moyer branch">Moyer</span>
+          
+          <span class="gen-text meta-metric" title="Generations back">8 generations back</span>
+          
+          
+          
+          <span class="anc-text meta-metric" title="Direct ancestors documented">2 direct ancestors</span>
+          
+          </div>
+          <div class="person-meta-status">
+          <span class="tier-marker"><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><span class="tier-text tier-text-probable">probable</span></span>
+          <span class="edge-pair" title="Parent links — father: confirmed, mother: confirmed"><span class="edge-pair-elbows"><i class="edge-stub edge-confirmed"></i><i class="edge-stub edge-confirmed"></i></span><span class="edge-word edge-confirmed">confirmed</span></span>
+          <span class="hr-marker"><span class="hr-ring hr-ring-extended" title="Research: extended"></span><span class="hr-text hr-text-extended">extended</span></span>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="person-compact-bar" aria-hidden="true">
+      <div class="person-compact-inner">
+        
+        <span class="person-compact-name">John Rarick</span>
+        
+        <div class="person-compact-actions">
+          
+<button type="button" class="mr-btn" data-mr-state="unread" data-mr-label="this person" data-mr-slug="John_Rarick" title="Mark this person as read" aria-label="Mark this person as read">
+  <svg class="mr-ic mr-ic-markread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+    <circle cx="12" cy="12" r="3"/>
+  </svg>
+  <svg class="mr-ic mr-ic-markunread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/>
+    <line x1="1" y1="1" x2="23" y2="23"/>
+  </svg>
+</button>
+
+          
+<span class="ec-control" data-ec-scope="self-sections">
+  <button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button>
+  <button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button>
+</span>
+
+          
+<button type="button" class="focal-btn" data-focal-slug="John_Rarick" data-focal-name="John Rarick"
+        title="Focus the site on John Rarick and their ancestors"
+        aria-label="Focus the site on John Rarick and their ancestors" aria-pressed="false">
+  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="7"/>
+    <line x1="12" y1="2" x2="12" y2="5"/>
+    <line x1="12" y1="19" x2="12" y2="22"/>
+    <line x1="2" y1="12" x2="5" y2="12"/>
+    <line x1="19" y1="12" x2="22" y2="12"/>
+    <circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/>
+  </svg>
+</button>
+
+        </div>
+        
+      </div>
+    </div>
+
+    
+
+    
+    
+    <div class="person-body">
+      <details class="body-section body-section--vital-information" open><summary>Vital information</summary><div class="body-section-content">
+<div class="vitals-grid">
+<div class="vital-item"><div class="vital-label">Full name</div><div class="vital-value">John Rarick<span class="cite-run"><sup class="cite-ref"><a href="#src-1">1</a></sup></span></div></div>
+<div class="vital-item"><div class="vital-label">Born</div><div class="vital-value">26 April 1784, <span class="vital-nowrap">Pennsylvania<span class="cite-run"><sup class="cite-ref"><a href="#src-1">1</a></sup></span> <a class="place-search" href="https://www.google.com/search?q=26+April+1784%2C+Pennsylvania" target="_blank" rel="noopener" title="Search this place on Google"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></a></span></div></div>
+<div class="vital-item"><div class="vital-label">Died</div><div class="vital-value">11 May 1856, <span class="vital-nowrap">Indiana<span class="cite-run"><sup class="cite-ref"><a href="#src-1">1</a></sup></span> <a class="place-search" href="https://www.google.com/search?q=11+May+1856%2C+Indiana" target="_blank" rel="noopener" title="Search this place on Google"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></a></span></div></div>
+<div class="vital-item"><div class="vital-label">Burial</div><div class="vital-value">Saint Johns Lutheran Church Cemetery, Elkhart County, <span class="vital-nowrap">Indiana<span class="cite-run"><sup class="cite-ref"><a href="#src-1">1</a></sup></span> <a class="place-search" href="https://www.google.com/search?q=Saint+Johns+Lutheran+Church+Cemetery%2C+Elkhart+County%2C+Indiana" target="_blank" rel="noopener" title="Search this place on Google"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></a></span></div></div>
+<div class="vital-item"><div class="vital-label">Father<span class="edge-badge edge-confirmed" title="Father link: confirmed"><i class="edge-swatch"></i>confirmed</span></div><div class="vital-value"><a href="/family-history/person/Henry_Rarick">Henry Rarick</a><span class="cite-run"><sup class="cite-ref"><a href="#src-1">1</a></sup></span></div></div>
+<div class="vital-item"><div class="vital-label">Mother<span class="edge-badge edge-confirmed" title="Mother link: confirmed"><i class="edge-swatch"></i>confirmed</span></div><div class="vital-value"><a href="/family-history/person/Catharine_Summers">Catharine Summers</a><span class="cite-run"><sup class="cite-ref"><a href="#src-1">1</a></sup></span></div></div>
+<div class="vital-item"><div class="vital-label">Spouse</div><div class="vital-value">—</div></div>
+</div>
+</div></details>
+    </div>
+    
+    
+    
+    
+    <div class="person-body">
+      <details class="body-section body-section--biography" open><summary>Biography</summary><div class="body-section-content">
+<p><em>Biography not yet written.</em></p></div></details>
+    </div>
+    
+
+    
+    <details class="body-section body-section--children" open><summary>Children</summary><div class="body-section-content"><p class="children-mother-head">Children with <a href="/family-history/person/Barbara_Heeter">Barbara Heeter</a></p><ol>
+<li><strong><a href="/family-history/person/Catherine_Rarick">Catherine Rarick</a></strong> — b. 1809-05-16, d. 1879-02-02. <span class="child-fate">Lived full life</span> Direct ancestor.<sup class="cite-ref"><a href="#src-2">2</a></sup></li>
+</ol><p class="children-source-link"><a href="/family-history/person/Barbara_Heeter">Full record on Barbara Heeter’s page →</a></p></div></details>
+
+    
+    
+
+
+<details class="body-section lifetime-section" open>
+  <summary>In their lifetime</summary>
+  <div class="body-section-content">
+    <div class="lifetime-bar" aria-hidden="true">
+      <span class="lifetime-tick tl-lane-migration" style="left: 4.2%" title="1787 Northwest Ordinance opens the Ohio country"></span><span class="lifetime-tick tl-lane-records" style="left: 8.3%" title="1790 First US census"></span><span class="lifetime-tick tl-lane-politics" style="left: 26.4%" title="1803 Louisiana Purchase"></span><span class="lifetime-tick tl-lane-life" style="left: 44.4%" title="1816 The year without a summer"></span><span class="lifetime-tick tl-lane-records" style="left: 50.0%" title="1820 US ports start passenger lists"></span><span class="lifetime-tick tl-lane-life" style="left: 76.4%" title="1839 Photography announced"></span><span class="lifetime-tick tl-lane-records" style="left: 91.7%" title="1850 US census names every free person"></span><span class="lifetime-tick tl-lane-migration" style="left: 98.6%" title="1855 Castle Garden opens"></span>
+    </div>
+    <div class="lifetime-ends"><span>1784</span><span>1856</span></div>
+    <ul class="lifetime-list">
+      
+      <li class="tl-lane-migration">
+        <span class="lifetime-age">age 3</span>
+        <span class="lifetime-what"><span class="lifetime-lane" aria-hidden="true"></span><a class="tl-hist-link" href="https://en.wikipedia.org/wiki/Northwest_Ordinance" target="_blank" rel="noopener noreferrer" title="Read more">Northwest Ordinance opens the Ohio country</a><span class="lifetime-yr">1787</span>
+          </span>
+      </li>
+      
+      <li class="tl-lane-records">
+        <span class="lifetime-age">age 6</span>
+        <span class="lifetime-what"><span class="lifetime-lane" aria-hidden="true"></span><a class="tl-hist-link" href="https://www.familysearch.org/en/wiki/United_States_Census_1790" target="_blank" rel="noopener noreferrer" title="Read more">First US census</a><span class="lifetime-yr">1790</span><span class="lifetime-where">in PA</span>
+          <span class="lifetime-note">Names only the head of each household</span></span>
+      </li>
+      
+      <li class="tl-lane-politics">
+        <span class="lifetime-age">age 19</span>
+        <span class="lifetime-what"><span class="lifetime-lane" aria-hidden="true"></span><a class="tl-hist-link" href="https://en.wikipedia.org/wiki/Louisiana_Purchase" target="_blank" rel="noopener noreferrer" title="Read more">Louisiana Purchase</a><span class="lifetime-yr">1803</span>
+          </span>
+      </li>
+      
+      <li class="tl-lane-life">
+        <span class="lifetime-age">age 32</span>
+        <span class="lifetime-what"><span class="lifetime-lane" aria-hidden="true"></span><a class="tl-hist-link" href="https://en.wikipedia.org/wiki/Year_Without_a_Summer" target="_blank" rel="noopener noreferrer" title="Read more">The year without a summer</a><span class="lifetime-yr">1816</span>
+          <span class="lifetime-note">A volcanic eruption cools the north and ruins harvests; Swiss and German emigration jumps</span></span>
+      </li>
+      
+      <li class="tl-lane-records">
+        <span class="lifetime-age">age 36</span>
+        <span class="lifetime-what"><span class="lifetime-lane" aria-hidden="true"></span><a class="tl-hist-link" href="https://en.wikipedia.org/wiki/Steerage_Act_of_1819" target="_blank" rel="noopener noreferrer" title="Read more">US ports start passenger lists</a><span class="lifetime-yr">1820</span>
+          <span class="lifetime-note">Ship captains must hand a list of their passengers to customs</span></span>
+      </li>
+      
+      <li class="tl-lane-life">
+        <span class="lifetime-age">age 55</span>
+        <span class="lifetime-what"><span class="lifetime-lane" aria-hidden="true"></span><a class="tl-hist-link" href="https://en.wikipedia.org/wiki/Daguerreotype" target="_blank" rel="noopener noreferrer" title="Read more">Photography announced</a><span class="lifetime-yr">1839</span>
+          <span class="lifetime-note">Why few family portraits survive from before the 1840s</span></span>
+      </li>
+      
+      <li class="tl-lane-records">
+        <span class="lifetime-age">age 66</span>
+        <span class="lifetime-what"><span class="lifetime-lane" aria-hidden="true"></span><a class="tl-hist-link" href="https://www.familysearch.org/en/wiki/United_States_Census_1850" target="_blank" rel="noopener noreferrer" title="Read more">US census names every free person</a><span class="lifetime-yr">1850</span>
+          <span class="lifetime-note">The first to list each free person by name, with age and birthplace; the separate slave schedules give no names</span></span>
+      </li>
+      
+      <li class="tl-lane-migration">
+        <span class="lifetime-age">age 71</span>
+        <span class="lifetime-what"><span class="lifetime-lane" aria-hidden="true"></span><a class="tl-hist-link" href="https://en.wikipedia.org/wiki/Castle_Clinton" target="_blank" rel="noopener noreferrer" title="Read more">Castle Garden opens</a><span class="lifetime-yr">1855</span>
+          <span class="lifetime-note">New York&#39;s immigrant depot, before Ellis Island</span></span>
+      </li>
+      
+    </ul>
+  </div>
+</details>
+
+
+    
+    
+
+    
+    
+    <div class="person-body">
+      <details class="body-section body-section--evidence"><summary>Evidence</summary><div class="body-section-content">
+<h3>Identification</h3>
+<ul>
+<li>The Find a Grave memorial for John Rarick gives the vitals and the parent links used here.<sup class="cite-ref"><a href="#src-1">1</a></sup></li>
+</ul></div></details>
+    </div>
+    
+
+    
+    
+
+    
+    
+    <details class="body-section sources-section">
+      <summary>Sources</summary>
+      <div class="body-section-content">
+      
+
+
+
+<ol class="source-references">
+  
+  <li id="src-1" class="source-ref">
+    <span class="source-ref-num" aria-hidden="true">1</span>
+    
+
+<span class="source-ref-thumb source-ref-thumb--doc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg></span>
+
+
+    
+<span class="source-ref-body">
+  <span class="source-ref-citation">Find a Grave memorial 43778874 for John Rarick, Saint Johns Lutheran Church Cemetery, Elkhart County, Indiana.</span>
+  <span class="source-ref-meta">
+    <span class="source-grade source-grade--b" title="Grade B: A = kept document/image, B = transcription, C = citation stub">B</span>
+    <span class="source-ref-meta-item">Gravestone</span>
+    
+    
+  </span>
+</span>
+
+<a class="source-ref-link" href="/family-history/source/Archive/Moyer/John_Rarick_memorial" aria-label="View source page"></a>
+
+  </li>
+  
+  <li id="src-2" class="source-ref">
+    <span class="source-ref-num" aria-hidden="true">2</span>
+    
+
+<span class="source-ref-thumb source-ref-thumb--doc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg></span>
+
+
+    
+<span class="source-ref-body">
+  <span class="source-ref-citation">Find a Grave memorial 41773452 for Catherine Rarick, Saint Johns Lutheran Church Cemetery, Elkhart County, Indiana.</span>
+  <span class="source-ref-meta">
+    <span class="source-grade source-grade--b" title="Grade B: A = kept document/image, B = transcription, C = citation stub">B</span>
+    <span class="source-ref-meta-item">Gravestone</span>
+    
+    
+  </span>
+</span>
+
+<a class="source-ref-link" href="/family-history/source/Archive/Moyer/Catherine_Rarick_memorial" aria-label="View source page"></a>
+
+  </li>
+  
+</ol>
+
+
+      </div>
+    </details>
+    
+
+    
+    <div class="trees-row">
+      <details class="body-section tree-section" open>
+        <summary>Ancestry
+<button type="button" class="mr-btn" data-mr-state="unread" data-mr-label="all ancestors" data-mr-scope="self-section" title="Mark all ancestors as read" aria-label="Mark all ancestors as read">
+  <svg class="mr-ic mr-ic-markread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+    <circle cx="12" cy="12" r="3"/>
+  </svg>
+  <svg class="mr-ic mr-ic-markunread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/>
+    <line x1="1" y1="1" x2="23" y2="23"/>
+  </svg>
+</button>
+</summary>
+        
+        <div class="tree-topbar trees-row-topbar">
+          <input class="search-input tree-search" type="search"
+                 placeholder="Search ancestors…" autocomplete="off">
+        </div>
+        <div class="highlight-banner hidden">
+          <span class="highlight-msg"></span>
+          <button type="button" class="hl-clear">Clear</button>
+        </div>
+        
+        <div class="body-section-content"><div class="pedigree-tree pedigree-tree--anc"><details class="tree-node tree-root" open data-slug="John_Rarick" data-name="john rarick" data-regions="PA|IN" data-gen="8"><summary><span class="gen-gutter" title="Generations back">8</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/John_Rarick">John Rarick</a><span class="tree-dates">1784–1856</span><span class="region-tags" title="PA → IN"><span class="region-badge" style="--rb-bg:#f9e5c7;--rb-fg:#684500;--rb-bgd:#403017;--rb-fgd:#e7cda5">PA</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">Pennsylvania-born; died in Indiana</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-extended" title="Research: extended"></span></span></summary><ul class="tree-children"><li><div class="tree-leaf edge-confirmed" data-slug="Henry_Rarick" data-name="henry rarick" data-regions="PA|OH" data-gen="9" data-sex="M"><span class="gen-gutter" title="Generations back">9</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Henry_Rarick">Henry Rarick</a><span class="tree-dates">1755–1817</span><span class="edge-stubs"><i class="edge-stub edge-open" title="Father: open lead"></i><i class="edge-stub edge-open" title="Mother: open lead"></i></span><span class="region-tags" title="PA → OH"><span class="region-badge" style="--rb-bg:#f9e5c7;--rb-fg:#684500;--rb-bgd:#403017;--rb-fgd:#e7cda5">PA</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#fde3c8;--rb-fg:#6e4200;--rb-bgd:#422e18;--rb-fgd:#eccaa7">OH</span></span><span class="tree-desc">Son of Nicklaus Röhrig; of a line reaching back to the first Mennonite minister in America</span><span class="tree-row-end"><span class="hr-ring hr-ring-extended" title="Research: extended"></span></span></div></li><li><div class="tree-leaf edge-confirmed" data-slug="Catharine_Summers" data-name="catharine summers" data-regions="PA|OH" data-gen="9" data-sex="F"><span class="gen-gutter" title="Generations back">9</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Catharine_Summers">Catharine Summers</a><span class="tree-dates">1755–1829</span><span class="edge-stubs"><i class="edge-stub edge-open" title="Father: open lead"></i><i class="edge-stub edge-open" title="Mother: open lead"></i></span><span class="region-tags" title="PA → OH"><span class="region-badge" style="--rb-bg:#f9e5c7;--rb-fg:#684500;--rb-bgd:#403017;--rb-fgd:#e7cda5">PA</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#fde3c8;--rb-fg:#6e4200;--rb-bgd:#422e18;--rb-fgd:#eccaa7">OH</span></span><span class="tree-desc">Daughter of Johannes and Catherine Summers</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li></ul></details></div></div>
+      </details>
+      <details class="body-section tree-section" open>
+        <summary>Descendants
+<button type="button" class="mr-btn" data-mr-state="unread" data-mr-label="all descendants" data-mr-scope="self-section" title="Mark all descendants as read" aria-label="Mark all descendants as read">
+  <svg class="mr-ic mr-ic-markread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+    <circle cx="12" cy="12" r="3"/>
+  </svg>
+  <svg class="mr-ic mr-ic-markunread" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/>
+    <line x1="1" y1="1" x2="23" y2="23"/>
+  </svg>
+</button>
+</summary>
+        
+        <div class="tree-topbar trees-row-topbar">
+          <input class="search-input tree-search" type="search"
+                 placeholder="Search descendants…" autocomplete="off">
+        </div>
+        <div class="highlight-banner hidden">
+          <span class="highlight-msg"></span>
+          <button type="button" class="hl-clear">Clear</button>
+        </div>
+        
+        <div class="body-section-content"><div class="pedigree-tree pedigree-tree--desc"><details class="tree-node tree-root" open data-slug="John_Rarick" data-name="john rarick" data-regions="PA|IN" data-gen="8"><summary><span class="gen-gutter" title="Generations back">8</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/John_Rarick">John Rarick</a><span class="tree-dates">1784–1856</span><span class="region-tags" title="PA → IN"><span class="region-badge" style="--rb-bg:#f9e5c7;--rb-fg:#684500;--rb-bgd:#403017;--rb-fgd:#e7cda5">PA</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">Pennsylvania-born; died in Indiana</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-extended" title="Research: extended"></span></span></summary><ul class="tree-children"><li><details class="tree-node edge-confirmed" open data-slug="Catherine_Rarick" data-name="catherine rarick" data-regions="PA|IN" data-gen="7" data-sex="F"><summary><span class="gen-gutter" title="Generations back">7</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Catherine_Rarick">Catherine Rarick</a><span class="tree-dates">1809–1879</span><span class="region-tags" title="PA → IN"><span class="region-badge" style="--rb-bg:#f9e5c7;--rb-fg:#684500;--rb-bgd:#403017;--rb-fgd:#e7cda5">PA</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">Widowed at forty; married second Jacob Dillman in 1856</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-extended" title="Research: extended"></span></span></summary><ul class="tree-children"><li><details class="tree-node edge-confirmed" open data-slug="Noah_Shank" data-name="noah shank" data-regions="OH|IN" data-gen="6" data-sex="M"><summary><span class="gen-gutter" title="Generations back">6</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Noah_Shank">Noah Shank</a><span class="tree-dates">1830–1883</span><span class="region-tags" title="OH → IN"><span class="region-badge" style="--rb-bg:#fde3c8;--rb-fg:#6e4200;--rb-bgd:#422e18;--rb-fgd:#eccaa7">OH</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">Lutheran of Harrison Township; came to Elkhart County in 1858</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-enriched" title="Research: enriched"></span></span></summary><ul class="tree-children"><li><details class="tree-node edge-confirmed" data-slug="Augustus_Shank" data-name="augustus shank" data-regions="OH|IN" data-gen="5" data-sex="M"><summary><span class="gen-gutter" title="Generations back">5</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Augustus_Shank">Augustus Shank</a><span class="tree-dates">1858–1934</span><span class="region-tags" title="OH → IN"><span class="region-badge" style="--rb-bg:#fde3c8;--rb-fg:#6e4200;--rb-bgd:#422e18;--rb-fgd:#eccaa7">OH</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">Farmer of Harrison Township, Elkhart County, Indiana</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-enriched" title="Research: enriched"></span></span></summary><ul class="tree-children"><li><details class="tree-node edge-confirmed" data-slug="Edward_C_Shank" data-name="edward c shank" data-regions="IN" data-gen="4" data-sex="M"><summary><span class="gen-gutter" title="Generations back">4</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Edward_C_Shank">Edward C Shank</a><span class="tree-dates">1882–1968</span><span class="region-tags" title="IN"><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">Farmer and dairy employee of Harrison Township, Elkhart County</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-enriched" title="Research: enriched"></span></span></summary><ul class="tree-children"><li><details class="tree-node edge-confirmed" data-slug="Audrey_M_Shank" data-name="audrey m shank" data-regions="IN" data-gen="3" data-sex="F"><summary><span class="gen-gutter" title="Generations back">3</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Audrey_M_Shank">Audrey M Shank</a><span class="tree-dates">1908–1986</span><span class="region-tags" title="IN"><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">Wakarusa farmer&#x27;s daughter who married at sixteen and raised four children</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-enriched" title="Research: enriched"></span></span></summary><ul class="tree-children"><li><div class="tree-leaf edge-confirmed" data-slug="Loren_Keith_Moyer" data-name="loren keith moyer" data-regions="IN|OH" data-gen="2" data-sex="M"><span class="gen-gutter" title="Generations back">2</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Loren_Keith_Moyer">Loren Keith Moyer</a><span class="tree-dates">1926–2014</span><span class="region-tags" title="IN → OH"><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#fde3c8;--rb-fg:#6e4200;--rb-bgd:#422e18;--rb-fgd:#eccaa7">OH</span></span><span class="tree-desc">The eldest of the four; at Toledo by 1956</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li><li><div class="tree-leaf edge-confirmed" data-slug="Marilyn_Jean_Moyer" data-name="marilyn jean moyer" data-regions="IN" data-gen="2" data-sex="F"><span class="gen-gutter" title="Generations back">2</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Marilyn_Jean_Moyer">Marilyn Jean Moyer</a><span class="tree-dates">1928–2012</span><span class="region-tags" title="IN"><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">The only daughter; married Kenneth D. Mattern</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li><li><details class="tree-node edge-confirmed" data-slug="Joyce_Dean_Moyer" data-name="joyce dean moyer" data-regions="IN|AZ" data-tags="military" data-gen="2" data-sex="M"><summary><span class="gen-gutter" title="Generations back">2</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Joyce_Dean_Moyer">Joyce Dean Moyer</a><span class="tree-dates">1929–1998</span><span class="region-tags" title="IN → AZ"><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span><span class="region-arrow">→</span><span class="region-badge" style="--rb-bg:#ffdfe1;--rb-fg:#7a323d;--rb-bgd:#47292c;--rb-fgd:#f6c2c6">AZ</span></span><span class="tag-tags"><span class="tag-badge" style="--tag-bg:#3a5713;--tag-fg:#deeecf;--tag-bgd:#c4d9b0;--tag-fgd:#2b371f" title="Military service (other conflict)">Military</span></span><span class="tree-desc">Korean War corporal of Wakarusa, Indiana, who retired to Arizona</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-enriched" title="Research: enriched"></span></span></summary><ul class="tree-children"><li><details class="tree-node edge-probable" data-slug="Jim_Moyer" data-name="jim moyer" data-gen="1" data-sex="M"><summary><span class="gen-gutter" title="Generations back">1</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Jim_Moyer">Jim Moyer</a><span class="tree-dates">(private)</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></summary><ul class="tree-children"><li><div class="tree-leaf edge-confirmed" data-slug="Jenn_Moyer" data-name="jenn moyer" data-gen="0" data-sex="F"><span class="gen-gutter" title="Generations back">0</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Jenn_Moyer">Jenn Moyer</a><span class="tree-dates">(private)</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li><li><div class="tree-leaf edge-confirmed" data-slug="Jimmy_Moyer" data-name="jimmy moyer" data-regions="IN" data-gen="0" data-sex="M"><span class="gen-gutter" title="Generations back">0</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Jimmy_Moyer">Jimmy Moyer</a><span class="region-tags" title="IN"><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">Son of Jim and Debbie Moyer; died young</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li></ul></details></li><li><details class="tree-node edge-confirmed" data-slug="Julie_Moyer" data-name="julie moyer" data-gen="1" data-sex="F"><summary><span class="gen-gutter" title="Generations back">1</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Julie_Moyer">Julie Moyer</a><span class="tree-dates">(private)</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></summary><ul class="tree-children"><li><div class="tree-leaf edge-confirmed" data-slug="Ashley_Cooper" data-name="ashley cooper" data-gen="0" data-sex="F"><span class="gen-gutter" title="Generations back">0</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Ashley_Cooper">Ashley Cooper</a><span class="tree-dates">(private)</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li><li><div class="tree-leaf edge-confirmed" data-slug="Dustin_Cooper" data-name="dustin cooper" data-gen="0" data-sex="M"><span class="gen-gutter" title="Generations back">0</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Dustin_Cooper">Dustin Cooper</a><span class="tree-dates">(private)</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li></ul></details></li><li><details class="tree-node edge-confirmed" data-slug="Susan_Shank_Moyer" data-name="susan shank moyer" data-gen="1" data-sex="F"><summary><span class="gen-gutter" title="Generations back">1</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Susan_Shank_Moyer">Susan Shank Moyer</a><span class="tree-dates">(private)</span><span class="tree-tail"><span class="ec-control" data-ec-scope="self-tree"><button type="button" class="ec-btn ec-expand" title="Expand all" aria-label="Expand all">&#9660;</button><button type="button" class="ec-btn ec-collapse" title="Collapse all" aria-label="Collapse all">&#9650;</button></span></span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></summary><ul class="tree-children"><li><div class="tree-leaf edge-confirmed" data-slug="Sarah_Garcia" data-name="sarah garcia" data-gen="0" data-sex="F"><span class="gen-gutter" title="Generations back">0</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Sarah_Garcia">Sarah Garcia</a><span class="tree-dates">(private)</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li><li><div class="tree-leaf edge-confirmed" data-slug="Stephanie_Garcia" data-name="stephanie garcia" data-gen="0" data-sex="F"><span class="gen-gutter" title="Generations back">0</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Stephanie_Garcia">Stephanie Garcia</a><span class="tree-dates">(private)</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li><li><div class="tree-leaf edge-confirmed" data-slug="Scott_Joseph_Garcia" data-name="scott joseph garcia" data-gen="0" data-sex="M"><span class="gen-gutter" title="Generations back">0</span><span class="tier-meter tier-meter-confirmed" title="confirmed profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Scott_Joseph_Garcia">Scott Joseph Garcia</a><span class="tree-dates">(private)</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li></ul></details></li></ul></details></li><li><div class="tree-leaf edge-confirmed" data-slug="Howard_Sterling_Moyer" data-name="howard sterling moyer" data-regions="IN" data-gen="2" data-sex="M"><span class="gen-gutter" title="Generations back">2</span><span class="tier-meter tier-meter-probable" title="probable profile confidence"><i></i><i></i><i></i></span><a href="/family-history/person/Howard_Sterling_Moyer">Howard Sterling Moyer</a><span class="tree-dates">1939–2012</span><span class="region-tags" title="IN"><span class="region-badge" style="--rb-bg:#ffe1d1;--rb-fg:#773a10;--rb-bgd:#452c1d;--rb-fgd:#f2c6ae">IN</span></span><span class="tree-desc">The fourth and last child; known as Sterling</span><span class="tree-row-end"><span class="hr-ring hr-ring-unworked" title="Research: unworked"></span></span></div></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li></ul></details></li></ul></details></div></div>
+      </details>
+    </div>
+
+    
+
+  </div>
+
+  <div class="resize-handle person-resize-handle" id="person-resize-handle"></div>
+
+  <div id="person-panel" class="person-panel hidden">
+    <div id="person-panel-content"></div>
+  </div>
+</div>
+
+<script>
+  // Each tree section gets its own search (tree-filter.js), scoped to that
+  // section's tree and combined with the site-wide Filter. urlPrefix namespaces
+  // the ?q= param per section.
+  document.querySelectorAll('.trees-row .tree-section').forEach(function (sec) {
+    const tree = sec.querySelector('.pedigree-tree');
+    if (!tree || !sec.querySelector('.tree-search')) return;
+    const prefix = tree.classList.contains('pedigree-tree--desc') ? 'desc' : 'anc';
+    initTreeFilter({ root: sec, container: tree, urlPrefix: prefix });
+  });
+
+  // Build this page's URL with ?panel= set (or removed).
+  function panelURL(slug) {
+    const params = new URLSearchParams(location.search);
+    if (slug) params.set('panel', slug);
+    else params.delete('panel');
+    const qs = params.toString();
+    return qs ? '?' + qs : location.pathname;
+  }
+
+  // Open the side panel for a person slug; push a history entry unless restoring.
+  function openPanel(slug, push) {
+    fetch(window.sitePath('/panel/' + slug))
+      .then(r => r.ok ? r.text() : Promise.reject(r.status))
+      .then(html => {
+        // Same fallback guard as static/panel.js: a host with no 404 page answers a
+        // missing panel with index.html at 200, which r.ok can't catch. Panel fragments
+        // never start with a doctype, so a full document means we got the home page.
+        if (/^\s*<!doctype/i.test(html)) return Promise.reject('fallback');
+        document.getElementById('person-panel-content').innerHTML = html;
+        if (typeof propagateBranchLinks === 'function') propagateBranchLinks(document.getElementById('person-panel-content'));
+        if (window.ecScan) window.ecScan(document.getElementById('person-panel-content'));  // bind the panel's expand/collapse controls
+        if (window.mrScan) window.mrScan(document.getElementById('person-panel-content'));   // bind the panel's "mark read" sweep buttons
+        if (window.initPanelHeader) window.initPanelHeader(document.getElementById('person-panel-content'));  // wire the scroll-away compact bar
+        if (window.mediaScan) window.mediaScan(document.getElementById('person-panel-content'));  // wire the panel's Media strip/grid toggle + arrows
+        if (window.vitalsScan) window.vitalsScan(document.getElementById('person-panel-content'));  // wire the panel's vitals more/less clamps
+      })
+      .catch(() => {
+        document.getElementById('person-panel-content').innerHTML =
+          '<p style="padding:1rem;color:var(--text-muted);font-style:italic">Could not load details.</p>';
+      })
+      .finally(() => {
+        document.getElementById('person-panel').classList.remove('hidden');
+        document.getElementById('person-split').classList.add('panel-open');
+        document.body.classList.add('panel-open');
+      });
+    if (push) history.pushState(null, '', panelURL(slug));
+  }
+
+  function closePanel(push) {
+    document.getElementById('person-panel').classList.add('hidden');
+    document.getElementById('person-split').classList.remove('panel-open');
+    document.body.classList.remove('panel-open');
+    if (push !== false) history.pushState(null, '', panelURL(null));
+  }
+
+  document.getElementById('person-main-col').addEventListener('click', function(e) {
+    const link = e.target.closest('a[href^="/person/"]');
+    if (!link) return;
+    if (window.matchMedia('(max-width: 860px)').matches) return; // mobile: let the link navigate to the full page
+    e.preventDefault();
+    openPanel(link.href.split('/').pop(), true);
+  });
+
+  // Back/Forward: sync the panel to whatever ?panel= the URL now carries.
+  window.addEventListener('popstate', function() {
+    const slug = new URLSearchParams(location.search).get('panel');
+    if (slug) openPanel(slug, false);
+    else closePanel(false);
+  });
+
+  // Restore an open side panel (?panel=Slug) on load — e.g. after Back from a source page.
+  (function() {
+    const slug = new URLSearchParams(location.search).get('panel');
+    if (slug) openPanel(slug, false);
+  })();
+
+  // Drag-to-resize (mirrors home-page behavior)
+  (function() {
+    const handle = document.getElementById('person-resize-handle');
+    const split  = document.getElementById('person-split');
+    const col    = document.getElementById('person-main-col');
+    if (!handle) return;
+    let startX, startW;
+    handle.addEventListener('mousedown', function(e) {
+      startX = e.clientX;
+      startW = col.getBoundingClientRect().width;
+      document.body.classList.add('resizing');
+      function onMove(e) { col.style.width = Math.max(260, startW + e.clientX - startX) + 'px'; }
+      function onUp()   { document.body.classList.remove('resizing'); document.removeEventListener('mousemove', onMove); document.removeEventListener('mouseup', onUp); }
+      document.addEventListener('mousemove', onMove);
+      document.addEventListener('mouseup', onUp);
+    });
+  })();
+
+  // Fade the condensed compact bar in once the full header has scrolled up under
+  // the topbar. The in-flow header is left untouched, so nothing reflows and the
+  // page never jumps.
+  (function() {
+    const bar = document.querySelector('.person-compact-bar');
+    const header = document.querySelector('.person-sticky-header');
+    if (!bar || !header || !('IntersectionObserver' in window)) return;
+    const topbarH = getComputedStyle(document.documentElement).getPropertyValue('--topbar-h').trim() || '56px';
+    new IntersectionObserver(function(entries) {
+      bar.classList.toggle('is-visible', !entries[0].isIntersecting);
+    }, { rootMargin: '-' + topbarH + ' 0px 0px 0px', threshold: 0 }).observe(header);
+  })();
+</script>
+
+
+    </main>
+    
+    <footer class="site-foot">
+      <span data-family-name>Garcia Family History</span>
+      <span>Updated December 27, 2026</span>
+      <span><a href="/family-history/help">Help</a></span>
+      
+      
+      <span class="site-credit">Made with <a href="https://tracerygenealogy.com/toolkit">Tracery's free toolkit</a></span>
+    </footer>
+  </div>
+</div>
+
+<div id="desc-tooltip" class="desc-tooltip" role="tooltip" aria-hidden="true"></div>
+
+<script>
+// Light/dark theme. The pre-paint script in <head> already set data-theme from
+// localStorage or the OS preference; here we wire the settings-panel row
+// (_settings_menu.html). CSS swaps the sun/moon icon off data-theme; this keeps
+// the row's label and tooltip in sync and persists the choice.
+(function () {
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var text = btn.querySelector('.theme-text');
+  function sync() {
+    var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    var label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    if (text) text.textContent = label;
+    btn.title = label;
+    btn.setAttribute('aria-label', label);
+  }
+  btn.addEventListener('click', function () {
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+    sync();
+  });
+  sync();
+})();
+
+// Hover tooltip for descriptions that are truncated with an ellipsis. Uses a single
+// fixed-position element (delegated over the whole document, so it also covers the
+// person-page trees and the dynamically loaded side panel). position: fixed escapes
+// the trees' overflow clipping, and we clamp it to stay on screen.
+(function () {
+  var tip = document.getElementById('desc-tooltip');
+  if (!tip) return;
+  // Not on touch screens: a tap would pop it (and iOS can then spend that tap on the
+  // "hover" instead of opening the person).
+  if (window.matchMedia && window.matchMedia('(hover: none)').matches) return;
+  function show(el) {
+    // Only worth showing when the text is actually cut off.
+    if (el.scrollWidth <= el.clientWidth + 1) return;
+    tip.textContent = el.textContent.trim();
+    tip.classList.add('visible');
+    tip.setAttribute('aria-hidden', 'false');
+    var r = el.getBoundingClientRect();
+    tip.style.maxWidth = Math.min(420, window.innerWidth - 16) + 'px';
+    var tw = tip.offsetWidth, th = tip.offsetHeight;
+    var left = Math.max(8, Math.min(r.left, window.innerWidth - tw - 8));
+    var top = r.bottom + 6;
+    if (top + th > window.innerHeight - 8) top = r.top - th - 6;  // flip above if no room below
+    tip.style.left = left + 'px';
+    tip.style.top = Math.max(8, top) + 'px';
+  }
+  function hide() {
+    tip.classList.remove('visible');
+    tip.setAttribute('aria-hidden', 'true');
+  }
+  // Trigger over the whole row (summary, leaf, or an Explore page's person row),
+  // not just the small description span, so hovering anywhere on a person's row
+  // reveals their full description.
+  var rowSel = '.pedigree-tree summary, .pedigree-tree .tree-leaf, .person-row';
+  document.addEventListener('mouseover', function (e) {
+    var row = e.target.closest && e.target.closest(rowSel);
+    if (!row) return;
+    // This row's own description, not a child row's.
+    var el = row.querySelector(':scope > .tree-desc, :scope > .tree-main > .tree-sub > .tree-desc, :scope > .person-row-text > .person-row-desc');
+    if (el) show(el);
+  });
+  document.addEventListener('mouseout', function (e) {
+    if (e.target.closest && e.target.closest(rowSel)) hide();
+  });
+  document.addEventListener('scroll', hide, true);
+})();
+
+// Frozen page toolbars (.sticky-toolbar / .tree-sticky-header): while pinned
+// below the topbar they carry .stuck. On top of that, a
+// pinned bar is scroll-linked like a mobile browser's URL bar: scrolling down
+// carries it out of view 1:1 with the content (no fade, no jump — it moves in
+// lockstep with the page), and any upward scroll slides it back the same way,
+// even mid-page. The translate is applied inline; deliberately no CSS
+// transition, so the bar stays glued to the scroll.
+(function () {
+  var bars = document.querySelectorAll('.sticky-toolbar, .tree-sticky-header');
+  if (!bars.length) return;
+  var topbar = document.querySelector('.topbar');
+  var lastY = window.scrollY;
+  var offset = 0;   // how far the bar is currently slid up, 0..hideDist
+  function update() {
+    var y = window.scrollY;
+    var pin = (topbar ? topbar.offsetHeight : 0) + 1;
+    var delta = y - lastY;
+    lastY = y;
+    bars.forEach(function (bar) {
+      // Sticky pinning ignores the transform, so undo it to test "would it pin".
+      var stuck = y > 0 && (bar.getBoundingClientRect().top + offset) <= pin;
+      bar.classList.toggle('stuck', stuck);
+      if (stuck) {
+        var hideDist = bar.offsetHeight + pin;   // clear the bar and its offset fully
+        offset = Math.max(0, Math.min(offset + delta, hideDist));
+      } else {
+        offset = 0;   // in natural flow (near the top): never displaced
+      }
+      bar.style.transform = offset ? 'translateY(' + -offset + 'px)' : '';
+    });
+  }
+  document.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+
+// Expand/collapse controls (the per-row tree control, the person-page / panel
+// section toggle, the page-level toggles) are now the shared two-button .ec-control,
+// driven by static/ec.js (bindEC / ecScan / ecRefreshAll).
+
+// Move the existing settings together with their handlers and account content.
+// Keep the DOM in the same order as the header at either width for keyboard use.
+(function () {
+  var mobile = window.matchMedia('(max-width: 720px)');
+  var nav = document.getElementById('topbar-nav');
+  var links = document.getElementById('nav-menu-links');
+  var btn = document.getElementById('nav-menu-btn');
+  var controls = document.querySelector('.topbar-right');
+  var settings = document.getElementById('settings-menu');
+  function setOpen(open) {
+    links.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+  }
+  function arrange() {
+    setOpen(false);
+    if (mobile.matches) {
+      controls.after(nav);
+      links.append(settings);
+    } else {
+      nav.after(controls);
+      controls.append(settings);
+    }
+  }
+  btn.addEventListener('click', function () { setOpen(!links.classList.contains('open')); });
+  document.addEventListener('click', function (e) {
+    if (!nav.contains(e.target)) setOpen(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && links.classList.contains('open')) {
+      setOpen(false);
+      if (nav.contains(e.target)) btn.focus();
+    }
+  });
+  mobile.addEventListener('change', arrange);
+  arrange();
+})();
+
+// Family-side filter (top bar). The Family Tree / Names pages call this with their
+// own onChange earlier in the page; this fallback covers every other page. The guard
+// inside makes it a no-op when a page already initialized it. Then the rest of the
+// site-wide Filter: its menu and Showing line.
+initBranchFilter();
+Lens.init();
+</script>
+
+
+<div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Media viewer">
+  <div class="lightbox-backdrop" data-lb-close></div>
+  <div class="lightbox-panel">
+    <div class="lightbox-bar">
+      <span class="lightbox-title"></span>
+      <a class="lightbox-refnum" href="#" title="Jump to this source in the list below" hidden></a>
+      <span class="lightbox-count"></span>
+      <div class="lightbox-tools">
+        <a class="lightbox-tool lightbox-source" title="Open this source's page" aria-label="Open this source's page" hidden>
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
+          <span class="lightbox-tool-label">Source page</span>
+        </a>
+        <a class="lightbox-tool lightbox-newtab" target="_blank" rel="noopener" title="Open the image file in a new tab" aria-label="Open the image file in a new tab">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          <span class="lightbox-tool-label">Open image</span>
+        </a>
+        <button type="button" class="lightbox-tool lightbox-close" data-lb-close title="Close (Esc)" aria-label="Close">&times;</button>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-arrow lightbox-prev" aria-label="Previous">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <img class="lightbox-img" alt="">
+      <button type="button" class="lightbox-arrow lightbox-next" aria-label="Next">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+    <div class="lightbox-caption"></div>
+    <div class="lightbox-thumbs" hidden></div>
+  </div>
+</div>
+</body>
+</html>
