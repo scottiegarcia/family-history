@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-27 from the family-history website. 240 people, 21 of them living or recent and shown by name only.
+Generated 2026-12-27 from the family-history website. 244 people, 21 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -100,7 +100,7 @@ How to read it:
 | Daniel_F_Moyer | Daniel F Moyer | M | 1856-03-31 | 1934-11-18 | Moyer | 5 | yes | IN | George_W_Moyer | Mary_Ingle | probable | Farmed one piece of ground northeast of Wakarusa for fifty-six years |
 | John_Loucks | John Loucks | M | 1835-09-18 | 1928-06-25 | Moyer | 5 | yes | OH → IN | Peter_Loucks | Anna_Barkey_Loucks | probable | Wakarusa farmer, father of nineteen children by two wives, who lived to 92 |
 | Magdalena_Culp | Magdalena Culp | F | 1857-05-09 | 1935-02-15 | Moyer | 5 | yes | IN | Solomon_Culp | Anna_Holderman | probable | Wakarusa farm wife, the last of sixteen Culp children |
-| Mary_Garber | Mary Garber | F | 1854-11-27 | 1933-07-23 | Moyer | 5 | yes | IN | Jacob_John_Garber | Lucy_A_Hays | probable | Mother of seven Schrock children, one of whom she had already buried |
+| Mary_Garber | Mary Garber | F | 1853-11-27 | 1933-07-23 | Moyer | 5 | yes | IN | Jacob_John_Garber | Lucy_Harp | probable | Mother of seven Schrock children, one of whom she had already buried |
 | Mary_Metzler | Mary Metzler | F | 1856-08-10 | 1919-10-03 | Moyer | 5 | yes | OH → IN | David_Metzler | Elizabeth_Slupe | probable | Second wife of John Loucks; mother of nine |
 | Minnie_Seitz | Minnie Seitz | F | 1859-03-26 | 1938 | Moyer | 5 | yes | IN | Eli_Seitz | Mary_Dangerfield | probable | Harrison Township farm wife; died at her daughter's house in Michigan |
 | Valentine_Schrock | Valentine Schrock | M | 1857-05-05 | 1925-02-10 | Moyer | 5 | yes | PA → IN | Abner_Schrock | Sarah_Lehman | probable | Harrison Township farmer who owned his land outright; son of a Civil War private |
@@ -109,7 +109,7 @@ How to read it:
 | Bertha_Meyer | Bertha Meyer | F | 1865-01-15 | 1935-12-18 | Hudkins | 5 | yes | IN | Peter_Meyer | Elizabeth_Moser | probable | A Swiss immigrants’ daughter who kept a farm house north of Craigville |
 | Ella_Hudkins | Ella Hudkins | F | 1853-01-24 | 1925-04-18 | Hudkins | 5 | yes | WV → IN | John_C_Hudkins_1829 | Dorcas_Marteney | probable | A Hudkins who married a Hudkins; lived all her life at Kewanna |
 | George_Bean_Martindale | George Bean Martindale | M | 1839-03-22 | 1923-06-19 | Hudkins | 5 | yes | OH → IN | Jesse_Martindale | Barbara_Chenoweth | probable | Farmer south of Rochester, Indiana, for the last fifty years of his life |
-| Philip_Frauhiger | Philip Frauhiger | M | 1856-05-05 | 1916-07-29 | Hudkins | 5 | yes | OH → IN |  |  | probable | Well-known farmer near the Wells-Adams county line, Indiana |
+| Philip_Frauhiger | Philip Frauhiger | M | 1856-05-05 | 1916-07-29 | Hudkins | 5 | yes | OH → IN | John_Frauhiger | Barbara_Wife_of_John_Frauhiger | probable | Well-known farmer near the Wells-Adams county line, Indiana |
 | Sophia_Mae_Schoch | Sophia Mae Schoch | F | 1867-11-10 | 1950-12-10 | Hudkins | 5 | yes | IN | Franklin_Henry_Schoch | Eliza_Jane_Moore | probable | Of Tocsin and Huntington, Indiana |
 | William_John_Yarger | William John Yarger | M | 1865-01-29 | 1943-12-31 | Hudkins | 5 | yes | IN | Samuel_Yarger | Catherine_Archbold | probable | A Wells County farmer who ended up managing a feed store at Warsaw |
 | Andrea_Alvarez | Andrea Alvarez | F |  |  | Garcia | 6 | yes | Mexico |  |  | probable | Mother of Longina Diaz; born in Mexico |
@@ -126,7 +126,7 @@ How to read it:
 | Elizabeth_Slupe | Elizabeth Slupe | F | 1831-11-15 | 1901-03-25 | Moyer | 6 | yes | OH → IN |  |  | probable | Mother of eleven; married in Mahoning County, Ohio, in 1847 |
 | George_W_Moyer | George W Moyer | M | 1827-10-23 | 1911-07-03 | Moyer | 6 | yes | PA → IN | Abraham_Moyer | Susanna_Albert | probable | Walked from Lancaster County, Pennsylvania, to Indiana as a young man |
 | Jacob_John_Garber | Jacob John Garber | M | 1817-11-01 | 1899-03-06 | Moyer | 6 | yes | PA → IN | Jacob_Garber | Esther_Resch | probable | Mennonite farmer of Clinton Township, Elkhart County; father of eleven |
-| Lucy_A_Hays | Lucy A Hays | F | 1827-02-02 | 1913-03-11 | Moyer | 6 | yes | PA → IN |  |  | probable | Married at sixteen; mother of eleven, of whom eight survived her |
+| Lucy_Harp | Lucy Harp | F | 1827-02-02 | 1913-03-11 | Moyer | 6 | yes | PA → IN | John_Harp | Unknown_Wife_of_John_Harp | probable | Married at sixteen; mother of eleven, of whom eight survived her |
 | Mary_Dangerfield | Mary Dangerfield | F | 1822-01-08 | 1911-02-12 | Moyer | 6 | yes | PA → IN |  |  | probable | Mother of nine; lived to eighty-nine in Olive Township, Indiana |
 | Mary_Ingle | Mary Ingle | F | 1834-09-01 | 1920-01-16 | Moyer | 6 | yes | OH → IN | Mathias_Ingle | Catherine_Burns | probable | Farmer's wife of Harrison and Union townships, Elkhart County, Indiana |
 | Noah_Shank | Noah Shank | M | 1830-03-16 | 1883-03-01 | Moyer | 6 | yes | OH → IN | Lewis_Shank | Catherine_Rarick | probable | Lutheran of Harrison Township; came to Elkhart County in 1858 |
@@ -134,6 +134,7 @@ How to read it:
 | Sarah_Caroline_Humrichouse | Sarah Caroline Humrichouse | F | 1836-10-07 | 1896-03-31 | Moyer | 6 | yes | PA → IN |  |  | probable | Widow of Noah Shank; died of a cancer of the stomach at fifty-nine |
 | Sarah_Lehman | Sarah Lehman | F | 1835-09-18 | 1884-07-27 | Moyer | 6 | yes | PA |  |  | uncertain | Divorced Abner Schrock while he was on war service; married Jacob Reighard |
 | Solomon_Culp | Solomon Culp | M | 1830-11-11 | 1891-10-14 | Moyer | 6 | yes | OH → IN | George_H_Culp | Magdalena_Garringer | probable | Wakarusa farmer, father of sixteen, who left a will nobody has read |
+| Barbara_Wife_of_John_Frauhiger | Barbara Ann Wife of John Frauhiger | F | abt 1825 |  | Hudkins | 6 | yes | Switzerland → OH → IN |  |  | probable | Widowed in Ohio, remarried in Indiana, and kept her five children with her |
 | Barbara_Chenoweth | Barbara Chenoweth | F | 1802-09-03 | 1871-08-23 | Hudkins | 6 | yes | VA → OH | William_S_Chenoweth | Unknown_Wife_of_William_S_Chenoweth | probable | Daughter of the Revolutionary soldier William Chenoweth of Frederick County |
 | Catherine_Archbold | Catherine Archbold | F | 1840-12-25 | 1905-01-04 | Hudkins | 6 | yes | OH → IN |  |  | probable | Daughter of Joseph and Elwila Archbold; mother of seven |
 | Catherine_Keller | Catherine Keller | F | abt 1819 |  | Hudkins | 6 | yes | PA → IN |  |  | probable | Charles Cook's wife; could not read or write; known under two given names |
@@ -145,9 +146,10 @@ How to read it:
 | Franklin_Henry_Schoch | Franklin Henry Schoch | M | 1834-01-03 | 1901-06-27 | Hudkins | 6 | yes | OH → IN |  |  | probable | A farmer who never owned the ground; a day labourer at the end |
 | Jesse_Martindale | Jesse Martindale | M | 1798-05-16 | 1873-12-24 | Hudkins | 6 | yes | SC → OH | Moses_Martindale | Unknown_Wife_of_Moses_Martindale | probable | Born in Union County, South Carolina; farmed in Warren County, Ohio |
 | John_C_Hudkins_1829 | John C. Hudkins | M | 1829-12-30 | 1896-12-22 | Hudkins | 6 | yes | WV → IN | Bennet_Hudkins | Sarah_Anglin | probable | County commissioner of Fulton County, Indiana; father of twelve |
+| John_Frauhiger | John Frauhiger | M | abt 1825 | bef 1867-02-18 | Hudkins | 6 | yes | Switzerland → OH |  |  | probable | Swiss emigrant, landless in Wayne County, Ohio, in 1860 |
 | Peter_Meyer | Peter Meyer | M | abt 1832 |  | Hudkins | 6 | yes | Switzerland → IN |  |  | probable | Swiss-born farmer in Harrison Township, Wells County, Indiana |
 | Salome_Clem | Salome Clem | F | 1815-12-10 | 1901-06-02 | Hudkins | 6 | yes | VA → IN |  |  | probable | Known at Kewanna as Aunt Sally; died at eighty-five |
-| Samuel_Yarger | Samuel Yarger | M | 1834-04-16 | 1916-04-15 | Hudkins | 6 | yes | OH → IN |  |  | probable | Pioneer of north-eastern Wells County, Indiana |
+| Samuel_Yarger | Samuel Yarger | M | 1834-06-15 | 1916-04-15 | Hudkins | 6 | yes | OH → IN |  |  | probable | Pioneer of north-eastern Wells County, Indiana |
 | Frederick_Swope | Frederick Swope | M | abt 1791 |  | Fallon | 7 | yes | Germany → PA |  |  | probable | A butcher and drover of Berlin Borough, born in Hesse-Darmstadt; Margaret Swope's father and the one German in this branch |
 | Isaac_Stoner | Isaac Stoner | M |  | 1845 | Fallon | 7 | yes | PA |  |  | uncertain | Left a Somerset County will in 1845 naming eleven children, the last of them Jackson |
 | Unknown_Wife_of_Frederick_Swope | Unknown Wife of Frederick Swope | F |  |  | Fallon | 7 | yes |  |  |  | uncertain | Wife of Frederick Swope; her name is not yet established |
@@ -163,6 +165,7 @@ How to read it:
 | Jacob_Garber | Jacob Garber | M | 1787-09-27 | 1855-05-20 | Moyer | 7 | yes | PA → IN |  |  | probable | Brought the Garbers from Lancaster County to Clinton Township, Indiana |
 | Johann_Peter_Loucks | Johann Peter Loucks | M | 1760-12-19 | 1825-07-10 | Moyer | 7 | yes | PA | Johann_Peter_Laux | Catharina_Hennz | probable | Private in the Bucks County militia in the Revolution |
 | Rev_John_Barkey | John Barkey | M | 1781-08-25 | 1860-10-30 | Moyer | 7 | yes | PA → OH | Christian_Bergey | Gertrude_Ziegler_Kolb | probable | Early minister of the Longenecker Mennonite congregation in Ohio |
+| John_Harp | John Harp | M |  |  | Moyer | 7 | yes | PA |  |  | probable | Named as her father on Lucy Harp’s death certificate, and nothing more |
 | John_Holderman | John Holderman | M | 1812-06-06 | 1887-06-18 | Moyer | 7 | yes | OH → IN | Jacob_Holderman_1773 | Gertruda_Zug | probable | First of the three founders to buy land in Olive Township, Elkhart County |
 | Lewis_Shank | Lewis Shank | M | 1803-03-05 | 1850-02-17 | Moyer | 7 | yes | OH |  |  | probable | Died at forty-six, leaving two children |
 | Magdalena_Garringer | Magdalena Garringer | F | 1811-08-10 | 1892-07-03 | Moyer | 7 | yes | OH → IN | David_Garinger | Anne_Mary_Cohler | probable | Mother of eleven, with a hundred grandchildren at her death |
@@ -170,6 +173,7 @@ How to read it:
 | Mathias_Ingle | Mathias Ingle | M | 1806-03-02 | 1871-03-06 | Moyer | 7 | yes | OH → IN | Michael_Ingle | Catherine_Swartzel | probable | Of Harrison Township, Elkhart County, Indiana |
 | Susanna_Albert | Susanna Albert | F |  |  | Moyer | 7 | yes | PA |  |  | uncertain | Wife of Abraham Moyer of Lancaster County, Pennsylvania |
 | Susannah_Godshalk_Buzzard | Susannah Godshalk Buzzard | F | 1790-03-18 | 1863-06-02 | Moyer | 7 | yes | PA → OH | George_Bossart_Buzzard | Rachel_Godshalk | probable | Minister's wife of the Longenecker congregation, Holmes County, Ohio |
+| Unknown_Wife_of_John_Harp | Unknown Wife of John Harp | F |  |  | Moyer | 7 | yes |  |  |  | uncertain | Wife of John Harp; her name is not yet established |
 | Bennet_Hudkins | Bennet Hudkins | M | 1787-04-10 | 1859-07-05 | Hudkins | 7 | yes | MD → IN |  |  | probable | Private of Virginia militia in the War of 1812; settled in Fulton County |
 | Catharine_Wife_of_Elijah_Moore | Catharine Wife of Elijah Moore | F | abt 1815 |  | Hudkins | 7 | yes | OH → IL |  |  | uncertain | Ohio-born mother of nine; her maiden name was never written down |
 | Elijah_Moore | Elijah Moore | M | abt 1811 |  | Hudkins | 7 | yes | OH → IL |  |  | probable | Ohio farmer who moved his family to the Illinois prairie about 1859 |

@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-27 from the family-history website. 240 people, 21 of them living or recent and shown by name only.
+Generated 2026-12-27 from the family-history website. 244 people, 21 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -1414,19 +1414,20 @@ Magdalena Culp was born on 9 May 1857 on the homestead near Wakarusa where she d
 
 ## Mary Garber
 
-ID: Mary_Garber · Born: 1854-11-27 · Died: 1933-07-23 · Branch: Moyer · Gen: 5 · Direct ancestor: yes · Region: IN
-Father: Jacob John Garber (Jacob_John_Garber) · Mother: Lucy A Hays (Lucy_A_Hays)
+ID: Mary_Garber · Born: 1853-11-27 · Died: 1933-07-23 · Branch: Moyer · Gen: 5 · Direct ancestor: yes · Region: IN
+Father: Jacob John Garber (Jacob_John_Garber) · Mother: Lucy Harp (Lucy_Harp)
 Confidence: probable
 Summary: Mother of seven Schrock children, one of whom she had already buried
 
 Vital information:
 - Full Name: Mary Garber
-- Born: 27 November 1854, Clinton Township, Elkhart County, Indiana
+- Born: 27 November 1853, Clinton Township, Elkhart County, Indiana
 - Died: 23 July 1933, Harrison Township, Elkhart County, Indiana
 - Burial: Yellow Creek Brick Cemetery, Elkhart County, Indiana
 - Father: Jacob John Garber
-- Mother: Lucy A Hays
+- Mother: Lucy Harp
 - Spouse: Valentine Schrock (m. 30 September 1879, Elkhart County)
+- Occupation: Her house work
 
 Mary Garber married Valentine Schrock on 30 September 1879 and they farmed in Harrison Township. In June 1900 the census entered her as the mother of **seven children born and six living**, and six of them were in the house.
 
@@ -1531,6 +1532,8 @@ Vital information:
 
 Archibald E. Hudkins was born in what is now West Virginia on 10 September 1846 and came as a boy with his parents to Fulton County, Indiana. He married Ella Hudkins — a cousin by surname — at Kewanna on 26 August 1870. For several years he conducted a monument shop in the town. A prominent Democrat, he was beaten for township assessor at the last election by William Lisey by seven votes, and was appointed to the office on 21 January 1915 after Lisey's death; he was already ailing, and died of Bright's disease at his home on the Tuesday morning of 23 February, barely a month into the office.
 
+**His death certificate was filled from something written down.** It gives his birth as 10 September 1846 and his age as 68 years, 5 months and 13 days, which is exactly the interval to the day he died — the mark of a form completed from a record rather than from memory. The informant was his widow, who signed herself Mary Ellen Hudkins; the form names the wife as Mary E. He had been under a physician’s care since the previous 28 December, nearly two months.
+
 ## Bertha Meyer
 
 ID: Bertha_Meyer · Born: 1865-01-15 · Died: 1935-12-18 · Branch: Hudkins · Gen: 5 · Direct ancestor: yes · Region: IN
@@ -1596,6 +1599,7 @@ George B. Martindale was born on 22 March 1839 and married Angeline Cook on 24 J
 ## Philip Frauhiger
 
 ID: Philip_Frauhiger · Born: 1856-05-05 · Died: 1916-07-29 · Branch: Hudkins · Gen: 5 · Direct ancestor: yes · Region: OH → IN
+Father: John Frauhiger (John_Frauhiger) · Mother: Barbara Ann Wife of John Frauhiger (Barbara_Wife_of_John_Frauhiger)
 Confidence: probable
 Summary: Well-known farmer near the Wells-Adams county line, Indiana
 
@@ -1604,18 +1608,22 @@ Vital information:
 - Born: 5 May 1856, Wayne County, Ohio
 - Died: 29 July 1916, Wells County, Indiana
 - Burial: Apostolic Christian Church Cemetery, Indiana
+- Father: John Frauhiger
+- Mother: Barbara Ann Wife of John Frauhiger
 - Spouse: Bertha Meyer
 - Occupation: Farmer
 - Residence: French Township, Adams County, Indiana, in 1870
 - Faith: Apostolic Christian
 
-Philip Frauhiger was born in Wayne County, Ohio, on 5 May 1856 and farmed near the Wells-Adams county line in Indiana. The *Fort Wayne Weekly Sentinel* of 31 July 1916 reported him dead at sixty after an extended illness, "a well-known farmer", survived by a family, with the funeral to be held the Tuesday morning. His Indiana death certificate gives his age as 60 years, 2 months and 24 days.
+Philip Frauhiger was born in Wayne County, Ohio, on 5 May 1856 and farmed in Lancaster Township, Wells County, Indiana. **He died at eight in the evening on 29 July 1916, of cirrhosis of the liver, with chronic nephritis contributory and a duration of three months against the cause.** His age was entered as 60 years, 2 months and 24 days, which reckons from his birth date to the day. His doctor had been attending him a fortnight. He was buried on 1 August at the Christian Apostolic cemetery.
 
-He appears at fourteen in the 1870 census of French Township, Adams County, living with four other Frauhiger children and no parents at all. John was twenty, Ulrich nineteen, Elisabeth thirteen and William eleven, and the five of them shared a dwelling with a second parentless family, the five Roof children, the oldest of whom was twenty. His occupation at fourteen is given as the same three words as his brothers’ — *works on farm*.
+**A notice in the *Fort Wayne Weekly Sentinel* of 31 July 1916** called him "a well-known farmer", dead at sixty after an extended illness and survived by a family, with the funeral to be held the Tuesday morning. **That notice is quoted here from the transcription on his memorial; the newspaper page itself has not been read.** The three months on the certificate is what an extended illness amounts to.
+
+He appears at fourteen in the 1870 census of French Township, Adams County, with his four Frauhiger siblings — John twenty, Ulrich nineteen, Elisabeth thirteen and William eleven — entered after the five Roof children in Frederick Roof’s dwelling. **That was his mother’s house.** His father was dead, and his mother had married Roof in Wells County in February 1867. His occupation at fourteen is the same three words given to his brothers of nineteen and eleven — *works on farm*.
 
 The page says all five were born in Switzerland, but only the eldest is written out; the rest are ditto marks. Ten years later his sister Elizabeth is keeping house for their brother John in Lancaster Township, Wells County, and is entered there as **born in Ohio**, written in full, on a schedule that asked separately for her parents’ birthplaces and was told Switzerland for both. The ditto marks record where the parents came from, not where the children were born, which is what allows the Phillip of fourteen to be the Philip born in Wayne County, Ohio, in May 1856.
 
-Between them the two pages date the family’s crossing to somewhere between about 1851 and 1856 — Ulrich still Swiss-born, Philip not — and put the deaths of both parents before August 1870.
+Between them the two pages date the family’s crossing to somewhere between about 1851 and 1856 — Ulrich still Swiss-born, Philip not. **What looked at first like five children boarded out was his own mother’s household.** His father died between June 1860 and February 1867; his mother remarried and kept all five of them with her.
 
 ## Sophia Mae Schoch
 
@@ -1922,25 +1930,36 @@ Vital information:
 - Burial: Clinton Brick Mennonite Cemetery, Elkhart County, Indiana
 - Father: Jacob Garber
 - Mother: Esther Resch
-- Spouse: Lucy A Hays (m. 1843)
+- Spouse: Lucy Harp (m. 1843)
+- Occupation: Carpenter in 1850; farmer from 1860 onward
+- Residence: Clinton Township, Elkhart County, Indiana, 1850–1880
 - Faith: Mennonite
 
-_Biography not yet written._
+Jacob Garber appears in Clinton Township, Elkhart County, in every federal census from 1850 to 1880, and the four of them together describe a plain ascent. In **1850 he was a carpenter** with the value-of-real-estate column left blank, living with Lucy and three small children; the farmer in the next dwelling is entered at \$1,200. **By 1860 he was a farmer with \$1,200 of land of his own** and \$200 besides, and six children in the house. In 1870 the household holds \$2,000 in land and \$600 in personal estate. In 1880, at 63, he is still farming, with one son of fourteen left at home.
 
-## Lucy A Hays
+## Lucy Harp
 
-ID: Lucy_A_Hays · Born: 1827-02-02 · Died: 1913-03-11 · Branch: Moyer · Gen: 6 · Direct ancestor: yes · Region: PA → IN
+ID: Lucy_Harp · Born: 1827-02-02 · Died: 1913-03-11 · Branch: Moyer · Gen: 6 · Direct ancestor: yes · Region: PA → IN
+Father: John Harp (John_Harp) · Mother: Unknown Wife of John Harp (Unknown_Wife_of_John_Harp)
 Confidence: probable
 Summary: Married at sixteen; mother of eleven, of whom eight survived her
 
 Vital information:
-- Full Name: Lucy A Hays
+- Full Name: Lucy Harp
 - Born: 2 February 1827, Lancaster County, Pennsylvania
 - Died: 11 March 1913, Middlebury, Elkhart County, Indiana
 - Burial: Clinton Brick Mennonite Cemetery, Elkhart County, Indiana
+- Father: John Harp
+- Mother: Unknown Wife of John Harp
 - Spouse: Jacob John Garber (m. 1843)
+- Occupation: Housekeeper; keeping house
+- Residence: Clinton Township, Elkhart County, Indiana, 1850–1880
 
-Lucy Hays was born at Lancaster, Pennsylvania, on 2 February 1827 and married Jacob Garber in 1843, when she was sixteen. Five sons and six daughters were born to them, and three of the sons died before her. She died on 11 March 1913, aged 86 years, 1 month and 9 days, at the home of her daughter Mrs Lewis Cripe two miles north-west of Middlebury, Indiana, survived by six daughters and two sons — among them Mrs Valentine Schrock of Goshen, this line's own.
+Lucy Harp was born in Pennsylvania on 2 February 1827 and married Jacob Garber in 1843, when she was sixteen. Five sons and six daughters were born to them, and three of the sons died before her. She died on 11 March 1913, aged 86 years, 1 month and 9 days, at the home of her daughter Mrs Lewis Cripe two miles north-west of Middlebury, Indiana, survived by six daughters and two sons — among them Mrs Valentine Schrock of Goshen, this line's own.
+
+**She was a widow for fourteen years** and died of pneumonia at Middlebury on 11 March 1913, after ten days’ illness, at eighty-six. Her occupation on the certificate is *Housewife*.
+
+**She kept house in one township for thirty years.** Clinton Township, Elkhart County, holds her in 1850, 1860, 1870 and 1880, through her husband’s rise from a landless carpenter to a farmer with \$2,000 in land.
 
 ## Mary Dangerfield
 
@@ -2064,6 +2083,26 @@ Solomon Culp farmed in **Olive Township**, Elkhart County, and died there on 14 
 
 **He left a will, and it has not been found.** Twelve days after his death his widow asked the Elkhart Circuit Court to appoint an administrator **with the will annexed** — the form of words used when a will exists but names no executor who will serve. **So a will of Solomon Culp is in the Elkhart County records.** For a man who left sixteen children it is the one document most worth having, and this vault records only one of them.
 
+## Barbara Ann Wife of John Frauhiger
+
+ID: Barbara_Wife_of_John_Frauhiger · Born: abt 1825 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: Switzerland → OH → IN
+Confidence: probable
+Summary: Widowed in Ohio, remarried in Indiana, and kept her five children with her
+
+Vital information:
+- Full Name: Barbara Ann Wife of John Frauhiger
+- Born: abt 1825, Switzerland
+- Spouse (1): John Frauhiger
+- Spouse (2): Frederick Roof (m. 23 February 1867, Wells County, Indiana)
+
+Barbara was thirty-five and born in Switzerland when she was enumerated in her husband’s house in East Union Township, Wayne County, Ohio, in June 1860, with four children about her.
+
+**She was widowed, moved to Indiana and married again.** On 18 February 1867 she took out a licence in Wells County under the name **Barbara Ann Frauhiger**, and on the 23rd she married **Frederick Roof**, a Swiss farmer who had children of his own.
+
+**She kept her children with her.** In August 1870 the census of French Township, Adams County, finds all five Frauhigers — John 20, Ulrich 19, Phillip 14, Elisabeth 13 and William 11 — in Frederick Roof’s dwelling, entered after his own five, with Barbara, 45, keeping house. The household that looked for a while like children boarded out was her household, and the man at the head of it was their stepfather.
+
+**Her maiden surname is still unknown.** *Frauhiger* was her first husband’s name and *Roof* her second’s, and no record yet read gives her a third.
+
 ## Barbara Chenoweth
 
 ID: Barbara_Chenoweth · Born: 1802-09-03 · Died: 1871-08-23 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: VA → OH
@@ -2094,6 +2133,8 @@ Vital information:
 - Died: 4 January 1905, Tocsin, Wells County, Indiana
 - Burial: Prairie View Cemetery, Wells County, Indiana
 - Spouse: Samuel Yarger (m. January 1860)
+- Occupation: Housewife
+- Residence: Lancaster Township, Wells County, Indiana, from her marriage in 1860 until her death near Tocsin in 1905
 
 Catherine Archbold, daughter of Joseph and Elwila Archbold, was born in Cuyahoga County, Ohio, on 25 December 1840, and married Samuel Yarger in January 1860. Seven children were born to them, two sons and five daughters, and all seven were living and all but one married when she died on 4 January 1905, aged sixty-four years and ten days. All but one daughter, kept away by affliction, were at the funeral.
 
@@ -2254,6 +2295,28 @@ Vital information:
 
 John C. Hudkins came to Fulton County about 1856 and settled in Union Township, where he served as county commissioner. He and his wife Dorcas Marteney had twelve children, of whom four were living at his death. In December 1896 he went up to Baroda, Michigan, to nurse his sick brother Felix, took ill himself with the kidney complaint that had troubled him for years, and died there on the Tuesday, aged 67.
 
+## John Frauhiger
+
+ID: John_Frauhiger · Born: abt 1825 · Died: bef 1867-02-18 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: Switzerland → OH
+Confidence: probable
+Summary: Swiss emigrant, landless in Wayne County, Ohio, in 1860
+
+Vital information:
+- Full Name: John Frauhiger
+- Born: abt 1825, Switzerland
+- Died: bef 1867-02-18
+- Spouse: Barbara Ann Wife of John Frauhiger
+
+John Frauhiger was thirty-five and born in Switzerland when the census taker reached his house in East Union Township, Wayne County, Ohio, on 19 June 1860. The enumerator wrote the name down as he heard it, *Frowricker*, which is why the household stayed lost for so long.
+
+**He owned nothing the census thought worth recording.** The real-estate column is blank, the personal-estate column holds \$100, and the column for a profession or trade was left empty — unusual for the head of a house, and not explained anywhere on the page.
+
+With him were Barbara, also thirty-five and also Swiss; four children; and an Elizabeth of sixty-nine, born in Switzerland, whom the schedule of 1860 gives no way to place.
+
+**He was dead within seven years.** On 18 February 1867 his wife took out a licence in Wells County, Indiana, to marry Frederick Roof, and she did so under the name Barbara Ann Frauhiger. Nothing found so far says when he died, or where, or what carried him off.
+
+**His name outlived him by fifty-six years.** When his son Philip died in Wells County, Indiana, in July 1916, the certificate asked for the name of the father and was given **John Frauhiger, born Switzerland** — by a grandson, Noah, who cannot have met him. **That is the only trace of him outside the 1860 census**, and it says nothing more than his name and his country.
+
 ## Peter Meyer
 
 ID: Peter_Meyer · Born: abt 1832 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: Switzerland → IN
@@ -2281,22 +2344,28 @@ Vital information:
 - Burial: Shaffer Cemetery, Fulton County, Indiana
 - Spouse: Daniel Hudkins (m. 21 May 1835)
 
-_Biography not yet written._
+Salome Clem married Daniel Hudkins on 21 May 1835 and was still in western Virginia eleven years later, when their son Archibald was born there in September 1846. The family reached Fulton County, Indiana, after that. She outlived Daniel by sixteen years and died at Kewanna on 2 June 1901, aged eighty-five years, five months and twenty-two days by the Rochester Sentinel’s reckoning.
+
+**At Kewanna she was Aunt Sally.** The Sentinel used the name without explaining it, in the way a paper does when its readers need no telling: “Aunt Sally (Salome) Hudkins died Sunday morning”.
 
 ## Samuel Yarger
 
-ID: Samuel_Yarger · Born: 1834-04-16 · Died: 1916-04-15 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: OH → IN
+ID: Samuel_Yarger · Born: 1834-06-15 · Died: 1916-04-15 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: OH → IN
 Confidence: probable
 Summary: Pioneer of north-eastern Wells County, Indiana
 
 Vital information:
 - Full Name: Samuel Yarger
-- Born: 16 April 1834, Perry County, Ohio
+- Born: 15 June 1834, Perry County, Ohio
 - Died: 15 April 1916, Tocsin, Wells County, Indiana
 - Burial: Prairie View Cemetery, Wells County, Indiana
 - Spouse: Catherine Archbold (m. January 1860)
+- Occupation: Farmer, from the age of sixteen; retired farmer at the end
+- Residence: Lancaster Township, Wells County, from 1860; Jefferson Township by 1916
 
-Samuel Yarger was born in Perry County, Ohio, on 16 April 1834 and became, as the *Bluffton Chronicle* called him, a pioneer of the north-eastern part of Wells County, Indiana. He had been living with the tenants of his farm adjoining Tocsin on the south until he fell ill, when he went into the town to his daughter Mrs Thomas Foley's house. He died there at two in the morning of 15 April 1916, the day before his eighty-second birthday, after several weeks' illness from the infirmities of age.
+Samuel Yarger was born in Perry County, Ohio, on 15 June 1834 — his memorial says 16 April, and the reason the page now carries June is set out below — and became, as the *Bluffton Chronicle* called him, a pioneer of the north-eastern part of Wells County, Indiana. He had been living with the tenants of his farm adjoining Tocsin on the south until he fell ill, when he went into the town to his daughter Mrs Thomas Foley's house. He died there at two in the morning of 15 April 1916, two months short of his eighty-second birthday.
+
+**His own certificate is plainer than the obituary and disagrees with it a little.** It calls him a **retired farmer**, widowed, of Jefferson Township, and gives the cause as **organic heart trouble and dropsy of five years’ standing** — not the several weeks the paper described, but a long decline his son Frank, who reported the death, would have watched. His doctor was **J. C. Grandstaff of Preble**, who three months later attended Philip Frauhiger in the same county: two families this line descends from, in one country doctor’s round.
 
 ## Frederick Swope
 
@@ -2546,6 +2615,21 @@ Vital information:
 
 _Biography not yet written._
 
+## John Harp
+
+ID: John_Harp · Branch: Moyer · Gen: 7 · Direct ancestor: yes · Region: PA
+Confidence: probable
+Summary: Named as her father on Lucy Harp’s death certificate, and nothing more
+
+Vital information:
+- Full Name: John Harp
+- Born: Pennsylvania
+- Spouse: Unknown Wife of John Harp
+
+John Harp is known from one line on one record. His daughter Lucy died at Middlebury, Elkhart County, Indiana, on 11 March 1913, and the certificate enters the name of her father as **John Harp** and his birthplace as Pennsylvania.
+
+**Nothing else about him is known here** — no county, no dates, no wife. The same form gives the maiden name of Lucy’s mother as *Unknown*, written in rather than left blank, so whoever reported the death knew him and did not know her.
+
 ## John Holderman
 
 ID: John_Holderman · Born: 1812-06-06 · Died: 1887-06-18 · Branch: Moyer · Gen: 7 · Direct ancestor: yes · Region: OH → IN
@@ -2668,6 +2752,18 @@ Vital information:
 
 _Biography not yet written._
 
+## Unknown Wife of John Harp
+
+ID: Unknown_Wife_of_John_Harp · Branch: Moyer · Gen: 7 · Direct ancestor: yes
+Confidence: uncertain
+Summary: Wife of John Harp; her name is not yet established
+
+Vital information:
+- Full Name: Unknown Wife of John Harp
+- Spouse: John Harp
+
+Nothing is known of her but that John Harp had a wife and that she was the mother of the child or children listed below. The page exists so the sibship has somewhere to hang; naming her is open work.
+
 ## Bennet Hudkins
 
 ID: Bennet_Hudkins · Born: 1787-04-10 · Died: 1859-07-05 · Branch: Hudkins · Gen: 7 · Direct ancestor: yes · Region: MD → IN
@@ -2710,12 +2806,16 @@ Vital information:
 - Full Name: Elijah Moore
 - Born: abt 1811, Ohio
 - Spouse: Catharine Wife of Elijah Moore
-- Occupation: Farmer
+- Occupation: Farmer; no real estate of his own in 1860
 - Residence: Colerain Township, Ross County, Ohio, in 1850; Bement, Piatt County, Illinois, by 1860
 
 Elijah Moore was farming in Colerain Township, Ross County, Ohio, in 1850, with a wife and seven children all born in that state. He was thirty-nine, which puts his birth about 1811.
 
 By the summer of 1860 the family had gone west to Bement, in Piatt County, Illinois, where he is **E. Moore, 49, farmer**, with a personal estate of \$500. Eight of the nine people in the house had been born in Ohio and the baby in Illinois, which dates the move to about 1859. **His daughter Eliza Jane and her husband were living in the very next dwelling**, having married in that county the year before.
+
+**He farmed, and he owned no land.** The 1860 schedule has a column for the value of real estate and a second for personal estate. His real-estate column is **blank**; the \$500 is personal property alone. That is not the ordinary state of a farmer on that page. Of the four other farming households enumerated around him, William Gulliford is down for \$5,000 in land, J. C. Nicholas for \$9,000, William Stewart for about \$4,300 and William Slaughter for \$3,000. **Elijah Moore was working ground that belonged to somebody else**, and so was his son-in-law Frank Shock in the dwelling beyond, who has no real estate and \$200.
+
+**His three eldest sons were hired hands.** John, 25, George, about 20, and Jacob, 17, are each entered as farm labourers. A landless farmer with three grown sons working for wages is the plainest reason a family of nine crossed into Illinois, and a year on the prairie had not yet bought them any ground.
 
 ## Henry Hudkins
 
