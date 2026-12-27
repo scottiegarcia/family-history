@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-27 from the family-history website. 238 people, 21 of them living or recent and shown by name only.
+Generated 2026-12-27 from the family-history website. 240 people, 21 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -140,7 +140,7 @@ How to read it:
 | Charles_Cook | Charles Cook | M | abt 1818 |  | Hudkins | 6 | yes | Germany → IN |  |  | probable | Hanover-born farmer in Miami County, Indiana, with a hired hand and $4,000 of land |
 | Daniel_Hudkins | Daniel Hudkins | M | 1811 | 1885-09-22 | Hudkins | 6 | yes | VA → IN | Henry_Hudkins | Mary_Isner | probable | Came from western Virginia to Fulton County, Indiana |
 | Dorcas_Marteney | Dorcas Marteney | F | 1830-12-26 | 1892-09-17 | Hudkins | 6 | yes | WV → IN |  |  | probable | Mother of twelve in Union Township, Fulton County, Indiana |
-| Eliza_Jane_Moore | Eliza Jane Moore | F | 1837-05-08 | 1905-12-04 | Hudkins | 6 | yes | OH → IN |  |  | probable | Widow of Franklin Schoch; died at Ossian, Indiana, within a year of him |
+| Eliza_Jane_Moore | Eliza Jane Moore | F | 1837-05-08 | 1905-12-04 | Hudkins | 6 | yes | OH → IN | Elijah_Moore | Catharine_Wife_of_Elijah_Moore | probable | Widow of Franklin Schoch; died at Ossian, Indiana, within a year of him |
 | Elizabeth_Moser | Elizabeth Moser | F | abt 1843 |  | Hudkins | 6 | yes | Switzerland → IN |  |  | probable | Swiss-born wife of Peter Meyer, of Wells County, Indiana |
 | Franklin_Henry_Schoch | Franklin Henry Schoch | M | 1834-01-03 | 1901-06-27 | Hudkins | 6 | yes | OH → IN |  |  | probable | A farmer who never owned the ground; a day labourer at the end |
 | Jesse_Martindale | Jesse Martindale | M | 1798-05-16 | 1873-12-24 | Hudkins | 6 | yes | SC → OH | Moses_Martindale | Unknown_Wife_of_Moses_Martindale | probable | Born in Union County, South Carolina; farmed in Warren County, Ohio |
@@ -171,6 +171,8 @@ How to read it:
 | Susanna_Albert | Susanna Albert | F |  |  | Moyer | 7 | yes | PA |  |  | uncertain | Wife of Abraham Moyer of Lancaster County, Pennsylvania |
 | Susannah_Godshalk_Buzzard | Susannah Godshalk Buzzard | F | 1790-03-18 | 1863-06-02 | Moyer | 7 | yes | PA → OH | George_Bossart_Buzzard | Rachel_Godshalk | probable | Minister's wife of the Longenecker congregation, Holmes County, Ohio |
 | Bennet_Hudkins | Bennet Hudkins | M | 1787-04-10 | 1859-07-05 | Hudkins | 7 | yes | MD → IN |  |  | probable | Private of Virginia militia in the War of 1812; settled in Fulton County |
+| Catharine_Wife_of_Elijah_Moore | Catharine Wife of Elijah Moore | F | abt 1815 |  | Hudkins | 7 | yes | OH → IL |  |  | uncertain | Ohio-born mother of nine; her maiden name was never written down |
+| Elijah_Moore | Elijah Moore | M | abt 1811 |  | Hudkins | 7 | yes | OH → IL |  |  | probable | Ohio farmer who moved his family to the Illinois prairie about 1859 |
 | Henry_Hudkins | Henry Hudkins | M | 1784-03-11 | 1850-06-11 | Hudkins | 7 | yes | MD → WV |  |  | probable | Maryland-born farmer of Barbour County, father of nine |
 | Mary_Isner | Mary Isner | F | 1791-09-03 | 1869-11-12 | Hudkins | 7 | yes | WV → IN |  |  | probable | Followed her children from Barbour County to Fulton County, Indiana |
 | Moses_Martindale | Moses Martindale | M | 1777-01-26 | 1861-02-10 | Hudkins | 7 | yes | IN |  |  | probable | Of the Martindale family of South Carolina and Ohio |

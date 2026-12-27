@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-27 from the family-history website. 238 people, 21 of them living or recent and shown by name only.
+Generated 2026-12-27 from the family-history website. 240 people, 21 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -1606,9 +1606,16 @@ Vital information:
 - Burial: Apostolic Christian Church Cemetery, Indiana
 - Spouse: Bertha Meyer
 - Occupation: Farmer
+- Residence: French Township, Adams County, Indiana, in 1870
 - Faith: Apostolic Christian
 
 Philip Frauhiger was born in Wayne County, Ohio, on 5 May 1856 and farmed near the Wells-Adams county line in Indiana. The *Fort Wayne Weekly Sentinel* of 31 July 1916 reported him dead at sixty after an extended illness, "a well-known farmer", survived by a family, with the funeral to be held the Tuesday morning. His Indiana death certificate gives his age as 60 years, 2 months and 24 days.
+
+He appears at fourteen in the 1870 census of French Township, Adams County, living with four other Frauhiger children and no parents at all. John was twenty, Ulrich nineteen, Elisabeth thirteen and William eleven, and the five of them shared a dwelling with a second parentless family, the five Roof children, the oldest of whom was twenty. His occupation at fourteen is given as the same three words as his brothers’ — *works on farm*.
+
+The page says all five were born in Switzerland, but only the eldest is written out; the rest are ditto marks. Ten years later his sister Elizabeth is keeping house for their brother John in Lancaster Township, Wells County, and is entered there as **born in Ohio**, written in full, on a schedule that asked separately for her parents’ birthplaces and was told Switzerland for both. The ditto marks record where the parents came from, not where the children were born, which is what allows the Phillip of fourteen to be the Philip born in Wayne County, Ohio, in May 1856.
+
+Between them the two pages date the family’s crossing to somewhere between about 1851 and 1856 — Ulrich still Swiss-born, Philip not — and put the deaths of both parents before August 1870.
 
 ## Sophia Mae Schoch
 
@@ -2158,6 +2165,7 @@ Dorcas Marteney married John C. Hudkins and bore twelve children, seven of them 
 ## Eliza Jane Moore
 
 ID: Eliza_Jane_Moore · Born: 1837-05-08 · Died: 1905-12-04 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: OH → IN
+Father: Elijah Moore (Elijah_Moore) · Mother: Catharine Wife of Elijah Moore (Catharine_Wife_of_Elijah_Moore)
 Confidence: probable
 Summary: Widow of Franklin Schoch; died at Ossian, Indiana, within a year of him
 
@@ -2166,6 +2174,8 @@ Vital information:
 - Born: 8 May 1837, Ross County, Ohio
 - Died: 4 December 1905, Lancaster Township, Wells County, Indiana
 - Burial: Murray Cemetery, Wells County, Indiana
+- Father: Elijah Moore
+- Mother: Catharine Wife of Elijah Moore
 - Spouse: Franklin Henry Schoch (m. 20 March 1859, Piatt County, Illinois)
 - Occupation: House wife
 
@@ -2674,6 +2684,38 @@ Vital information:
 - Military: Private, Captain Nathan Davis's Company, Virginia Militia, 23 February – 3 March 1815
 
 Bennet Hudkins was born in Maryland on 10 April 1787, a son of Bennett Hudkins and Sarah "Nancy" Anglin. He served eleven days in the War of 1812, as a private in Captain Nathan Davis's company of Virginia militia between 23 February and 3 March 1815, at eight dollars a month, and was paid three dollars and five cents for it. He married Sarah Anglin in Greenbrier County in December 1814 and died in Fulton County, Indiana, on 5 July 1859.
+
+## Catharine Wife of Elijah Moore
+
+ID: Catharine_Wife_of_Elijah_Moore · Born: abt 1815 · Branch: Hudkins · Gen: 7 · Direct ancestor: yes · Region: OH → IL
+Confidence: uncertain
+Summary: Ohio-born mother of nine; her maiden name was never written down
+
+Vital information:
+- Full Name: Catharine Wife of Elijah Moore
+- Born: abt 1815, Ohio
+- Spouse: Elijah Moore
+
+**This page exists because her children need a mother and nobody recorded her name.** She is *Catharine*, 35, in the 1850 census of Colerain Township, Ross County, Ohio, and *C. Moore*, 46, at Bement, Piatt County, Illinois, in 1860. Both entries make her Ohio-born, about 1815.
+
+**Her maiden name has not been found.** When her daughter Eliza Jane died in 1905 the informant — Eliza’s own son-in-law — was asked for it and answered **“Don’t Know”**, written out on the form. That is the only time anyone is known to have been asked.
+
+## Elijah Moore
+
+ID: Elijah_Moore · Born: abt 1811 · Branch: Hudkins · Gen: 7 · Direct ancestor: yes · Region: OH → IL
+Confidence: probable
+Summary: Ohio farmer who moved his family to the Illinois prairie about 1859
+
+Vital information:
+- Full Name: Elijah Moore
+- Born: abt 1811, Ohio
+- Spouse: Catharine Wife of Elijah Moore
+- Occupation: Farmer
+- Residence: Colerain Township, Ross County, Ohio, in 1850; Bement, Piatt County, Illinois, by 1860
+
+Elijah Moore was farming in Colerain Township, Ross County, Ohio, in 1850, with a wife and seven children all born in that state. He was thirty-nine, which puts his birth about 1811.
+
+By the summer of 1860 the family had gone west to Bement, in Piatt County, Illinois, where he is **E. Moore, 49, farmer**, with a personal estate of \$500. Eight of the nine people in the house had been born in Ohio and the baby in Illinois, which dates the move to about 1859. **His daughter Eliza Jane and her husband were living in the very next dwelling**, having married in that county the year before.
 
 ## Henry Hudkins
 
