@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-27 from the family-history website. 244 people, 21 of them living or recent and shown by name only.
+Generated 2026-12-28 from the family-history website. 245 people, 22 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -83,7 +83,7 @@ How to read it:
 | John_C_Hudkins_1878 | John C. Hudkins | M | 1878-08-14 | 1950-05-05 | Hudkins | 4 | yes | IN | Archibald_E_Hudkins | Ella_Hudkins | probable | Restaurant owner at Kewanna and then Knox, Indiana |
 | Noah_Fred_Frauhiger | Noah Fred Frauhiger | M | 1882-12-23 | 1966-03-09 | Hudkins | 4 | yes | IN | Philip_Frauhiger | Bertha_Meyer | probable | Father of ten; of Adams and Wells counties, Indiana |
 | Jesus_Reynoso | Jesus Reynoso | F |  |  | Garcia | 5 | yes | Mexico |  |  | uncertain | Her surname is the one her son carried in the middle of his name |
-| Longina_Diaz | Longina Diaz | F | 1876-03-15 | 1962-07-09 | Garcia | 5 | yes | Mexico → AZ | Pedro_Diaz | Andrea_Alvarez | confirmed | Born in Mexico in 1876; the grandmother who swore to five Arizona births thirty years after the fact |
+| Longina_Diaz | Longina Diaz | F | bet 1879 and 1882 | 1962-07-09 | Garcia | 5 | yes | Mexico → AZ | Pedro_Diaz | Andrea_Alvarez | confirmed | Born at Chihuahua about 1880; the grandmother who swore to five Arizona births thirty years after the fact |
 | Louisa_Escalante | Louisa Escalante | F | 1860-02 | 1935-12-18 | Garcia | 5 | yes | Mexico |  |  | probable | Of Arizpe, Sonora; came to Arizona about 1880 and reached Winkelman about 1912 |
 | Ramon_Escalante | Ramon Escalante | M | 1840-05 |  | Garcia | 5 | yes | Mexico |  |  | probable | Farmer at Winkelman, Arizona; came from Mexico in 1870 and naturalised |
 | Rufino_Ledesma | Rufino Ledesma | M | abt 1865 |  | Garcia | 5 | yes | Mexico |  |  | probable | Father of Consuelo Ledesma; named on her 1970 death certificate |
@@ -249,6 +249,7 @@ How to read it:
 | Unknown_Wife_of_Marcus_Oberholtzer | Unknown Wife of Marcus Oberholtzer | F |  |  | Moyer | 10 | yes |  |  |  | uncertain | Wife of Marcus Oberholtzer; her name is not yet established |
 | Carmen_Rivera | Carmen Rivera | F | abt 1856 |  | Garcia |  |  | Mexico |  |  | probable | Of La Noria de Landavazo, Sonora; mother of Ventura Martinez |
 | Cheryl_Ann_Garcia | Cheryl Ann Garcia | F | (private) | (private) | Garcia |  |  |  |  |  |  |  |
+| Dorothy_Elaine_Baker | Dorothy Elaine Baker | F | (private) | (private) | Garcia |  |  |  |  |  |  |  |
 | Felix_Chaves | Felix Chaves | M | 1883-05-18 | 1952-10-01 | Garcia |  |  | Mexico |  |  | probable | Of Superior, Arizona; second husband of Maria Escalante and stepfather of Ernesto Escalante Garcia |
 | Filomeno_Martinez | Filomeno Martinez | M | abt 1844 |  | Garcia |  |  | Mexico |  |  | probable | Stock-raiser of La Noria de Landavazo, Sonora; father of Ventura Martinez |
 | Ventura_Ribera_Martinez | Ventura Ribera Martinez | M | 1896-03-15 | 1973-07-14 | Garcia |  |  | Mexico → AZ | Filomeno_Martinez | Carmen_Rivera | probable | Magma Copper miner of Superior, Arizona; second husband of Consuelo Ledesma |

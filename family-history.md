@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-27 from the family-history website. 244 people, 21 of them living or recent and shown by name only.
+Generated 2026-12-28 from the family-history website. 245 people, 22 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -86,7 +86,8 @@ Vital information:
 - Burial: Fairview Cemetery, Superior, Pinal County, Arizona
 - Father: Ernesto Escalante Garcia
 - Mother: Helen Inocencia Padilla
-- Spouse: JoAnn Fallon (licence 27 December 1960, Maricopa County, Arizona)
+- Spouse (1): JoAnn Fallon (licence 27 December 1960, Maricopa County, Arizona)
+- Spouse (2): Dorothy Elaine Baker (licence no. 174628, issued 27 November 1989, Richland County, South Carolina)
 
 Ernesto David Garcia was born at 6.56 on the morning of 14 October 1937 at Superior, Arizona, a Pinal County copper-mining town, the first child of Ernesto Escalante Garcia, a motor man in the mine, and Helen Inocencia Padilla. He was named for his father, and went by David — which is what a household with two Ernesto Garcias in it tends to produce, and what his grave marker records. He married JoAnn Fallon and was the father of Sean David Garcia.
 
@@ -1094,14 +1095,14 @@ She is known from one line of an index: the parents of José Padilla, on the Ju�
 
 ## Longina Diaz
 
-ID: Longina_Diaz · Born: 1876-03-15 · Died: 1962-07-09 · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico → AZ
+ID: Longina_Diaz · Born: bet 1879 and 1882 · Died: 1962-07-09 · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico → AZ
 Father: Pedro Diaz (Pedro_Diaz) · Mother: Andrea Alvarez (Andrea_Alvarez)
 Confidence: confirmed
-Summary: Born in Mexico in 1876; the grandmother who swore to five Arizona births thirty years after the fact
+Summary: Born at Chihuahua about 1880; the grandmother who swore to five Arizona births thirty years after the fact
 
 Vital information:
 - Full Name: Longina Diaz
-- Born: 15 March 1876, Chihuahua, Chihuahua, Mexico
+- Born: bet 1879 and 1882, Chihuahua, Chihuahua, Mexico
 - Died: 9 July 1962, Magma Hospital, Superior, Pinal County, Arizona
 - Burial: Fairview Cemetery, Superior, Pinal County, Arizona
 - Father: Pedro Diaz
@@ -1109,7 +1110,7 @@ Vital information:
 - Spouse: Rufino Ledesma
 - Residence: 35 Rainbow Drive, Superior, Pinal County, Arizona
 
-**She was born in Mexico on 15 March 1876** and came to Arizona with her daughter, who was eight in about 1905. Unlike her daughter she became a **United States citizen**.
+**She was born at Chihuahua, between 1879 and 1882**, and came to Arizona with her daughter, who was eight in about 1905. Unlike her daughter she became a **United States citizen**.
 
 **This family’s paperwork rests on her memory.** She was at her granddaughter Helen’s birth at Sonora in December 1914, and thirty years later, in her late sixties, she swore the affidavits that put Helen and four more grandchildren on the Arizona register for the first time. Without her, five people in this family would have no documented birth.
 
@@ -1682,7 +1683,7 @@ Vital information:
 - Born: Guadalupe y Calvo, Chihuahua, Mexico
 - Spouse: Pedro Diaz
 
-She is named as the mother on her daughter Longina’s 1962 death certificate, born in Mexico. Her daughter was born in 1876.
+She is named as the mother on her daughter Longina’s 1962 death certificate, born in Mexico. Her daughter was born about 1880.
 
 With her husband Pedro Diaz she is the furthest this tree reaches into Mexico. Nothing else about her is known.
 
@@ -1697,7 +1698,7 @@ Vital information:
 - Born: Mexico D.F.
 - Spouse: Andrea Alvarez
 
-He is named on his daughter’s 1962 death certificate, with his birthplace given as **Mexico D.F.** — Mexico City. His daughter was born in 1876, so he belongs to the generation born around the 1840s or 1850s.
+He is named on his daughter’s 1962 death certificate, with his birthplace given as **Mexico D.F.** — Mexico City. His daughter was born about 1880, so he belongs to the generation born around the 1840s or 1850s.
 
 He is, with his wife, the furthest back this family reaches on the Mexican side. The surname is written indistinctly on the certificate, closer to *Haz* than *Diaz*; it is read as **Diaz** because his daughter is entered under that surname when her own daughter's death was registered eight years later.
 
