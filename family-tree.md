@@ -86,7 +86,7 @@ How to read it:
 | Longina_Diaz | Longina Diaz | F | 1876-03-15 | 1962-07-09 | Garcia | 5 | yes | Mexico → AZ | Pedro_Diaz | Andrea_Alvarez | confirmed | Born in Mexico in 1876; the grandmother who swore to five Arizona births thirty years after the fact |
 | Louisa_Escalante | Louisa Escalante | F | 1860-02 | 1935-12-18 | Garcia | 5 | yes | Mexico |  |  | probable | Of Arizpe, Sonora; came to Arizona about 1880 and reached Winkelman about 1912 |
 | Ramon_Escalante | Ramon Escalante | M | 1840-05 |  | Garcia | 5 | yes | Mexico |  |  | probable | Farmer at Winkelman, Arizona; came from Mexico in 1870 and naturalised |
-| Rufino_Ledesma | Rufino Ledesma | M |  |  | Garcia | 5 | yes | Mexico |  |  | probable | Father of Consuelo Ledesma; named on her 1970 death certificate |
+| Rufino_Ledesma | Rufino Ledesma | M | abt 1865 |  | Garcia | 5 | yes | Mexico |  |  | probable | Father of Consuelo Ledesma; named on her 1970 death certificate |
 | Salustino_Padilla | Salustino Padilla | M |  |  | Garcia | 5 | yes | Mexico |  |  | uncertain | Named only once, on his son's marriage registration at Juárez |
 | Anna_McHugh | Anna McHugh | F |  |  | Fallon | 5 | yes | Ireland → NY |  |  | probable | Mother of Anna O'Neill of Buffalo, New York |
 | Anne_Gannon | Anne Gannon | F | abt 1836 | 1896-11-16 | Fallon | 5 | yes | Ireland → WV | Thomas_Gannon | Anna_Gannon | probable | Irish-born mother of seven at Preston County, West Virginia; the only person on this line whose own parents are named by a record |
@@ -112,7 +112,7 @@ How to read it:
 | Philip_Frauhiger | Philip Frauhiger | M | 1856-05-05 | 1916-07-29 | Hudkins | 5 | yes | OH → IN | John_Frauhiger | Barbara_Wife_of_John_Frauhiger | probable | Well-known farmer near the Wells-Adams county line, Indiana |
 | Sophia_Mae_Schoch | Sophia Mae Schoch | F | 1867-11-10 | 1950-12-10 | Hudkins | 5 | yes | IN | Franklin_Henry_Schoch | Eliza_Jane_Moore | probable | Of Tocsin and Huntington, Indiana |
 | William_John_Yarger | William John Yarger | M | 1865-01-29 | 1943-12-31 | Hudkins | 5 | yes | IN | Samuel_Yarger | Catherine_Archbold | probable | A Wells County farmer who ended up managing a feed store at Warsaw |
-| Andrea_Alvarez | Andrea Alvarez | F |  |  | Garcia | 6 | yes | Mexico |  |  | probable | Mother of Longina Diaz; born in Mexico |
+| Andrea_Alvarez | Andrea Alvarez | F |  |  | Garcia | 6 | yes | Mexico |  |  | probable | A widow of Guadalupe y Calvo who gave consent for her fifteen-year-old daughter to marry at Chihuahua in 1895 |
 | Pedro_Diaz | Pedro Diaz | M |  |  | Garcia | 6 | yes | Mexico |  |  | probable | Born at Mexico City; father of Longina Diaz |
 | Andrew_Jackson_Stoner | Andrew Jackson Stoner | M | 1827-06-15 | 1906-12-02 | Fallon | 6 | yes | PA | Isaac_Stoner | Unknown_Wife_of_Isaac_Stoner | probable | Blacksmith of Pocahontas, Somerset County, and the “Squire” of his wife's obituary; Clara Stoner's father |
 | Anna_Gannon | Anna Gannon | F |  |  | Fallon | 6 | yes | Ireland |  |  | uncertain | Named as the mother of Anne Gannon on her 1896 death register; the surname given is probably her married one |

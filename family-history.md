@@ -90,7 +90,7 @@ Vital information:
 
 Ernesto David Garcia was born at 6.56 on the morning of 14 October 1937 at Superior, Arizona, a Pinal County copper-mining town, the first child of Ernesto Escalante Garcia, a motor man in the mine, and Helen Inocencia Padilla. He was named for his father, and went by David — which is what a household with two Ernesto Garcias in it tends to produce, and what his grave marker records. He married JoAnn Fallon and was the father of Sean David Garcia.
 
-He died on 14 August 1990, aged 52, and was buried at Fairview Cemetery in the town he was born in. His grave is marked by a stamped metal funeral-home plate on a stake, not a headstone, reading E DAVID GARCIA with the two dates and nothing else. Most of the fifty-two years between the two dates are still blank: nothing says where he lived after the early 1960s, what he did for a living, or where he died.
+He died on 14 August 1990, aged 52, and was buried at Fairview Cemetery in the town he was born in. His grave is marked by a stamped metal funeral-home plate on a stake, not a headstone, reading E DAVID GARCIA with the two dates and nothing else. **He had come home to die, though nobody could have known that.** He had been back in Arizona **nine months**, at **426 Moffett Street in Superior**, after living in **South Carolina**; he was in **management, in retail**; and he died of a heart attack at the Good Samaritan Medical Center in Phoenix at eight in the morning, with an autopsy performed. The town is at both ends of his life.
 
 **He got out of Superior and into a university.** He registered for the draft eight weeks after his eighteenth birthday as a **student at Arizona State College, Tempe**, and at Tempe he was **president of the sophomore class in 1956-57**, sitting in the student senate — the only elected office any ancestor in this vault is known to have held. **He went by Dave.**
 
@@ -703,13 +703,14 @@ Summary: Born at Chihuahua in 1897 and in Arizona from about 1905; mother of Hel
 Vital information:
 - Full Name: Consuelo Ledesma
 - Born: 15 March 1897, Chihuahua, Mexico
-- Immigrated: About 1905, from Mexico, aged about eight
+- Immigrated: About 1905, from Mexico, aged about eight; lawfully admitted for permanent residence at El Paso, Texas, on 6 May 1924, on foot
 - Died: 4 April 1970, Pinal General Hospital, Florence, Pinal County, Arizona
 - Burial: Fairview Cemetery, Superior, Pinal County, Arizona
 - Father: Rufino Ledesma
 - Mother: Longina Diaz
 - Spouse (1): Jose Reynosa Padilla
 - Spouse (2): Ventura Ribera Martinez (m. 7 August 1927, Superior)
+- Occupation: Housewife
 - Residence: 26 Rainbow Street, Superior, Pinal County, Arizona
 
 **She was born at Chihuahua on 15 March 1897 and brought to Arizona as a small child.** Her death certificate puts her sixty-five years in the state, which makes her arrival about **1905**, when she was eight. She never took American citizenship: after sixty-five years the same form still enters her as a **citizen of Mexico**.
@@ -859,7 +860,7 @@ Thomas Fallon was born in **Preston County, West Virginia, about 1869**, the son
 
 He married Annie, a New Yorker four years his senior who already had a grown son. In 1910 four other women were living in the house with them, which reads like a boarding house.
 
-**He was crushed between two railway cars.** The *Vindicator* carried the fullest account two days later, with his photograph: he was uncoupling cars in the McGuffey Street yards at three in the morning when a coupling rod refused to work, he fell between the cars, and they came together on him. Gillen and McVean’s ambulance was sent for, and he was dead before it arrived.{VIND 1912} The certificate reads *“Traumatic — run over by R.R. train on the Lake Shore”*, with **accidental** written beneath and shock and hæmorrhage contributory. The Lake Shore and Michigan Southern ran through Youngstown, and he had worked the railroads his whole life. He died on **28 October 1912**, aged forty-two, and was buried two days later at Sharon, Pennsylvania, where his stepson had been born. Regis was eight and Thomas five. The form was filled in by the stepson, **William Brice of 67 Wick Place**. He lies at **Calvary Cemetery, Youngstown**, in Section 4 (H), Lot 70, with his wife, her son by her first marriage, that son's wife, and a grandson who lived one day. Annie was keeping the house alone, and entered as a widow, when the enumerator came in 1920.
+**He was crushed between two railway cars.** The *Vindicator* carried the fullest account two days later, with his photograph: he was uncoupling cars in the McGuffey Street yards at three in the morning when a coupling rod refused to work, he fell between the cars, and they came together on him. Gillen and McVean’s ambulance was sent for, and he was dead before it arrived. The certificate reads *“Traumatic — run over by R.R. train on the Lake Shore”*, with **accidental** written beneath and shock and hæmorrhage contributory. The Lake Shore and Michigan Southern ran through Youngstown, and he had worked the railroads his whole life. He died on **28 October 1912**, aged forty-two, and was buried two days later at Sharon, Pennsylvania, where his stepson had been born. Regis was eight and Thomas five. The form was filled in by the stepson, **William Brice of 67 Wick Place**. He lies at **Calvary Cemetery, Youngstown**, in Section 4 (H), Lot 70, with his wife, her son by her first marriage, that son's wife, and a grandson who lived one day. Annie was keeping the house alone, and entered as a widow, when the enumerator came in 1920.
 
 ## Thomas R. O'Leary
 
@@ -1100,7 +1101,7 @@ Summary: Born in Mexico in 1876; the grandmother who swore to five Arizona birth
 
 Vital information:
 - Full Name: Longina Diaz
-- Born: 15 March 1876, Mexico
+- Born: 15 March 1876, Chihuahua, Chihuahua, Mexico
 - Died: 9 July 1962, Magma Hospital, Superior, Pinal County, Arizona
 - Burial: Fairview Cemetery, Superior, Pinal County, Arizona
 - Father: Pedro Diaz
@@ -1155,14 +1156,16 @@ He is the furthest back this line reaches, and he is the great-grandfather of Er
 
 ## Rufino Ledesma
 
-ID: Rufino_Ledesma · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
+ID: Rufino_Ledesma · Born: abt 1865 · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
 Confidence: probable
 Summary: Father of Consuelo Ledesma; named on her 1970 death certificate
 
 Vital information:
 - Full Name: Rufino Ledesma
-- Born: Mexico
+- Born: abt 1865, Mexico
 - Spouse: Longina Diaz
+- Occupation: Labourer at odd jobs, on his own account
+- Residence: A rented house at Clifton, Graham County, Arizona Territory, in 1910
 
 He is known from one line on his daughter’s death certificate, where the clerk wrote his surname **Ledsman**. His wife Longina outlived him — she was a widow by 1962, and the informant at her own death could not supply his name at all.
 
@@ -1285,7 +1288,7 @@ Vital information:
 
 He was born in Ireland, somewhere between 1819 and 1833 depending on which census you believe, and he brought his family to America in 1865 or 1866. The date can be fixed within a year or two without any emigration record at all: his daughter Anne, born about 1864, was born in Ireland, and his son John, born about 1867, was born in West Virginia. The crossing falls between the two.
 
-In 1870 he was at **Kingwood**, in Preston County in the north-eastern mountains of West Virginia, with his wife Anne and five children, the elder three of them Irish-born. Ten years later the household was at **Reno District** in the same county, with seven children in it.{FAL 1880} Preston County in those decades meant the Baltimore and Ohio Railroad, which had been driven through it, and Irish labour had built much of it. His son Thomas grew up to be a railroader and was killed by a train at forty-two.
+In 1870 he was at **Kingwood**, in Preston County in the north-eastern mountains of West Virginia, with his wife Anne and five children, the elder three of them Irish-born. Ten years later the household was at **Reno District** in the same county, with seven children in it. Preston County in those decades meant the Baltimore and Ohio Railroad, which had been driven through it, and Irish labour had built much of it. His son Thomas grew up to be a railroader and was killed by a train at forty-two.
 
 A third record has him, and only just: the Preston County register of births enters his son Michael in September 1871 as the child of **Patrick Farlen** of Kingwood District. It gives his age as a dash.
 
@@ -1640,6 +1643,7 @@ Vital information:
 - Father: Franklin Henry Schoch
 - Mother: Eliza Jane Moore
 - Spouse: William John Yarger (m. 1886)
+- Occupation: Housewife; clerk in the family's Warsaw bakery in 1920
 
 Sophia Schoch married William Yarger in 1886 and they farmed in Lancaster Township, Wells County. In June 1900 the census entered her as the mother of **five children born and five living**, and all five were in the house: twin daughters of twelve, and three boys of ten, seven and two.
 
@@ -1660,7 +1664,7 @@ Vital information:
 - Father: Samuel Yarger
 - Mother: Catherine Archbold
 - Spouse: Sophia Mae Schoch (m. 1886)
-- Occupation: Farmer in Lancaster Township, Wells County, in 1900; manager of a feed store at Warsaw, on his own account, in 1940
+- Occupation: Farmer in Lancaster Township, Wells County, owning his farm free of mortgage in 1910; keeper of a retail bakery at Warsaw on his own account by 1920; manager of a feed store at Warsaw at the end
 - Residence: Lancaster Township, Wells County, Indiana, 1900; Warsaw, Kosciusko County, by 1920
 
 William Yarger farmed in Lancaster Township, Wells County. In June 1900 he was thirty-four, married fourteen years, with five children at home — and the census records the farm as **owned free of mortgage**, which for a man of that age was not nothing.
@@ -1671,11 +1675,11 @@ William Yarger farmed in Lancaster Township, Wells County. In June 1900 he was t
 
 ID: Andrea_Alvarez · Branch: Garcia · Gen: 6 · Direct ancestor: yes · Region: Mexico
 Confidence: probable
-Summary: Mother of Longina Diaz; born in Mexico
+Summary: A widow of Guadalupe y Calvo who gave consent for her fifteen-year-old daughter to marry at Chihuahua in 1895
 
 Vital information:
 - Full Name: Andrea Alvarez
-- Born: Mexico
+- Born: Guadalupe y Calvo, Chihuahua, Mexico
 - Spouse: Pedro Diaz
 
 She is named as the mother on her daughter Longina’s 1962 death certificate, born in Mexico. Her daughter was born in 1876.

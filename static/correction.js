@@ -1,10 +1,10 @@
-// Keeps the footer's "Spotted a mistake?" link pointing at what the reader is
-// actually looking at.
+// Keeps the "Spotted a mistake?" links (top bar and footer) pointing at what
+// the reader is actually looking at.
 //
 // The link is rendered server-side with the subject of the PAGE that was
 // loaded. On a desktop screen, though, clicking a person opens them in the
 // side panel instead of navigating: the URL gains ?panel=<slug> but the page,
-// and so the footer, stays the one underneath. A reader who spots an error in
+// and so the rendered links, stay the one underneath. A reader who spots an error in
 // the panel and clicks the link would send a correction naming the tree page
 // they started from, which is the one page their mail is not about.
 //
@@ -23,12 +23,9 @@
 // have opened one.
 (function () {
   function start() {
-    var link = document.querySelector("a.site-correction");
-    if (!link) return;
-
-    var email = link.getAttribute("data-email");
-    var pageSubject = link.getAttribute("data-subject") || "";
-    if (!email) return;
+    // There is one in the top bar and one in the footer; both need the handler.
+    var links = document.querySelectorAll("a.site-correction");
+    if (!links.length) return;
 
     // The panel's own heading, when a panel is open and on screen. Reading the
     // rendered name rather than un-slugging ?panel= keeps punctuation the slug
@@ -40,16 +37,21 @@
       return name ? name.textContent.trim() : "";
     }
 
-    link.addEventListener("click", function () {
-      var subject = openPanelName() || pageSubject;
-      link.href =
-        "mailto:" + email +
-        "?subject=" + encodeURIComponent("Correction: " + subject) +
-        "&body=" + encodeURIComponent("\n\n---\nPage: " + location.href);
+    Array.prototype.forEach.call(links, function (link) {
+      var email = link.getAttribute("data-email");
+      var pageSubject = link.getAttribute("data-subject") || "";
+      if (!email) return;
+      link.addEventListener("click", function () {
+        var subject = openPanelName() || pageSubject;
+        link.href =
+          "mailto:" + email +
+          "?subject=" + encodeURIComponent("Correction: " + subject) +
+          "&body=" + encodeURIComponent("\n\n---\nPage: " + location.href);
+      });
     });
   }
 
-  // This script is loaded in <head>, so the footer does not exist yet.
+  // This script is loaded in <head>, so the links do not exist yet.
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();

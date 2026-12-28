@@ -2074,6 +2074,49 @@ main.content {
    chrome mirrors the branch filter's. All rows share the same padding and hover
    highlight so the panel reads as one menu. */
 .settings-menu { position: relative; display: flex; }
+/* "Spotted a mistake?" in the top bar. The footer carries the same link, but a
+   reader notices an error where the error is, not at the bottom of the page,
+   so this one is in front of them the whole time. Label from 900px up; below
+   that the top bar is tight and it falls back to the pencil alone, which keeps
+   its title and aria-label. */
+.topbar-correction {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.45rem;
+  margin-right: 0.15rem;
+  border-radius: 4px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.82rem;
+  white-space: nowrap;
+  line-height: 1;
+}
+.topbar-correction:hover { color: var(--accent); background: var(--border); }
+.topbar-correction svg { flex: 0 0 auto; }
+.topbar-correction-label { display: none; }
+@media (min-width: 900px) { .topbar-correction-label { display: inline; } }
+
+/* The menu's copy is the labelled one on small screens; above 900px the top
+   bar carries its own label and this would be a second entry saying the same. */
+.nav-correction { display: none; }
+@media (max-width: 899px) {
+  .nav-correction {
+    display: block;
+    text-align: left;
+    white-space: nowrap;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.45rem 0.5rem;
+    margin-top: 0.3rem;
+    border-top: 1px solid var(--border);
+    padding-top: 0.6rem;
+    color: var(--text-muted);
+    text-decoration: none;
+  }
+  .nav-correction:hover { color: var(--accent); }
+}
+
 .settings-btn {
   background: none;
   border: none;
