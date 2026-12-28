@@ -23,7 +23,7 @@ Summary: Son of Jim and Debbie Moyer; died young
 
 Vital information:
 - Full Name: Jimmy Moyer
-- Died: abt 2005
+- Died: about 2005
 - Father: Jim Moyer
 - Mother: Debbie Moyer
 
@@ -464,7 +464,7 @@ Summary: Elder brother of Ernesto Escalante Garcia
 
 Vital information:
 - Full Name: Rosalio Garcia
-- Born: abt 1908, Arizona
+- Born: about 1908, Arizona
 - Father: Mercedes Garcia
 - Mother: Maria Escalante
 
@@ -773,7 +773,7 @@ Summary: Labourer; came from Mexico to Arizona in 1900
 
 Vital information:
 - Full Name: Mercedes Garcia
-- Born: abt 1870, Mexico
+- Born: about 1870, Mexico
 - Immigrated: 1900, from Mexico; still an alien in 1910
 - Spouse: Maria Escalante (m. abt 1907)
 - Occupation: Labourer
@@ -846,7 +846,7 @@ Summary: Railroader, born in West Virginia about 1870 to Irish parents; died at 
 
 Vital information:
 - Full Name: Thomas Fallon
-- Born: abt 1869, Preston County, West Virginia
+- Born: about 1869, Preston County, West Virginia
 - Died: 28 October 1912, Youngstown, Mahoning County, Ohio
 - Burial: Calvary Cemetery, Youngstown, Mahoning County, Ohio (Section 4 (H), Lot 70)
 - Father: Patrick Fallon
@@ -1102,7 +1102,7 @@ Summary: Born at Chihuahua about 1880; the grandmother who swore to five Arizona
 
 Vital information:
 - Full Name: Longina Diaz
-- Born: bet 1879 and 1882, Chihuahua, Chihuahua, Mexico
+- Born: between 1879 and 1882, Chihuahua, Chihuahua, Mexico
 - Died: 9 July 1962, Magma Hospital, Superior, Pinal County, Arizona
 - Burial: Fairview Cemetery, Superior, Pinal County, Arizona
 - Father: Pedro Diaz
@@ -1163,7 +1163,7 @@ Summary: Father of Consuelo Ledesma; named on her 1970 death certificate
 
 Vital information:
 - Full Name: Rufino Ledesma
-- Born: abt 1865, Mexico
+- Born: about 1865, Mexico
 - Spouse: Longina Diaz
 - Occupation: Labourer at odd jobs, on his own account
 - Residence: A rented house at Clifton, Graham County, Arizona Territory, in 1910
@@ -1207,7 +1207,7 @@ Summary: Irish-born mother of seven at Preston County, West Virginia; the only p
 
 Vital information:
 - Full Name: Anne Gannon
-- Born: abt 1836, Ireland
+- Born: about 1836, Ireland
 - Died: 16 November 1896, Rowlesburg, Preston County, West Virginia
 - Father: Thomas Gannon
 - Mother: Anna Gannon
@@ -1251,8 +1251,8 @@ Summary: Irish-born mother of Thomas R. O'Leary; the surname given is her marrie
 
 Vital information:
 - Full Name: Hanora O'Leary
-- Born: abt 1831, Ireland
-- Died: bet 1880 and 1900
+- Born: about 1831, Ireland
+- Died: between 1880 and 1900
 - Spouse: Thomas O'Leary
 
 She was forty-nine in 1880, **born in Ireland**, keeping house at Du Bois in Clearfield County with her husband Thomas and five children — four sons in the mines and a daughter of three. Her son gave her name as **Nora** when he married in 1903; the census writes it **Hanora**, and both stand for Honora.
@@ -1284,7 +1284,7 @@ Summary: Irish-born head of a household at Preston County, West Virginia, in 187
 
 Vital information:
 - Full Name: Patrick Fallon
-- Born: bet 1819 and 1833, Ireland
+- Born: between 1819 and 1833, Ireland
 - Spouse: Anne Gannon
 
 He was born in Ireland, somewhere between 1819 and 1833 depending on which census you believe, and he brought his family to America in 1865 or 1866. The date can be fixed within a year or two without any emigration record at all: his daughter Anne, born about 1864, was born in Ireland, and his son John, born about 1867, was born in West Virginia. The crossing falls between the two.
@@ -1303,7 +1303,7 @@ Summary: Farmer and justice of the peace at Garrett, Pennsylvania; father of Mar
 
 Vital information:
 - Full Name: Samuel Joshua McKenzie
-- Born: abt 1843, Pennsylvania
+- Born: about 1843, Pennsylvania
 - Spouse: Clara Agnes Stoner
 - Occupation: Farmer at Garrett, Somerset County, Pennsylvania, in 1880
 
@@ -2096,7 +2096,7 @@ Summary: Widowed in Ohio, remarried in Indiana, and kept her five children with 
 
 Vital information:
 - Full Name: Barbara Ann Wife of John Frauhiger
-- Born: abt 1825, Switzerland
+- Born: about 1825, Switzerland
 - Spouse (1): John Frauhiger
 - Spouse (2): Frederick Roof (m. 23 February 1867, Wells County, Indiana)
 
@@ -2151,7 +2151,7 @@ Summary: Charles Cook's wife; could not read or write; known under two given nam
 
 Vital information:
 - Full Name: Catherine Keller
-- Born: abt 1819, Pennsylvania
+- Born: about 1819, Pennsylvania
 - Spouse: Charles Cook
 
 She was forty-one in June 1860, which puts her birth about 1819, and she was born in **Pennsylvania**. She kept house for Charles Cook in Richland Township, Miami County, Indiana, with four children at home and a hired labourer.
@@ -2166,7 +2166,7 @@ Summary: Hanover-born farmer in Miami County, Indiana, with a hired hand and $4,
 
 Vital information:
 - Full Name: Charles Cook
-- Born: abt 1818, Kingdom of Hanover
+- Born: about 1818, Kingdom of Hanover
 - Spouse: Catherine Keller
 - Occupation: Farmer
 - Residence: Richland Township, Miami County, Indiana, in 1860; post office Chili
@@ -2237,7 +2237,7 @@ Summary: Swiss-born wife of Peter Meyer, of Wells County, Indiana
 
 Vital information:
 - Full Name: Elizabeth Moser
-- Born: abt 1843, Switzerland
+- Born: about 1843, Switzerland
 - Spouse: Peter Meyer
 
 Elizabeth Moser was born in Switzerland about 1843 and was keeping house on her husband’s farm in Harrison Township, Wells County, in 1870, aged twenty-seven. Her name and her Swiss birth come from the death certificate of her daughter Bertha.
@@ -2308,8 +2308,8 @@ Summary: Swiss emigrant, landless in Wayne County, Ohio, in 1860
 
 Vital information:
 - Full Name: John Frauhiger
-- Born: abt 1825, Switzerland
-- Died: bef 1867-02-18
+- Born: about 1825, Switzerland
+- Died: before 1867-02-18
 - Spouse: Barbara Ann Wife of John Frauhiger
 
 John Frauhiger was thirty-five and born in Switzerland when the census taker reached his house in East Union Township, Wayne County, Ohio, on 19 June 1860. The enumerator wrote the name down as he heard it, *Frowricker*, which is why the household stayed lost for so long.
@@ -2330,7 +2330,7 @@ Summary: Swiss-born farmer in Harrison Township, Wells County, Indiana
 
 Vital information:
 - Full Name: Peter Meyer
-- Born: abt 1832, Switzerland
+- Born: about 1832, Switzerland
 - Spouse: Elizabeth Moser
 - Occupation: Farmer, Harrison Township, Wells County, Indiana
 
@@ -2380,7 +2380,7 @@ Summary: A butcher and drover of Berlin Borough, born in Hesse-Darmstadt; Margar
 
 Vital information:
 - Full Name: Frederick Swope
-- Born: abt 1791, Hesse-Darmstadt, Germany
+- Born: about 1791, Hesse-Darmstadt, Germany
 - Immigrated: Before 1832, when his daughter was born in Somerset County; the year itself is not recorded
 - Spouse: Barbara Swope
 - Occupation: Butcher at Berlin Borough, Somerset County, in 1850; a drover there by 1860
@@ -2794,7 +2794,7 @@ Summary: Ohio-born mother of nine; her maiden name was never written down
 
 Vital information:
 - Full Name: Catharine Wife of Elijah Moore
-- Born: abt 1815, Ohio
+- Born: about 1815, Ohio
 - Spouse: Elijah Moore
 
 **This page exists because her children need a mother and nobody recorded her name.** She is *Catharine*, 35, in the 1850 census of Colerain Township, Ross County, Ohio, and *C. Moore*, 46, at Bement, Piatt County, Illinois, in 1860. Both entries make her Ohio-born, about 1815.
@@ -2809,7 +2809,7 @@ Summary: Ohio farmer who moved his family to the Illinois prairie about 1859
 
 Vital information:
 - Full Name: Elijah Moore
-- Born: abt 1811, Ohio
+- Born: about 1811, Ohio
 - Spouse: Catharine Wife of Elijah Moore
 - Occupation: Farmer; no real estate of his own in 1860
 - Residence: Colerain Township, Ross County, Ohio, in 1850; Bement, Piatt County, Illinois, by 1860
@@ -3499,7 +3499,7 @@ Summary: Philadelphia County settler whose 1756 will was proved in June 1757
 
 Vital information:
 - Full Name: Johann Hennz
-- Born: abt 1694
+- Born: about 1694
 - Died: June 1757, Philadelphia County, Pennsylvania
 - Burial: Fuhrman's Graveyard, Pennsylvania
 - Spouse: Unknown Wife of Johann Hennz
@@ -3733,7 +3733,7 @@ Summary: Of Hilltown Township, Bucks County; outlived her husband's 1806 will
 Vital information:
 - Full Name: Elizabeth Fretz
 - Born: 19 July 1739, Bucks County, Pennsylvania
-- Died: aft 1806, Bucks County, Pennsylvania
+- Died: after 1806, Bucks County, Pennsylvania
 - Burial: Blooming Glen Mennonite Meetinghouse Graveyard, Bucks County, Pennsylvania
 
 _Biography not yet written._
@@ -3926,7 +3926,7 @@ Summary: Of La Noria de Landavazo, Sonora; mother of Ventura Martinez
 
 Vital information:
 - Full Name: Carmen Rivera
-- Born: abt 1856, Villa de Horcasitas, Sonora, Mexico
+- Born: about 1856, Villa de Horcasitas, Sonora, Mexico
 - Spouse: Filomeno Martinez
 
 Carmen Rivera was born in the Villa de Horcasitas, Sonora, about 1856, and was forty when her husband registered four of their children in April 1896. She was living with him on the rancho at **La Noria de Landavazo**, and both of them were natives of the same villa. **One of the witnesses to the registration was a Miguel Rivera of about seventy**, of the same villa, who may well have been her father or her uncle; the record does not say.
@@ -3960,7 +3960,7 @@ Summary: Stock-raiser of La Noria de Landavazo, Sonora; father of Ventura Martin
 
 Vital information:
 - Full Name: Filomeno Martinez
-- Born: abt 1844, Villa de Horcasitas, Sonora, Mexico
+- Born: about 1844, Villa de Horcasitas, Sonora, Mexico
 - Spouse: Carmen Rivera
 - Occupation: Criador, a stock-raiser, on his own rancho
 
@@ -4013,7 +4013,7 @@ Summary: Frederick Swope's wife in 1850 and 1860; possibly, but not provably, Ma
 
 Vital information:
 - Full Name: Barbara Swope
-- Born: abt 1809, Pennsylvania
+- Born: about 1809, Pennsylvania
 - Spouse: Frederick Swope
 
 She was forty-one in 1850 and fifty-one in 1860, keeping house at Berlin Borough with a husband twenty-three years older than herself. The later schedule gives her birthplace as **Pennsylvania**.
@@ -4047,7 +4047,7 @@ Summary: Isaac Stoner's widow, keeping house at Brothersvalley in 1850; the surn
 
 Vital information:
 - Full Name: Elizabeth Stoner
-- Born: abt 1787, Pennsylvania
+- Born: about 1787, Pennsylvania
 - Spouse: Isaac Stoner
 
 Her husband’s will of January 1845 leaves her his personal property for her life, and names her **Elizabeth Stoner**. Five years later the census found her at **Brothersvalley Township**, a widow of sixty-three, keeping house with her married daughter Drusilla Mouer and a three-year-old Kimmel child.
