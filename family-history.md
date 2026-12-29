@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-28 from the family-history website. 249 people, 22 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 261 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -13,6 +13,25 @@ How to read it:
 - Confidence is how well this person's own identity and facts are established: confirmed, probable, or uncertain.
 - Living or recently born people show their name and parents only.
 - This is family-tree research, not DNA. Where a line has no parents listed, the research has not yet found them.
+
+## Jeremy Garcia
+
+ID: Jeremy_Garcia · Died: bef 2018-03 · Branch: Garcia · Gen: 0 · Region: AZ
+Father: Kevin Charles Garcia (Kevin_Garcia) · Mother: Cheryl Ann Garcia (Cheryl_Ann_Garcia)
+Confidence: probable
+Summary: A son of Kevin Charles Garcia who died before his father, and whose death is fixed by a count of grandchildren rather than by any record
+
+Vital information:
+- Full Name: Jeremy Garcia
+- Died: before 2018-03
+- Father: Kevin Charles Garcia
+- Mother: Cheryl Ann Garcia
+
+**He is named once, among the dead.** His father’s obituary of 2022 says Kevin was *preceded in death by his parents and son, Jeremy Garcia*. That single clause is everything this tree holds about him: no date, no place, no age.
+
+**His death is dated by arithmetic.** His grandmother’s obituary of March 2018 counts her **seven** grandchildren. Sean’s three and Kelly’s one make four; Kevin’s four would make eight. **Seven is right only if Jeremy was already dead when she died**, because an obituary counts the living. So he died before March 2018.
+
+**That is inference, and it is the only kind of evidence there is here.** It is also tight: there is no other way to make the two notices agree.
 
 ## Jimmy Moyer
 
@@ -343,6 +362,27 @@ Carmen Martinez was born at Superior, Arizona, on 12 October 1930, the second ch
 
 **She is one of the sisters Helen’s obituary counted.** That notice of 1988 gave Helen three surviving sisters where this vault knew only two, and Carmen and the second Consuelo are the half-sisters who make up the number. Her own obituary settles the count from the other end: four sisters and three brothers, named one by one.
 
+## Consuelo Martinez
+
+ID: Consuelo_Martinez_1933 · Born: 1933-11-29 · Branch: Garcia · Gen: 3 · Region: AZ
+Father: Ventura Ribera Martinez (Ventura_Ribera_Martinez) · Mother: Consuelo Ledesma (Consuelo_Ledesma)
+Confidence: confirmed
+Summary: A daughter of Ventura Martinez and Consuelo Ledesma, named for her mother, and living at Superior as Mrs. Connie Ruiz in 1970
+
+Vital information:
+- Full Name: Consuelo Martinez
+- Born: 29 November 1933, Superior, Pinal County, Arizona
+- Father: Ventura Ribera Martinez
+- Mother: Consuelo Ledesma
+- Spouse: A man surnamed **Ruiz**, married before 1970; his given name is not recorded in anything held here
+- Residence: The family house at Superior, Pinal County, Arizona, in 1940 and 1950
+
+Born at **Superior on 29 November 1933** and **named for her mother**, which is why two Consuelo Martinezes share these records and why this page carries her birth year in its name.
+
+She was **seven** in 1940 and **sixteen** in 1950, at home both times.
+
+**She is Mrs. Connie Ruiz of Superior**, one of the five daughters surviving her mother in April 1970, alive at thirty-six. *Connie* is the ordinary American shortening of *Consuelo*, and she is the only daughter the name can belong to: Helen, Reyna, Carmen and Mary are each named separately in the same sentence, and Sally Teresa did not live.
+
 ## Ernesto Escalante Garcia
 
 ID: Ernesto_Escalante_Garcia · Born: 1909-09-16 · Died: 2006-06-12 · Branch: Garcia · Gen: 3 · Direct ancestor: yes · Region: AZ
@@ -371,6 +411,28 @@ He went to the copper mine at Superior and stayed. He was there by 1935, already
 They set up at **207 Stansbery Street** and were still there fifteen years later, by which time he had come off the locomotive and was mining at the face forty-eight hours a week. Four, and probably five, children were born in that house. He registered for the draft in October 1940 but there is no sign yet that he served.
 
 He died on 12 June 2006 at **La Mesa**, outside San Diego, at the age of ninety-six. How and when he came to California is not known, and nothing found so far says who was with him at the end.
+
+## Filomeno Martinez
+
+ID: Filomeno_Martinez_1928 · Born: 1928-06-09 · Branch: Garcia · Gen: 3 · Region: AZ
+Father: Ventura Ribera Martinez (Ventura_Ribera_Martinez) · Mother: Consuelo Ledesma (Consuelo_Ledesma)
+Confidence: confirmed
+Summary: The first child of Ventura Martinez and Consuelo Ledesma, named for his grandfather, and gone from the record after 1950
+
+Vital information:
+- Full Name: Filomeno Martinez
+- Born: 9 June 1928, Superior, Pinal County, Arizona
+- Father: Ventura Ribera Martinez
+- Mother: Consuelo Ledesma
+- Residence: The family house on Pinal Avenue, Superior, Pinal County, Arizona, through 1940
+
+Born at **Superior on 9 June 1928**, the eldest of the five children Consuelo Ledesma bore to Ventura Martinez, and **named for his grandfather, the stock-raiser of La Noria de Landavazo in Sonora**.Filomeno Martinez
+
+**No census ever spelt his name the same way twice.** He is **Phillip** at about two in 1930 and **Philipmeno** at twelve in 1940 — an enumerator reaching for an unfamiliar Spanish name and getting halfway. The form his family used is the one on this page, because it is his grandfather’s.
+
+**By April 1950 he had left the house**, at twenty-two, while the three youngest were still at home. That is the last record of him here.
+
+**He was probably dead by 1970.** His mother’s obituary of April 1970 counts her survivors exactly — five daughters and **three sons**, naming Joe Padilla, Jesse Padilla and **Tony Martinez**. **Filomeno is not among them.** A notice that counts thirty-four grandchildren and thirty-four great-grandchildren is unlikely to mislay a living son.
 
 ## Helen Inocencia Padilla
 
@@ -587,6 +649,30 @@ Vital information:
 
 Thomas Aloysius Fallon was born at 58 Shenango Street in Sharon, Pennsylvania, at twenty to ten on the evening of 7 March 1907, the third and last child his mother bore and the second by Thomas Fallon, a railroad conductor of Youngstown. His father was killed in the Lake Shore yards when the boy was five. He was working at Youngstown Sheet & Tube in 1940, living near enough to his mother’s house at 67 Wick Oval to give her as the person who would always know where he was. By 1951 he had gone west to Portland, Oregon. He died at a retirement home in Vancouver, Washington on 26 April 1994, aged 87, of a cancer that had begun in the prostate, and was cremated two days later. He had been an electrician for Bonneville, the federal power authority on the Columbia, and he left a son, William Fallon, of Vancouver.
 
+## William F. Brice
+
+ID: William_F_Brice · Born: 1887-11-30 · Died: 1919-12-19 · Branch: Fallon · Gen: 3 · Region: OH
+Mother: Anna O'Neill (Anna_O_Neill)
+Confidence: confirmed
+Summary: Anna O’Neill’s eldest son, a Youngstown steelworker, and the stepson who gave the information on Thomas Fallon’s death certificate
+
+Vital information:
+- Full Name: William F. Brice
+- Born: 30 November 1887, Sharon, Mercer County, Pennsylvania
+- Died: 19 December 1919, Youngstown, Mahoning County, Ohio
+- Burial: Calvary Cemetery, Youngstown, Mahoning County, Ohio, 22 December 1919
+- Mother: Anna O'Neill
+- Spouse: **Catherine O’Connell Brice**, who survived him
+- Occupation: Steelworker at Youngstown
+
+**He was born a day after his mother’s wedding.** Licence no. 768 was taken out at Mercer County on 11 November 1887 and the marriage of Charles Brice and Annie O’Neil was solemnised at Sharon on the 29th; **William was born there on 30 November**. His mother was twenty-one and a dressmaker, his father twenty-nine and a nail feeder from Ironton in Lawrence County, Ohio.
+
+**His father is a surname and a trade and nothing more.** Nothing yet says whether Charles Brice died or the marriage ended; by about 1902 his mother had married **Thomas Fallon**, and William grew up a stepson in that house.
+
+**His name is on the worst day in this family’s record.** When Thomas Fallon was killed in the Youngstown railway yards in October 1912, **it was William who gave the particulars to the registrar** — entered as *Wm F Bryce*, of 67 Wick Place, who had known the dead man about ten years. **He gave the father’s name as John and could not give the mother’s at all.** He was twenty-four, and he was a stepson reaching for names he had only ever heard.
+
+**He outlived his stepfather by seven years.** He was a steelworker at Youngstown and died there on **19 December 1919, aged thirty-one**, and was buried at **Calvary** on the 22nd — the same cemetery that holds his mother’s lot. He left a widow, **Catherine O’Connell Brice**.
+
 ## Audrey M Shank
 
 ID: Audrey_M_Shank · Born: 1908-10-09 · Died: 1986-07-12 · Branch: Moyer · Gen: 3 · Direct ancestor: yes · Region: IN
@@ -674,7 +760,7 @@ Vital information:
 - Spouse (3): Gail Clark Lundgren (1917–2000) (m. 13 October 1968, Elkhart)
 - Occupation: Retired from CTS Corporation, the Elkhart electronics maker, in 1976, after twenty-five years or more
 
-Lucille Mae Frauhiger was born at Bluffton, in Wells County, Indiana, on 21 March 1915, one of the ten children of Noah Fred Frauhiger and Estina Yarger. She married Walter D. Hudkins in 1936 and had three children by him. She married twice more, in 1958 to Ora A. Shank and in 1968 to Gail Clark Lundgren, and she died at Wakarusa on 22 April 2014 in her hundredth year.
+Lucille Mae Frauhiger was born at Bluffton, in Wells County, Indiana, on 21 March 1915, one of the eleven children of Noah Fred Frauhiger and Estina Yarger. She married Walter D. Hudkins in 1936 and had three children by him. She married twice more, in 1958 to Ora A. Shank and in 1968 to Gail Clark Lundgren, and she died at Wakarusa on 22 April 2014 in her hundredth year.
 
 **She had a working life, which nothing else here records.** She finished school at **Warsaw High School in 1933**, the year after her family moved north out of Wells County, and **retired from CTS Corporation at Elkhart in 1976** with long enough service to belong to its Quarter Century Club. She was sixty-one, and she lived another thirty-eight years.
 
@@ -787,17 +873,18 @@ He is the furthest back this line reaches.
 
 ## Maclovia Ledesma
 
-ID: Maclovia_Ledesma · Born: abt 1902 · Branch: Garcia · Gen: 4 · Region: AZ
+ID: Maclovia_Ledesma · Born: 1902-09-02 · Died: 1985-10 · Branch: Garcia · Gen: 4 · Region: AZ
 Father: Rufino Ledesma (Rufino_Ledesma) · Mother: Longina Diaz (Longina_Diaz)
 Confidence: confirmed
 Summary: A daughter of Rufino Ledesma and Longina Diaz, born in Arizona and living at Superior into her late sixties
 
 Vital information:
 - Full Name: Maclovia Ledesma
-- Born: about 1902, Arizona
+- Born: 2 September 1902, Arizona
+- Died: October 1985
 - Father: Rufino Ledesma
 - Mother: Longina Diaz
-- Spouse: A man surnamed **Gonzales** or **Gonzalez**, married before 1962; his given name is not recorded in anything held here
+- Spouse: **Frank Gonzales**, married **20 September 1921** at Florence, Pinal County, Arizona, before a justice of the peace
 - Residence: The family house at Superior, Pinal County, Arizona, in 1920
 
 Born in **Arizona about 1902**, and so **the eldest of the children born after the family crossed** — her elder sister Maria was born in Mexico and did not follow until 1909. She was **seventeen** and at home in January 1920.
@@ -886,7 +973,7 @@ Vital information:
 - Burial: Calvary Cemetery, Youngstown, Mahoning County, Ohio (Section 4 (H), Lot 70)
 - Father: Moses O'Neill
 - Mother: Anna McHugh
-- Spouse (1): Charles H. Brice (m. by 1886)
+- Spouse (1): **Charles H. Brice**, a nail feeder of Ironton, Lawrence County, Ohio, married **29 November 1887** at Sharon — the day before their son was born
 - Spouse (2): Thomas Fallon
 - Residence: 67 Wick Oval, Youngstown, Ohio — the house she came to about 1906, where her husband was living when he was killed in 1912, and where she died in 1951
 
@@ -899,6 +986,84 @@ She was born in **New York about 1867** and was forty-three, and four years olde
 Thomas died in October 1912, when she was about forty-five, and she kept the house on alone. In January 1920 she was head of her own household in the same ward, entered as a widow, with Regis fifteen and Thomas thirteen at home; William, her eldest, had gone.
 
 **She lived another thirty-one years** and died at Youngstown on 2 June 1951, aged eighty-five, and was buried in the family lot at Calvary Cemetery with her husband and her eldest son.
+
+## Anne Fallon
+
+ID: Anne_Fallon_1864 · Born: abt 1864 · Branch: Fallon · Gen: 4 · Region: WV
+Father: Patrick Fallon (Patrick_Fallon) · Mother: Anne Gannon (Anne_Gannon)
+Confidence: confirmed
+Summary: A daughter of Patrick Fallon and Anne Gannon, whose birthplace changes between the two censuses
+
+Vital information:
+- Full Name: Anne Fallon
+- Born: about 1864, Ireland or West Virginia
+- Father: Patrick Fallon
+- Mother: Anne Gannon
+
+Born about **1864**, and **the two censuses disagree about where**. She is **six and Ireland-born** in July 1870 and **fourteen and West Virginia-born** in 1880.
+
+**That one word decides when this family crossed.** If Anne was born in Ireland about 1864, the Fallons were still there in 1864 and reached West Virginia between then and John’s birth about 1867. If she was born in West Virginia, they were already across by 1864, and the crossing moves back by at least three years.
+
+**The 1870 sheet is the better witness.** It was written on 20 July 1870, closer to the event, and it is consistent with the household’s whole shape: the three elder girls Ireland, the younger children West Virginia, with the line falling between Anne and John. **This page follows 1870 and records the conflict rather than resolving it.**
+
+She shares her mother’s given name, which is why this page carries a year.
+
+## Bridget Fallon
+
+ID: Bridget_Fallon · Born: abt 1858 · Branch: Fallon · Gen: 4 · Region: WV
+Father: Patrick Fallon (Patrick_Fallon) · Mother: Anne Gannon (Anne_Gannon)
+Confidence: confirmed
+Summary: The eldest child of Patrick Fallon and Anne Gannon, born in Ireland and gone from the household by 1880
+
+Vital information:
+- Full Name: Bridget Fallon
+- Born: about 1858, Ireland
+- Father: Patrick Fallon
+- Mother: Anne Gannon
+
+Born in **Ireland about 1858**, the eldest of the seven children of Patrick Fallon and Anne Gannon, and **old enough to remember the crossing**. She was **twelve** in July 1870, at home in the Kingwood District of Preston County, West Virginia.
+
+**By 1880 she is gone.** The family is at Reno, and the household holds Mary, Annie, John, Thomas, Michael and Margaret — but not Bridget, who would have been about twenty-two. At that age a daughter leaves a household by marrying, by going into service, or by dying, and **nothing here says which**.
+
+She is the only one of the seven who appears in one census and not the other.
+
+## John Fallon
+
+ID: John_Fallon · Born: abt 1867 · Branch: Fallon · Gen: 4 · Region: WV
+Father: Patrick Fallon (Patrick_Fallon) · Mother: Anne Gannon (Anne_Gannon)
+Confidence: confirmed
+Summary: A son of Patrick Fallon and Anne Gannon, two years older than Thomas, and the likeliest source of an error on Thomas's death certificate
+
+Vital information:
+- Full Name: John Fallon
+- Born: about 1867, West Virginia
+- Father: Patrick Fallon
+- Mother: Anne Gannon
+
+Born in **West Virginia about 1867**, the eldest of the children born after the family reached America. He was **three** in July 1870 and **twelve** in 1880.
+
+**His name may be the reason his brother’s death certificate is wrong.** When Thomas Fallon was killed at Youngstown in October 1912, the informant was **William Brice, his stepson**, who had known him about ten years. Brice gave Thomas’s father as **John Fallon** and could not give his mother’s name at all. **Two censuses give the father as Patrick, with a brother John two years Thomas’s elder.** A stepson asked at speed after a fatal accident, reaching for a name he had heard in the family, is far likelier to produce the brother than the father.
+
+**That is an argument, not a record.** It is the best explanation the evidence supports, and the tree follows the censuses.
+
+## Margaret Fallon
+
+ID: Margaret_Fallon · Born: abt 1874 · Branch: Fallon · Gen: 4 · Region: WV
+Father: Patrick Fallon (Patrick_Fallon) · Mother: Anne Gannon (Anne_Gannon)
+Confidence: confirmed
+Summary: The youngest child of Patrick Fallon and Anne Gannon, born in West Virginia
+
+Vital information:
+- Full Name: Margaret Fallon
+- Born: about 1874, West Virginia
+- Father: Patrick Fallon
+- Mother: Anne Gannon
+
+Born in **West Virginia about 1874**, the youngest of the seven. She was **five** in 1880 at Reno and does not appear on the 1870 sheet because she had not been born.
+
+**She is the only one of the children for whom the 1870 census is evidence of absence rather than presence**, and her birth year is fixed by that as much as by her age in 1880: after July 1870, and about 1874 by the later sheet.
+
+**Her brothers and sisters, in order:** Bridget about 1858, Mary about 1860, Anne about 1864, John about 1867, **Thomas in 1869**, Michael in September 1871 and Margaret about 1874.
 
 ## Margaret Mary McKenzie
 
@@ -925,6 +1090,44 @@ She was thirty-nine in 1910, living at Garrett in Somerset County with Thomas O�
 **She had been widowed in 1898**, when her first husband John Lenhart died on 20 September, leaving her with a son of about a year. Thomas O’Leary had been widowed six months before her, in March of the same year. They married at **Meyersdale** on **4 February 1903**, and Josephine was born that November.
 
 She died at Youngstown on **11 August 1933**, aged sixty-three, and is buried at Calvary Cemetery. **Two of her four children had already died**: Robert at thirteen in November 1918, of pneumonia following influenza, and Samuel of tuberculosis in 1934 would follow her by fifteen months. She died of cirrhosis of the liver, and her husband signed the certificate.
+
+## Mary Fallon
+
+ID: Mary_Fallon · Born: abt 1860 · Branch: Fallon · Gen: 4 · Region: WV
+Father: Patrick Fallon (Patrick_Fallon) · Mother: Anne Gannon (Anne_Gannon)
+Confidence: confirmed
+Summary: A daughter of Patrick Fallon and Anne Gannon, born in Ireland and the eldest still at home in 1880
+
+Vital information:
+- Full Name: Mary Fallon
+- Born: about 1860, Ireland
+- Father: Patrick Fallon
+- Mother: Anne Gannon
+
+Born in **Ireland about 1860**. She was **ten** in July 1870 in the Kingwood District and **sixteen** in 1880 at Reno, by then **the eldest child left in the house**.
+
+**The two ages do not quite agree** — ten in 1870 and sixteen in 1880 is six years across ten — and that is ordinary in census ages, which were given by whoever answered the door. Her birth falls somewhere between about 1860 and 1864.
+
+**Her brothers and sisters, in order:** Bridget about 1858, Mary about 1860, Anne about 1864, John about 1867, **Thomas in 1869**, Michael in September 1871 and Margaret about 1874.
+
+## Michael Fallon
+
+ID: Michael_Fallon · Born: 1871-09-17 · Branch: Fallon · Gen: 4 · Region: WV
+Father: Patrick Fallon (Patrick_Fallon) · Mother: Anne Gannon (Anne_Gannon)
+Confidence: confirmed
+Summary: A son of Patrick Fallon and Anne Gannon, and the only one of the seven with a birth record
+
+Vital information:
+- Full Name: Michael Fallon
+- Born: 17 September 1871, Kingwood District, Preston County, West Virginia
+- Father: Patrick Fallon
+- Mother: Anne Gannon
+
+Born on **17 September 1871** in the **Kingwood District of Preston County**, and **the only one of these seven children whose birth is on a register**. The clerk wrote the surname **Farlen** and set his mother down as **Anngannen** — one word for Anne Gannon.
+
+**Those misspellings are worth more than a correct entry would be.** They show how the name sounded to a West Virginia clerk in 1871, and they are a warning about what to search for: Fallon, Follon, Fahlon, Farlen, Faloon.
+
+He was **eight** in 1880 at Reno. He is not in the Kingwood household of July 1870, because he had not been born.
 
 ## Thomas Fallon
 
@@ -1108,7 +1311,7 @@ Clara D. Martindale was born on 2 September 1878, the daughter of George Bean Ma
 ID: Estina_Catherine_Yarger · Born: 1887-06-29 · Died: 1974-01-16 · Branch: Hudkins · Gen: 4 · Direct ancestor: yes · Region: IN
 Father: William John Yarger (William_John_Yarger) · Mother: Sophia Mae Schoch (Sophia_Mae_Schoch)
 Confidence: probable
-Summary: Mother of ten children born between 1907 and the late 1920s
+Summary: Mother of eleven children born between 1907 and 1930
 
 Vital information:
 - Full Name: Estina Catherine Yarger
@@ -1120,7 +1323,7 @@ Vital information:
 - Spouse: Noah Fred Frauhiger (m. 13 April 1907, Tocsin, Wells County, Indiana)
 - Faith: Apostolic Christian; buried from the Yoder-Culp funeral home by the minister of the Milford Apostolic Christian Church, who had buried her husband eight years before
 
-Estina Yarger was born at **Bluffton**, in Wells County, on 29 June 1887, and married Noah Frauhiger at Tocsin in April 1907, when she was nineteen. They had ten children between 1907 and the late 1920s, and in 1932 the family left Wells County for Goshen.
+Estina Yarger was born at **Bluffton**, in Wells County, on 29 June 1887, and married Noah Frauhiger at Tocsin in April 1907, when she was nineteen. They had eleven children between 1907 and 1930, and in 1932 the family left Wells County for Goshen.
 
 **The church is the one thing her records say about her beyond the children.** The minister at both her husband’s funeral and her own came from the **Milford Apostolic Christian Church** — the American body of a Swiss movement, which fits a couple whose surnames both come out of the Swiss-German settlement in Wells County.
 
@@ -1163,7 +1366,7 @@ Vital information:
 - Occupation: Sheriff of Wells County, Indiana, for two terms in the 1920s; an auctioneer at Bluffton from at least 1918, and a salesman on his own account by 1942
 - Residence: 604 East Walnut Street, Goshen, Elkhart County, Indiana, where he had lived since 1932
 
-Noah Frauhiger was born in Adams County, Indiana, two days before Christmas 1882, the son of Philip Frauhiger and Bertha Meyers, and was farming in Wells County when he married Esta Yarger at Tocsin in April 1907 — her own father swearing to both their applications. They had ten children.
+Noah Frauhiger was born in Adams County, Indiana, two days before Christmas 1882, the son of Philip Frauhiger and Bertha Meyers, and was farming in Wells County when he married Esta Yarger at Tocsin in April 1907 — her own father swearing to both their applications. They had eleven children, born between 1907 and 1930.
 
 **He was an auctioneer**, and had been since at least 1918, when he gave that trade on his draft card and was living at 424 East Wabash Street in **Bluffton**, the Wells County seat. He was tall and slender then, with black hair.
 
@@ -1253,13 +1456,17 @@ Summary: Father of Consuelo Ledesma; named on her 1970 death certificate
 Vital information:
 - Full Name: Rufino Ledesma
 - Born: about 1865, Mexico
-- Spouse: Longina Diaz
+- Spouse: Longina Diaz, married **7 November 1914** at Sonora, Pinal County, Arizona, by Father Peter Meriz, Catholic pastor
 - Occupation: Labourer at odd jobs, on his own account
-- Residence: A rented house at Clifton, Graham County, Arizona Territory, in 1910
+- Residence: A rented house at Clifton, Graham County, Arizona Territory, in 1910, and **the town of Sonora, the Mexican settlement at the Ray mining camp in Pinal County, by September 1914**
 
-He is known from one line on his daughter’s death certificate, where the clerk wrote his surname **Ledsman**. His wife Longina outlived him — she was a widow by 1962, and the informant at her own death could not supply his name at all.
+**He signed his own name once, and it survives.** On 23 September 1914, at Sonora in Pinal County, Arizona, he swore an affidavit for a licence to marry Longina Diaz and wrote **Rufino Ledesma** at the foot of it in a steady cursive hand — correcting, as he did so, the **Rofino** the clerk had typed throughout. **It is the only specimen of his handwriting this research has found, and it says he could write.**
 
-Nothing else is known: not his dates, not whether he ever came to Arizona.
+He gave his age as **forty-eight**, which puts his birth about 1866 and agrees with the 1910 census rather than the 1920 one. **They were married on 7 November 1914 by a Catholic priest at Sonora** — seventeen years after their eldest child was born.
+
+In 1910 he was at **Clifton**, a labourer at odd jobs on his own account. **This page once said that nothing was known of him, not even whether he ever came to Arizona.** That was true when it was written and it is not true now.
+
+**His end is still dark.** The clerk at his daughter’s death wrote his surname **Ledsman**; his wife was a widow by 1962, and the informant at her own death could not supply his name at all.
 
 ## Salustino Padilla
 
@@ -1794,7 +2001,7 @@ He is, with his wife, the furthest back this family reaches on the Mexican side.
 ## Andrew Jackson Stoner
 
 ID: Andrew_Jackson_Stoner · Born: 1827-06-15 · Died: 1906-12-02 · Branch: Fallon · Gen: 6 · Direct ancestor: yes · Region: PA
-Father: Isaac Stoner (Isaac_Stoner) · Mother: Unknown Wife of Isaac Stoner (Unknown_Wife_of_Isaac_Stoner)
+Father: Isaac Stoner (Isaac_Stoner) · Mother: Elizabeth Stoner (Elizabeth_Stoner)
 Confidence: probable
 Summary: Blacksmith of Pocahontas, Somerset County, and the “Squire” of his wife's obituary; Clara Stoner's father
 
@@ -1804,9 +2011,10 @@ Vital information:
 - Died: 2 December 1906, Greenville Township, Somerset County, Pennsylvania
 - Burial: Greenville, Somerset County, Pennsylvania
 - Father: Isaac Stoner
-- Mother: Unknown Wife of Isaac Stoner
+- Mother: Elizabeth Stoner
 - Spouse: Margaret Swope
 - Occupation: Blacksmith at Larimer and Greenville townships, Somerset County, from 1860 to his death; and a justice of the peace, by the title his widow's obituary gives him
+- Military: Private, Company D, 2d Battalion, Pennsylvania and Baltimore Infantry, March to May 1865
 
 He was a **blacksmith** at Larimer Township in 1860, thirty-three years old, with a wife of twenty-eight and two small daughters, and a hundred and fifty dollars of real estate. Ten years on, at Greenville, the same man at the same anvil was worth a thousand.
 
@@ -2461,6 +2669,23 @@ Samuel Yarger was born in Perry County, Ohio, on 15 June 1834 — his memorial s
 
 **His own certificate is plainer than the obituary and disagrees with it a little.** It calls him a **retired farmer**, widowed, of Jefferson Township, and gives the cause as **organic heart trouble and dropsy of five years’ standing** — not the several weeks the paper described, but a long decline his son Frank, who reported the death, would have watched. His doctor was **J. C. Grandstaff of Preble**, who three months later attended Philip Frauhiger in the same county: two families this line descends from, in one country doctor’s round.
 
+## Elizabeth Stoner
+
+ID: Elizabeth_Stoner · Born: abt 1787 · Branch: Fallon · Gen: 7 · Direct ancestor: yes · Region: PA
+Confidence: uncertain
+Summary: Isaac Stoner's widow, keeping house at Brothersvalley in 1850; the surname given is her married one
+
+Vital information:
+- Full Name: Elizabeth Stoner
+- Born: about 1787, Pennsylvania
+- Spouse: Isaac Stoner
+
+Her husband’s will of January 1845 leaves her his personal property for her life, and names her **Elizabeth Stoner**. Five years later the census found her at **Brothersvalley Township**, a widow of sixty-three, keeping house with her **unmarried** daughter Drusilla and a three-year-old Kimmel child, with her son Jacob farming the next property along.
+
+**She was born a Shunk.** The 1884 county history of Somerset County says so in print — *He married Elizabeth Shunk, and had eleven children* — and then names all eleven. That is not a marriage record, but it is her surname set in type within living memory of her own children, and this page had carried no maiden name at all.
+
+**The same sentence makes her the mother of all eleven**, Andrew Jackson included. She would have been about forty when he was born in 1827, which is ordinary enough. It is family testimony rather than a record, so the link to him is carried as probable and not as proven.
+
 ## Frederick Swope
 
 ID: Frederick_Swope · Born: abt 1791 · Branch: Fallon · Gen: 7 · Direct ancestor: yes · Region: Germany → PA
@@ -2509,18 +2734,6 @@ Vital information:
 
 Nothing is known of her but that Frederick Swope had a wife and that she was the mother of the child or children listed below. The page exists so the sibship has somewhere to hang; naming her is open work.
 
-## Unknown Wife of Isaac Stoner
-
-ID: Unknown_Wife_of_Isaac_Stoner · Branch: Fallon · Gen: 7 · Direct ancestor: yes
-Confidence: uncertain
-Summary: Wife of Isaac Stoner; her name is not yet established
-
-Vital information:
-- Full Name: Unknown Wife of Isaac Stoner
-- Spouse: Isaac Stoner
-
-Nothing is known of her but that Isaac Stoner had a wife and that she was the mother of the child or children listed below. The page exists so the sibship has somewhere to hang; naming her is open work.
-
 ## Abraham Moyer
 
 ID: Abraham_Moyer · Born: 1802-04-11 · Died: 1867-10-22 · Branch: Moyer · Gen: 7 · Direct ancestor: yes · Region: PA → MI
@@ -2534,7 +2747,11 @@ Vital information:
 - Burial: Holy Corners Cemetery, Kent County, Michigan
 - Spouse: Susanna Albert
 
-_Biography not yet written._
+**He brought the family to Indiana in 1847, overland by wagons and teams**, with an equipment of household goods, after moving from Pennsylvania to Ohio and spending a few years there. He settled in **Harrison Township, Elkhart County**, and **built a log cabin that was the first home of the Moyer family in the state**; from there he hewed a farm out of heavy timber.
+
+**He was of early German descent**, which the 1916 sketch states outright and his children’s names bear out — a Christian and a Barbry among the eight.
+
+**His eldest son went on ahead.** George W. left for Indiana some months before his parents and **walked the whole way**.
 
 ## Anna Overholt
 
@@ -4127,21 +4344,6 @@ Vital information:
 **He was born at Youngstown, Ohio, on 8 June 1923** — the same city as his wife, five years before her. The Fallons came out to Phoenix in 1941, and whether the two families had known each other in Ohio or met among the transplanted Youngstown Catholics in Arizona is not established.
 
 He married Mary Patricia Fallon about 1950; they had been married fifty-five years when she died in April 2005. Three sons. **He outlived her by fifteen years**, dying on 18 July 2020 at ninety-seven, and lies beside her at Holy Cross Cemetery, Avondale, in the next space.
-
-## Elizabeth Stoner
-
-ID: Elizabeth_Stoner · Born: abt 1787 · Branch: Fallon · Region: PA
-Confidence: uncertain
-Summary: Isaac Stoner's widow, keeping house at Brothersvalley in 1850; the surname given is her married one
-
-Vital information:
-- Full Name: Elizabeth Stoner
-- Born: about 1787, Pennsylvania
-- Spouse: Isaac Stoner
-
-Her husband’s will of January 1845 leaves her his personal property for her life, and names her **Elizabeth Stoner**. Five years later the census found her at **Brothersvalley Township**, a widow of sixty-three, keeping house with her married daughter Drusilla Mouer and a three-year-old Kimmel child.
-
-**What she was born is unknown**, and so is whether she bore all eleven of Isaac’s children. She would have been forty when Andrew Jackson was born in 1827 — possible, and no record says it.
 
 ## Joan D. Simser
 

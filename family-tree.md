@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-28 from the family-history website. 249 people, 22 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 261 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -16,7 +16,11 @@ How to read it:
 
 | ID | Name | Sex | Born | Died | Branch | Gen | Direct | Region | Father | Mother | Confidence | Summary |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Amanda_Weekley | Amanda Weekley | F | (private) | (private) | Garcia |  |  |  | Kevin_Garcia | Cheryl_Ann_Garcia |  |  |
+| Elysia_Garcia | Elysia Garcia | F | (private) | (private) | Garcia |  |  |  | Kevin_Garcia | Cheryl_Ann_Garcia |  |  |
+| Jeremy_Garcia | Jeremy Garcia | M |  | bef 2018-03 | Garcia |  |  | AZ | Kevin_Garcia | Cheryl_Ann_Garcia | probable | A son of Kevin Charles Garcia who died before his father, and whose death is fixed by a count of grandchildren rather than by any record |
 | Megan_Graham_Killian | Megan Graham-Killian | F | (private) | (private) | Garcia |  |  |  |  | Kelly_Garcia |  |  |
+| Moriah_Garcia | Moriah Garcia | F | (private) | (private) | Garcia |  |  |  | Kevin_Garcia | Cheryl_Ann_Garcia |  |  |
 | Sarah_Garcia | Sarah Garcia | F | (private) | (private) | Garcia |  |  |  | Sean_David_Garcia | Susan_Shank_Moyer |  |  |
 | Scott_Joseph_Garcia | Scott Joseph Garcia | M | (private) | (private) | Garcia |  | yes |  | Sean_David_Garcia | Susan_Shank_Moyer |  |  |
 | Stephanie_Garcia | Stephanie Garcia | F | (private) | (private) | Garcia |  |  |  | Sean_David_Garcia | Susan_Shank_Moyer |  |  |
@@ -49,7 +53,9 @@ How to read it:
 | Walter_J_Hudkins | Walter J Hudkins | M | 1938-08-26 | 2026-03-17 | Hudkins | 2 |  | IN → MI | Walter_D_Hudkins | Lucille_Mae_Frauhiger | confirmed | A tool and die maker for forty-five years; he outlived his wife by twenty-four days |
 | Antonio_Daniel_Martinez | Antonio Daniel Martinez | M | 1938-06-13 | 2001-01-20 | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | probable | Half-brother of Helen Padilla; born at Superior, Arizona, in 1938 |
 | Carmen_Martinez | Carmen Martinez | F | 1930-10-12 | 1972-08-18 | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | probable | Truant officer for the Pinal County School District; half-sister of Helen Padilla |
+| Consuelo_Martinez_1933 | Consuelo Martinez | F | 1933-11-29 |  | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | confirmed | A daughter of Ventura Martinez and Consuelo Ledesma, named for her mother, and living at Superior as Mrs. Connie Ruiz in 1970 |
 | Ernesto_Escalante_Garcia | Ernesto Escalante Garcia | M | 1909-09-16 | 2006-06-12 | Garcia | 3 | yes | AZ | Mercedes_Garcia | Maria_Escalante | confirmed | Miner in the copper mine at Superior, Arizona; born at Mammoth in 1909, died in California in 2006 |
+| Filomeno_Martinez_1928 | Filomeno Martinez | M | 1928-06-09 |  | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | confirmed | The first child of Ventura Martinez and Consuelo Ledesma, named for his grandfather, and gone from the record after 1950 |
 | Helen_Inocencia_Padilla | Helen Inocencia Padilla | F | 1914-12-28 | 1988-08-02 | Garcia | 3 | yes | AZ | Jose_Reynosa_Padilla | Consuelo_Ledesma | confirmed | Born at Sonora in the Ray mining district, a town the open pit later swallowed; a miner's wife at Superior |
 | Jesus_Padilla | Jesus Padilla | M | 1921-07-20 |  | Garcia | 3 |  | AZ | Jose_Reynosa_Padilla | Consuelo_Ledesma | confirmed | A child of Jose Reynosa Padilla and Consuelo Ledesma, born at Superior; a sibling of Helen Padilla |
 | Jose_Marcial_Padilla | Jose Marcial Padilla | M | 1917-06-30 |  | Garcia | 3 |  | AZ | Jose_Reynosa_Padilla | Consuelo_Ledesma | confirmed | A child of Jose Reynosa Padilla and Consuelo Ledesma, born at Superior; a sibling of Helen Padilla |
@@ -61,6 +67,7 @@ How to read it:
 | Marie_O_Leary | Marie O'Leary | F | 1895-12-27 | 1961-03-10 | Fallon | 3 |  | PA | Thomas_R_O_Leary | Winifred_Maloney | probable | Josephine O'Leary's half-sister; the Mrs E. A. Morin of Somerset named in their father's obituary |
 | Regis_Fallon | Regis Fallon | M | 1904-02-16 | 1990-03-07 | Fallon | 3 | yes | PA → OH → AZ | Thomas_Fallon_1871 | Anna_O_Neill | probable | Linotype operator; born in Pennsylvania in 1904, of Youngstown, Ohio, and from 1941 of Phoenix, Arizona |
 | Thomas_A_Fallon | Thomas A. Fallon | M | 1907-03-07 | 1994-04-26 | Fallon | 3 |  | PA → OH → WA | Thomas_Fallon_1871 | Anna_O_Neill | confirmed | Youngstown steelworker who went west and ended an electrician on the Columbia river power system |
+| William_F_Brice | William F. Brice | M | 1887-11-30 | 1919-12-19 | Fallon | 3 |  | OH |  | Anna_O_Neill | confirmed | Anna O’Neill’s eldest son, a Youngstown steelworker, and the stepson who gave the information on Thomas Fallon’s death certificate |
 | Audrey_M_Shank | Audrey M Shank | F | 1908-10-09 | 1986-07-12 | Moyer | 3 | yes | IN | Edward_C_Shank | Esther_E_Schrock | confirmed | Wakarusa farmer's daughter who married at sixteen and raised four children |
 | Cleo_Marie_Moyer | Cleo Marie Moyer | F | 1903-08-21 | 1983-07-13 | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | confirmed | Eldest of the four children of George B. Moyer and Clara Loucks; Howard's elder sister |
 | Howard_H_Moyer | Howard H Moyer | M | 1907-12-18 | 1993-03-18 | Moyer | 3 | yes | IN | George_B_Moyer | Clara_Loucks | confirmed | Builder at Wakarusa, Indiana, of Moyer & Son Construction |
@@ -70,12 +77,18 @@ How to read it:
 | Eduviges_Ledesma | Eduviges Ledesma | F | abt 1904 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | probable | A daughter of Rufino Ledesma and Longina Diaz, alive in 1935, and the only candidate for the fourth sister named in both obituaries |
 | Jesus_F_Ledesma | Jesus F. Ledesma | M | abt 1906 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | The only recorded son of Rufino Ledesma and Longina Diaz, alive at Superior in 1935 and almost certainly dead before his mother |
 | Jose_Reynosa_Padilla | Jose Reynosa Padilla | M | 1889-06-30 | 1924-06-24 | Garcia | 4 | yes | Mexico → AZ | Salustino_Padilla | Jesus_Reynoso | probable | Born in Mexico; his daughter was born in the Ray mining district of Arizona in 1914 |
-| Maclovia_Ledesma | Maclovia Ledesma | F | abt 1902 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | A daughter of Rufino Ledesma and Longina Diaz, born in Arizona and living at Superior into her late sixties |
+| Maclovia_Ledesma | Maclovia Ledesma | F | 1902-09-02 | 1985-10 | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | A daughter of Rufino Ledesma and Longina Diaz, born in Arizona and living at Superior into her late sixties |
 | Maria_Escalante | Maria Escalante | F | 1888-12 | 1962 | Garcia | 4 | yes | AZ | Ramon_Escalante | Louisa_Escalante | probable | Born in Arizona in December 1888; mother of Ernesto Escalante Garcia, and later the wife of Felix Chaves |
 | Maria_Ledesma | Maria Ledesma | F | abt 1900 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | The eldest surviving daughter of Rufino Ledesma and Longina Diaz, born in Mexico and brought to Arizona as a girl of about nine |
 | Mercedes_Garcia | Mercedes Garcia | M | abt 1870 |  | Garcia | 4 | yes | Mexico |  |  | probable | Labourer; came from Mexico to Arizona in 1900 |
 | Anna_O_Neill | Anna O'Neill | F | 1866-05-15 | 1951-06-02 | Fallon | 4 | yes | NY → OH | Moses_O_Neill | Anna_McHugh | probable | Born at Buffalo, New York, in 1866; twice married, widowed in 1912, of Youngstown, Ohio |
+| Anne_Fallon_1864 | Anne Fallon | F | abt 1864 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A daughter of Patrick Fallon and Anne Gannon, whose birthplace changes between the two censuses |
+| Bridget_Fallon | Bridget Fallon | F | abt 1858 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | The eldest child of Patrick Fallon and Anne Gannon, born in Ireland and gone from the household by 1880 |
+| John_Fallon | John Fallon | M | abt 1867 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A son of Patrick Fallon and Anne Gannon, two years older than Thomas, and the likeliest source of an error on Thomas's death certificate |
+| Margaret_Fallon | Margaret Fallon | F | abt 1874 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | The youngest child of Patrick Fallon and Anne Gannon, born in West Virginia |
 | Margaret_M_McKenzie | Margaret Mary McKenzie | F | 1870-06-21 | 1933-08-11 | Fallon | 4 | yes | PA → OH | Samuel_McKenzie | Clara_Stoner | probable | Widowed at twenty-eight and married again at thirty-two; mother of Josephine, and of a Lenhart son before that |
+| Mary_Fallon | Mary Fallon | F | abt 1860 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A daughter of Patrick Fallon and Anne Gannon, born in Ireland and the eldest still at home in 1880 |
+| Michael_Fallon | Michael Fallon | M | 1871-09-17 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A son of Patrick Fallon and Anne Gannon, and the only one of the seven with a birth record |
 | Thomas_Fallon_1871 | Thomas Fallon | M | abt 1869 | 1912-10-28 | Fallon | 4 | yes | WV → PA → OH | Patrick_Fallon | Anne_Gannon | confirmed | Railroader, born in West Virginia about 1870 to Irish parents; died at Youngstown, Ohio, in 1912 |
 | Thomas_R_O_Leary | Thomas R. O'Leary | M | 1869-08-27 | 1936-05-21 | Fallon | 4 | yes | PA → OH | Thomas_O_Leary_Sr | Hanora_O_Leary | probable | A Garrett, Pennsylvania coal miner who moved his family to Youngstown |
 | Clara_Loucks | Clara Loucks | F | 1879-10-06 | 1967-09-15 | Moyer | 4 | yes | IN | John_Loucks | Mary_Metzler | probable | Of Wakarusa, Elkhart County, Indiana; a Yellow Creek Brethren churchwoman who outlived her husband by five years |
@@ -83,7 +96,7 @@ How to read it:
 | Esther_E_Schrock | Esther E Schrock | F | 1887-01-13 | 1964-09-17 | Moyer | 4 | yes | IN | Valentine_Schrock | Mary_Garber | probable | Of Harrison Township, Elkhart County, Indiana |
 | George_B_Moyer | George B. Moyer | M | 1880-11-21 | 1962-11-01 | Moyer | 4 | yes | IN | Daniel_F_Moyer | Magdalena_Culp | confirmed | Building contractor of Wakarusa, Elkhart County, Indiana |
 | Clara_D_Martindale | Clara D. Martindale | F | 1878-09-02 | 1952-06-30 | Hudkins | 4 | yes | IN | George_Bean_Martindale | Angeline_Cook | probable | Kept a restaurant at Knox, Indiana, with her husband for many years |
-| Estina_Catherine_Yarger | Estina Catherine Yarger | F | 1887-06-29 | 1974-01-16 | Hudkins | 4 | yes | IN | William_John_Yarger | Sophia_Mae_Schoch | probable | Mother of ten children born between 1907 and the late 1920s |
+| Estina_Catherine_Yarger | Estina Catherine Yarger | F | 1887-06-29 | 1974-01-16 | Hudkins | 4 | yes | IN | William_John_Yarger | Sophia_Mae_Schoch | probable | Mother of eleven children born between 1907 and 1930 |
 | John_C_Hudkins_1878 | John C. Hudkins | M | 1878-08-14 | 1950-05-05 | Hudkins | 4 | yes | IN | Archibald_E_Hudkins | Ella_Hudkins | probable | Restaurant owner at Kewanna and then Knox, Indiana |
 | Noah_Fred_Frauhiger | Noah Fred Frauhiger | M | 1882-12-23 | 1966-03-09 | Hudkins | 4 | yes | IN | Philip_Frauhiger | Bertha_Meyer | probable | Father of ten; of Adams and Wells counties, Indiana |
 | Jesus_Reynoso | Jesus Reynoso | F |  |  | Garcia | 5 | yes | Mexico |  |  | uncertain | Her surname is the one her son carried in the middle of his name |
@@ -118,7 +131,7 @@ How to read it:
 | William_John_Yarger | William John Yarger | M | 1865-01-29 | 1943-12-31 | Hudkins | 5 | yes | IN | Samuel_Yarger | Catherine_Archbold | probable | A Wells County farmer who ended up managing a feed store at Warsaw |
 | Andrea_Alvarez | Andrea Alvarez | F |  |  | Garcia | 6 | yes | Mexico |  |  | probable | A widow of Guadalupe y Calvo who gave consent for her fifteen-year-old daughter to marry at Chihuahua in 1895 |
 | Pedro_Diaz | Pedro Diaz | M |  |  | Garcia | 6 | yes | Mexico |  |  | probable | Born at Mexico City; father of Longina Diaz |
-| Andrew_Jackson_Stoner | Andrew Jackson Stoner | M | 1827-06-15 | 1906-12-02 | Fallon | 6 | yes | PA | Isaac_Stoner | Unknown_Wife_of_Isaac_Stoner | probable | Blacksmith of Pocahontas, Somerset County, and the “Squire” of his wife's obituary; Clara Stoner's father |
+| Andrew_Jackson_Stoner | Andrew Jackson Stoner | M | 1827-06-15 | 1906-12-02 | Fallon | 6 | yes | PA | Isaac_Stoner | Elizabeth_Stoner | probable | Blacksmith of Pocahontas, Somerset County, and the “Squire” of his wife's obituary; Clara Stoner's father |
 | Anna_Gannon | Anna Gannon | F |  |  | Fallon | 6 | yes | Ireland |  |  | uncertain | Named as the mother of Anne Gannon on her 1896 death register; the surname given is probably her married one |
 | Margaret_Swope | Margaret Swope | F | 1832-04-13 | 1911-02-14 | Fallon | 6 | yes | PA → MD | Frederick_Swope | Unknown_Wife_of_Frederick_Swope | probable | Daughter of a German immigrant butcher; a lifelong Reformed churchwoman, and Clara Stoner's mother |
 | Thomas_Gannon | Thomas Gannon | M |  |  | Fallon | 6 | yes | Ireland |  |  | uncertain | Named as the father of Anne Gannon on her 1896 death register in West Virginia; nothing else is known of him |
@@ -154,10 +167,10 @@ How to read it:
 | Peter_Meyer | Peter Meyer | M | abt 1832 |  | Hudkins | 6 | yes | Switzerland → IN |  |  | probable | Swiss-born farmer in Harrison Township, Wells County, Indiana |
 | Salome_Clem | Salome Clem | F | 1815-12-10 | 1901-06-02 | Hudkins | 6 | yes | VA → IN |  |  | probable | Known at Kewanna as Aunt Sally; died at eighty-five |
 | Samuel_Yarger | Samuel Yarger | M | 1834-06-15 | 1916-04-15 | Hudkins | 6 | yes | OH → IN |  |  | probable | Pioneer of north-eastern Wells County, Indiana |
+| Elizabeth_Stoner | Elizabeth Stoner | F | abt 1787 |  | Fallon | 7 | yes | PA |  |  | uncertain | Isaac Stoner's widow, keeping house at Brothersvalley in 1850; the surname given is her married one |
 | Frederick_Swope | Frederick Swope | M | abt 1791 |  | Fallon | 7 | yes | Germany → PA |  |  | probable | A butcher and drover of Berlin Borough, born in Hesse-Darmstadt; Margaret Swope's father and the one German in this branch |
 | Isaac_Stoner | Isaac Stoner | M |  | 1845 | Fallon | 7 | yes | PA |  |  | uncertain | Left a Somerset County will in 1845 naming eleven children, the last of them Jackson |
 | Unknown_Wife_of_Frederick_Swope | Unknown Wife of Frederick Swope | F |  |  | Fallon | 7 | yes |  |  |  | uncertain | Wife of Frederick Swope; her name is not yet established |
-| Unknown_Wife_of_Isaac_Stoner | Unknown Wife of Isaac Stoner | F |  |  | Fallon | 7 | yes |  |  |  | uncertain | Wife of Isaac Stoner; her name is not yet established |
 | Abraham_Moyer | Abraham Moyer | M | 1802-04-11 | 1867-10-22 | Moyer | 7 | yes | PA → MI |  |  | probable | Lancaster County, Pennsylvania, farmer who ended his life in Michigan |
 | Anna_Overholt | Anna Overholt | F | 1770-11-25 | 1845-03-15 | Moyer | 7 | yes | PA | Henrich_Oberholtzer | Anna_Beitler | probable | Widow of Johann Peter Loucks; married her sister's widower |
 | Catherine_Burns | Catherine Burns | F | 1804-09-17 | 1895-07-27 | Moyer | 7 | yes | OH → IN |  |  | probable | Of Harrison Township, Elkhart County, Indiana |
@@ -259,7 +272,6 @@ How to read it:
 | Ventura_Ribera_Martinez | Ventura Ribera Martinez | M | 1896-03-15 | 1973-07-14 | Garcia |  |  | Mexico → AZ | Filomeno_Martinez | Carmen_Rivera | probable | Magma Copper miner of Superior, Arizona; second husband of Consuelo Ledesma |
 | Barbara_Swope | Barbara Swope | F | abt 1809 |  | Fallon |  |  | PA |  |  | uncertain | Frederick Swope's wife in 1850 and 1860; possibly, but not provably, Margaret Swope's mother. The surname given is her married one |
 | Edward_Benedict | Edward Daniel Benedict | M | 1923-06-08 | 2020-07-18 | Fallon |  |  | OH → AZ |  |  | probable | Youngstown-born; married Mary Patricia Fallon about 1950 and lived to ninety-seven at Phoenix |
-| Elizabeth_Stoner | Elizabeth Stoner | F | abt 1787 |  | Fallon |  |  | PA |  |  | uncertain | Isaac Stoner's widow, keeping house at Brothersvalley in 1850; the surname given is her married one |
 | Joan_Simser | Joan D. Simser | F | 1937-07-02 | 2010-08-04 | Fallon |  |  | AZ |  |  | confirmed | Oklahoma-born schoolteacher at Phoenix; married Thomas James Fallon |
 | Winifred_Maloney | Winifred Maloney | F |  | 1898-03-16 | Fallon |  |  | PA |  |  | probable | Thomas R. O'Leary's first wife, mother of John Thomas and Marie; named only by her children's death certificates |
 | David_Cooper | David Cooper | M | (private) | (private) | Moyer |  |  |  |  |  |  |  |
