@@ -493,16 +493,19 @@ Born at **Superior, Pinal County**, on 30 June 1917, one of at least five childr
 
 ## Mary Padilla
 
-ID: Mary_Padilla · Born: 1919-07-21 · Branch: Garcia · Gen: 3 · Region: AZ
+ID: Mary_Padilla · Born: 1919-07-21 · Died: 2012-01-30 · Branch: Garcia · Gen: 3 · Region: AZ
 Father: Jose Reynosa Padilla (Jose_Reynosa_Padilla) · Mother: Consuelo Ledesma (Consuelo_Ledesma)
 Confidence: confirmed
-Summary: A child of Jose Reynosa Padilla and Consuelo Ledesma, born at Superior; a sibling of Helen Padilla
+Summary: A child of Jose Reynosa Padilla and Consuelo Ledesma, born at Superior, who married Jess Dominguez and spent most of her life at San Jose
 
 Vital information:
 - Full Name: Mary Padilla
 - Born: 21 July 1919, Superior, Pinal County, Arizona
+- Died: 30 January 2012, San Jose, Santa Clara County, California
 - Father: Jose Reynosa Padilla
 - Mother: Consuelo Ledesma
+- Spouse: Jess L. Dominguez, married about 1939, died 1999
+- Residence: San Jose, Santa Clara County, California, from about 1945
 
 Born at **Superior, Pinal County**, on 21 July 1919, one of at least five children of Jose Reynosa Padilla and Consuelo Ledesma. The birth went unregistered for nearly thirty years and was entered on the Arizona register only in **February 1945**, on the strength of a school record and an affidavit sworn by the children’s grandmother, **Longina D. Ledesma**.**She is very probably the “Mary Dominguez” of the 1940 census.** That return has Ernest and Helen Garcia at Superior with a **sister-in-law Mary Dominguez, aged 20**, and a brother-in-law Jess Dominguez, 23, living in the house. Mary Padilla was twenty in April 1940 and was Helen’s sister, which is exactly what the relationship column means. If that is right she had married a Dominguez by 1940, at twenty or younger.
 
