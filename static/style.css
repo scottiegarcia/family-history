@@ -5043,7 +5043,20 @@ main.content:has(.topic-page--hypothesis) { max-width: 1120px; }
 /* The computed Children section renders outside .person-body, so it needs the same
    list indentation (otherwise the numbered markers hang off the left edge). */
 .body-section--children ol,
-.body-section--children ul { margin: 0 0 0.8rem 1.3rem; }
+.body-section--children ul,
+.body-section--siblings ul { margin: 0 0 0.8rem 1.3rem; }
+.body-section--siblings li { margin-bottom: 0.2rem; }
+.siblings-half-head {
+  margin: 0.9rem 0 0.2rem;
+  font-weight: 600;
+}
+.siblings-half-head:first-child { margin-top: 0.4rem; }
+.siblings-note,
+.siblings-none {
+  margin: 0 0 0.4rem;
+  font-size: 0.92em;
+  opacity: 0.8;
+}
 .body-section--children li { margin-bottom: 0.2rem; }
 .body-section--children p { margin-bottom: 0.6rem; }
 .children-mother-head {
@@ -5219,4 +5232,37 @@ html.focal-pending .pedigree-forest { visibility: hidden; }
 @media (max-width: 600px) {
   .home-welcome { padding: 1.2rem 1.1rem 1.1rem; }
   .home-welcome h2 { font-size: 1.45rem; }
+}
+
+
+/* ── Private view (GENEALOGY_NO_REDACT) ──────────────────────────────────────
+   Only ever rendered by the local app: freeze.py refuses to build while the
+   variable is set, so this can never appear on the published site. */
+.noredact-banner {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  padding: 0.55rem 1rem;
+  background: #7f1d1d;
+  color: #fff;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
+}
+.noredact-banner code {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 0.05em 0.35em;
+  border-radius: 3px;
+  color: inherit;
+}
+.noredact-banner-how { opacity: 0.85; }
+@media (max-width: 40rem) {
+  .noredact-banner-how { display: none; }
+}
+/* A dashed outline round the whole page, so a screenshot of any part of it
+   carries the warning even when the banner is scrolled out of a crop. */
+body.no-redact { outline: 3px solid #7f1d1d; outline-offset: -3px; }
+@media print {
+  .noredact-banner { position: static; }
 }

@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-29 from the family-history website. 262 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 278 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -414,14 +414,15 @@ He died on 12 June 2006 at **La Mesa**, outside San Diego, at the age of ninety-
 
 ## Filomeno Martinez
 
-ID: Filomeno_Martinez_1928 · Born: 1928-06-09 · Branch: Garcia · Gen: 3 · Region: AZ
+ID: Filomeno_Martinez_1928 · Born: 1928-06-09 · Died: bef 1973 · Branch: Garcia · Gen: 3 · Region: AZ
 Father: Ventura Ribera Martinez (Ventura_Ribera_Martinez) · Mother: Consuelo Ledesma (Consuelo_Ledesma)
 Confidence: confirmed
-Summary: The first child of Ventura Martinez and Consuelo Ledesma, named for his grandfather, and gone from the record after 1950
+Summary: The first child of Ventura Martinez and Consuelo Ledesma, named for his grandfather, who was dead before his father and left no record of it
 
 Vital information:
 - Full Name: Filomeno Martinez
 - Born: 9 June 1928, Superior, Pinal County, Arizona
+- Died: before 1973
 - Father: Ventura Ribera Martinez
 - Mother: Consuelo Ledesma
 - Residence: The family house on Pinal Avenue, Superior, Pinal County, Arizona, through 1940
@@ -459,7 +460,7 @@ When her birth was finally registered in 1945, thirty years late, she signed the
 
 ## Jesus Padilla
 
-ID: Jesus_Padilla · Born: 1921-07-20 · Branch: Garcia · Gen: 3 · Region: AZ
+ID: Jesus_Padilla · Born: 1921-07-20 · Died: 1989-12-29 · Branch: Garcia · Gen: 3 · Region: AZ
 Father: Jose Reynosa Padilla (Jose_Reynosa_Padilla) · Mother: Consuelo Ledesma (Consuelo_Ledesma)
 Confidence: confirmed
 Summary: A child of Jose Reynosa Padilla and Consuelo Ledesma, born at Superior; a sibling of Helen Padilla
@@ -467,10 +468,13 @@ Summary: A child of Jose Reynosa Padilla and Consuelo Ledesma, born at Superior;
 Vital information:
 - Full Name: Jesus Padilla
 - Born: 20 July 1921, Superior, Pinal County, Arizona
+- Died: 29 December 1989, Superior, Pinal County, Arizona
 - Father: Jose Reynosa Padilla
 - Mother: Consuelo Ledesma
+- Spouse: Otilia (“Tillie”) Padilla, by October 1942
 - Occupation: Smelter hand, Magma Copper Company, Superior, 1942
 - Residence: Neary Street, Superior, Pinal County, Arizona, 1942
+- Military: United States Navy, Second World War
 
 Born at **Superior, Pinal County**, on 20 July 1921, one of at least five children of Jose Reynosa Padilla and Consuelo Ledesma. The birth went unregistered for nearly thirty years and was entered on the Arizona register only in **February 1945**, on the strength of a school record and an affidavit sworn by the children’s grandmother, **Longina D. Ledesma**.
 
@@ -788,10 +792,26 @@ Vital information:
 
 Walter D. Hudkins was born at Kewanna, Indiana, on 15 May 1909 to John and Clara (Martindale) Hudkins. He married Lucille Mae Frauhiger in 1936. He later worked in Chicago, retiring from the Andy Frain company — the ushering firm whose uniformed men worked Chicago's ballparks and stadiums — and he died there at Mercy Hospital on the morning of Sunday 14 January 1979, aged 69. His obituary names two sons, Walter and Kenneth of Elkhart, a daughter, Mrs LeAnn Moyer of Phoenix, and five grandchildren; he was buried at Kewanna.
 
+## Ana Maria Parra
+
+ID: Ana_Maria_Parra_1899 · Born: 1899-07-04 · Branch: Garcia · Gen: 4 · Region: Mexico
+Father: Tomas Parra (Tomas_Parra) · Mother: Longina Diaz (Longina_Diaz)
+Confidence: confirmed
+Summary: The younger sister of Consuelo Ledesma, baptised at Chihuahua in 1899 and then lost to the record
+
+Vital information:
+- Full Name: Ana Maria Parra
+- Born: 4 July 1899, Calle de Allende 812, Chihuahua, Chihuahua, Mexico
+- Baptized: 20 August 1899, Catedral del Sagrario, Chihuahua
+- Father: Tomas Parra
+- Mother: Longina Diaz
+
+_Biography not yet written._
+
 ## Consuelo Ledesma
 
 ID: Consuelo_Ledesma · Born: 1897-03-15 · Died: 1970-04-04 · Branch: Garcia · Gen: 4 · Direct ancestor: yes · Region: Mexico → AZ
-Father: Rufino Ledesma (Rufino_Ledesma) · Mother: Longina Diaz (Longina_Diaz)
+Father: Tomas Parra (Tomas_Parra) · Mother: Longina Diaz (Longina_Diaz)
 Confidence: confirmed
 Summary: Born at Chihuahua in 1897 and in Arizona from about 1905; mother of Helen Padilla, and a Mexican citizen all her life
 
@@ -801,7 +821,7 @@ Vital information:
 - Immigrated: About 1905, from Mexico, aged about eight; lawfully admitted for permanent residence at El Paso, Texas, on 6 May 1924, on foot
 - Died: 4 April 1970, Pinal General Hospital, Florence, Pinal County, Arizona
 - Burial: Fairview Cemetery, Superior, Pinal County, Arizona
-- Father: Rufino Ledesma
+- Father: Tomas Parra
 - Mother: Longina Diaz
 - Spouse (1): Jose Reynosa Padilla
 - Spouse (2): Ventura Ribera Martinez (m. 7 August 1927, Superior)
@@ -873,6 +893,22 @@ Vital information:
 He is known from one line of one document: his daughter's delayed birth certificate names him as her father and gives his birthplace as Mexico. His daughter was born at Sonora, in the Ray mining district of Pinal County, at the end of 1914, so he had crossed into Arizona by then — with the great wave of Mexican labour that the Arizona copper mines drew in those years, on the evidence of where he was living.
 
 He is the furthest back this line reaches.
+
+## Julia Padilla
+
+ID: Julia_Padilla_1888 · Born: abt 1888 · Branch: Garcia · Gen: 4 · Region: Mexico
+Father: Salustino Padilla (Salustino_Padilla) · Mother: Jesus Reynoso (Jesus_Reynoso)
+Confidence: confirmed
+Summary: The sister Jose Reynosa Padilla had, and the likeliest recipient of the 1924 family portrait
+
+Vital information:
+- Full Name: Julia Padilla
+- Born: about 1888, Los Sauces, Jalostotitlán, Jalisco, Mexico
+- Father: Salustino Padilla
+- Mother: Jesus Reynoso
+- Spouse: Jose Casillas, son of Elias Casillas, married 27 November 1905 at Jalostotitlán
+
+_Biography not yet written._
 
 ## Maclovia Ledesma
 
@@ -1380,13 +1416,45 @@ Noah Frauhiger was born in Adams County, Indiana, two days before Christmas 1882
 ## Jesus Reynoso
 
 ID: Jesus_Reynoso · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
-Confidence: uncertain
+Confidence: confirmed
 Summary: Her surname is the one her son carried in the middle of his name
 
 Vital information:
 - Full Name: Jesus Reynoso
 
 She is known from one line of an index: the parents of José Padilla, on the Juárez registration of his marriage, are given as Salustino Padilla and Jesus Reynoso. **Her surname is why this family has always called her son Jose *Reynosa* Padilla** — Spanish practice gives a child the father’s surname and then the mother’s, so the name carried her with it for a hundred years without anyone here knowing whose it was.
+
+## Jose Guadalupe Diaz
+
+ID: Jose_Guadalupe_Diaz_1886 · Born: 1886-12-12 · Branch: Garcia · Gen: 5 · Region: Mexico
+Father: Pedro Diaz (Pedro_Diaz) · Mother: Andrea Alvarez (Andrea_Alvarez)
+Confidence: confirmed
+Summary: A brother of Longina and Rita Diaz, born at a rancho called Toro Quemado
+
+Vital information:
+- Full Name: Jose Guadalupe Diaz
+- Born: 12 December 1886, Toro Quemado, Guanacevi, Durango, Mexico
+- Baptized: 21 March 1887, Inmaculada Concepcion, Guanacevi, Durango
+- Father: Pedro Diaz
+- Mother: Andrea Alvarez
+
+_Biography not yet written._
+
+## Jose Magdaleno Diaz
+
+ID: Jose_Magdaleno_Diaz_1884 · Born: 1884-07-22 · Branch: Garcia · Gen: 5 · Region: Mexico
+Father: Pedro Diaz (Pedro_Diaz) · Mother: Andrea Alvarez (Andrea_Alvarez)
+Confidence: confirmed
+Summary: A brother of Longina and Rita Diaz, baptised on the day he was born and then lost to the record
+
+Vital information:
+- Full Name: Jose Magdaleno Diaz
+- Born: 22 July 1884, Guanacevi, Durango, Mexico
+- Baptized: 22 July 1884, Inmaculada Concepcion, Guanacevi, Durango
+- Father: Pedro Diaz
+- Mother: Andrea Alvarez
+
+_Biography not yet written._
 
 ## Longina Diaz
 
@@ -1431,6 +1499,22 @@ She was a cook, and in 1910 she had eight children born and all eight still livi
 
 Her age is recorded as forty, which cannot be right beside a marriage of thirty years. She was probably some years older.
 
+## Maria Adelaida Diaz
+
+ID: Maria_Adelaida_Diaz_1890 · Born: 1890-12-17 · Branch: Garcia · Gen: 5 · Region: Mexico
+Father: Pedro Diaz (Pedro_Diaz) · Mother: Andrea Alvarez (Andrea_Alvarez)
+Confidence: confirmed
+Summary: The youngest known child of Pedro Diaz and Andrea Alvarez, and the last record of her father alive
+
+Vital information:
+- Full Name: Maria Adelaida Diaz
+- Born: 17 December 1890, Guanacevi, Durango, Mexico
+- Baptized: 2 March 1891, Inmaculada Concepcion, Guanacevi, Durango
+- Father: Pedro Diaz
+- Mother: Andrea Alvarez
+
+_Biography not yet written._
+
 ## Ramon Escalante
 
 ID: Ramon_Escalante · Born: 1840-05 · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
@@ -1452,53 +1536,53 @@ He is the furthest back this line reaches, and he is the great-grandfather of Er
 
 ## Rita Diaz
 
-ID: Rita_Diaz · Branch: Garcia · Gen: 5 · Region: Mexico → TX
+ID: Rita_Diaz · Born: 1873-05-22 · Branch: Garcia · Gen: 5 · Region: Mexico → TX
 Father: Pedro Diaz (Pedro_Diaz) · Mother: Andrea Alvarez (Andrea_Alvarez)
 Confidence: probable
 Summary: Longina’s sister, who sent her niece a birthday portrait from El Paso in 1917
 
 Vital information:
 - Full Name: Rita Diaz
+- Born: 22 May 1873, Guanacevi, Durango, Mexico
+- Baptized: 31 May 1873, Inmaculada Concepcion, Guanacevi, Durango
 - Father: Pedro Diaz
 - Mother: Andrea Alvarez
-- Spouse: A man surnamed Flores, given name unknown, living in December 1922
+- Spouse: Antonio Flores, b. 13 June 1867, Zacatecas, a macaroni maker at El Paso; together by 1895, and she was a widow by 1930
 - Residence: El Paso, El Paso County, Texas, in March 1917
 
 She exists in this tree because three people wrote her name on the back of a photograph. **Her mother called her a daughter, her sister called her a sister, and she called Consuelo a niece** — and the three statements agree.
 
 She was living at El Paso, Texas in March 1917, married to a man named Flores, and still married at the end of 1922 when her mother and sister sent her their portraits from Superior. **Nothing else about her is known**, including when she was born and when she died.
 
-## Rufino Ledesma
-
-ID: Rufino_Ledesma · Born: abt 1865 · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
-Confidence: probable
-Summary: Father of Consuelo Ledesma; named on her 1970 death certificate
-
-Vital information:
-- Full Name: Rufino Ledesma
-- Born: about 1865, Mexico
-- Spouse: Longina Diaz, married **7 November 1914** at Sonora, Pinal County, Arizona, by Father Peter Meriz, Catholic pastor
-- Occupation: Labourer at odd jobs, on his own account
-- Residence: A rented house at Clifton, Graham County, Arizona Territory, in 1910, and **the town of Sonora, the Mexican settlement at the Ray mining camp in Pinal County, by September 1914**
-
-**He signed his own name once, and it survives.** On 23 September 1914, at Sonora in Pinal County, Arizona, he swore an affidavit for a licence to marry Longina Diaz and wrote **Rufino Ledesma** at the foot of it in a steady cursive hand — correcting, as he did so, the **Rofino** the clerk had typed throughout. **It is the only specimen of his handwriting this research has found, and it says he could write.**
-
-He gave his age as **forty-eight**, which puts his birth about 1866 and agrees with the 1910 census rather than the 1920 one. **They were married on 7 November 1914 by a Catholic priest at Sonora** — seventeen years after their eldest child was born.
-
-In 1910 he was at **Clifton**, a labourer at odd jobs on his own account. **This page once said that nothing was known of him, not even whether he ever came to Arizona.** That was true when it was written and it is not true now.
-
-**His end is still dark.** The clerk at his daughter’s death wrote his surname **Ledsman**; his wife was a widow by 1962, and the informant at her own death could not supply his name at all.
-
 ## Salustino Padilla
 
 ID: Salustino_Padilla · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
-Confidence: uncertain
+Confidence: confirmed
 Summary: Named only once, on his son's marriage registration at Juárez
 
 Vital information:
 - Full Name: Salustino Padilla
 
 He is a name and nothing else. The civil registration of his son’s marriage, entered at Ciudad Juárez in December 1924 and six months after that son had died, gives the groom’s parents as Salustino Padilla and Jesus Reynoso. No other record in this vault mentions him.
+
+## Tomas Parra
+
+ID: Tomas_Parra · Born: abt 1872 · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
+Confidence: confirmed
+Summary: A coachman, then a musician, at Chihuahua; the father of Consuelo Ledesma
+
+Vital information:
+- Full Name: Tomas Parra
+- Born: about 1872, Durango, Mexico
+- Spouse: Longina Diaz, married by 1895 at Chihuahua
+- Occupation: Cochero — a coachman — in 1897, and a *filarmónico*, a musician, by 1899
+- Residence: Calle de Allende 812, Chihuahua, in 1897 and still in 1899
+
+He enters this vault through two civil acts and leaves it again, which is more than most men of his generation in Chihuahua manage.
+
+What the acts give is a working life in two words. In 1897 he is a **cochero**, a coachman, driving for hire in a state capital of some forty thousand people. Two years later, at the same address, he is a **filarmónico** — a musician, the word the registers use for a player in a band. **Men did not usually change trade between one child and the next**, and nothing explains it.
+
+He married Longina Díaz when she was about fifteen and her mother had to give consent. He fathered at least two daughters by her. **The elder of them reached Arizona, married, buried a husband at thirty-four, married again, and died at Superior in 1970 under another man’s surname** — Ledesma, her stepfather’s — so that for a century the record of this family has carried the wrong father’s name.
 
 ## Anna McHugh
 
@@ -1991,13 +2075,17 @@ William Yarger farmed in Lancaster Township, Wells County. In June 1900 he was t
 
 ## Andrea Alvarez
 
-ID: Andrea_Alvarez · Branch: Garcia · Gen: 6 · Direct ancestor: yes · Region: Mexico
+ID: Andrea_Alvarez · Born: abt 1852 · Died: 1934-01-29 · Branch: Garcia · Gen: 6 · Direct ancestor: yes · Region: Mexico
+Mother: Trinidad Peinado (Trinidad_Peinado)
 Confidence: probable
-Summary: A widow of Guadalupe y Calvo who gave consent for her fifteen-year-old daughter to marry at Chihuahua in 1895
+Summary: Born at Guadalupe y Calvo about 1852, the natural daughter of Trinidad Peinado; she outlived her husband by forty years
 
 Vital information:
 - Full Name: Andrea Alvarez
-- Born: Guadalupe y Calvo, Chihuahua, Mexico
+- Born: about 1852, Guadalupe y Calvo, Chihuahua, Mexico
+- Died: 29 January 1934, Superior, Pinal County, Arizona
+- Burial: Superior Cemetery, Superior, Pinal County, Arizona, 31 January 1934
+- Mother: Trinidad Peinado
 - Spouse: Pedro Diaz
 
 She is named as the mother on her daughter Longina’s 1962 death certificate, born in Mexico. Her daughter was born about 1880.
@@ -2006,14 +2094,16 @@ With her husband Pedro Diaz she is the furthest this tree reaches into Mexico. N
 
 ## Pedro Diaz
 
-ID: Pedro_Diaz · Branch: Garcia · Gen: 6 · Direct ancestor: yes · Region: Mexico
+ID: Pedro_Diaz · Born: abt 1845 · Died: bet 1890 and 1895 · Branch: Garcia · Gen: 6 · Direct ancestor: yes · Region: Mexico
 Confidence: probable
-Summary: Born at Mexico City; father of Longina Diaz
+Summary: An operario of Guanacevi who could not name his own grandparents, and died between 1890 and 1895
 
 Vital information:
 - Full Name: Pedro Diaz
-- Born: Mexico D.F.
+- Born: about 1845, Guanacevi, Durango, Mexico
+- Died: between 1890 and 1895
 - Spouse: Andrea Alvarez
+- Occupation: Operario at San Jose de Ocampo in 1867
 
 He is named on his daughter’s 1962 death certificate, with his birthplace given as **Mexico D.F.** — Mexico City. His daughter was born about 1880, so he belongs to the generation born around the 1840s or 1850s.
 
@@ -2690,6 +2780,21 @@ Samuel Yarger was born in Perry County, Ohio, on 15 June 1834 — his memorial s
 
 **His own certificate is plainer than the obituary and disagrees with it a little.** It calls him a **retired farmer**, widowed, of Jefferson Township, and gives the cause as **organic heart trouble and dropsy of five years’ standing** — not the several weeks the paper described, but a long decline his son Frank, who reported the death, would have watched. His doctor was **J. C. Grandstaff of Preble**, who three months later attended Philip Frauhiger in the same county: two families this line descends from, in one country doctor’s round.
 
+## Trinidad Peinado
+
+ID: Trinidad_Peinado · Branch: Garcia · Gen: 7 · Direct ancestor: yes · Region: Mexico
+Father: Benigno Peinado (Benigno_Peinado) · Mother: Maria Paz Ballinas (Maria_Paz_Ballinas)
+Confidence: confirmed
+Summary: Mother of Andrea Alvarez, who bore her outside marriage and gave consent for her to marry at fifteen
+
+Vital information:
+- Full Name: Trinidad Peinado
+- Father: Benigno Peinado
+- Mother: Maria Paz Ballinas
+- Spouse: Demetrio Alvarez
+
+_Biography not yet written._
+
 ## Elizabeth Stoner
 
 ID: Elizabeth_Stoner · Born: abt 1787 · Branch: Fallon · Gen: 7 · Direct ancestor: yes · Region: PA
@@ -3249,6 +3354,30 @@ Vital information:
 - Died: 23 September 1838, Bath, Allen County, Ohio
 - Burial: Tony's Nose Cemetery, Allen County, Ohio
 - Spouse: Unknown Wife of William S. Chenoweth
+
+_Biography not yet written._
+
+## Benigno Peinado
+
+ID: Benigno_Peinado · Branch: Garcia · Gen: 8 · Direct ancestor: yes · Region: Mexico
+Confidence: probable
+Summary: Named by his fifteen-year-old granddaughter before a judge at Dolores in 1867
+
+Vital information:
+- Full Name: Benigno Peinado
+- Spouse: Maria Paz Ballinas
+
+_Biography not yet written._
+
+## Maria Paz Ballinas
+
+ID: Maria_Paz_Ballinas · Branch: Garcia · Gen: 8 · Direct ancestor: yes · Region: Mexico
+Confidence: probable
+Summary: Mother of Trinidad Peinado, named in her granddaughter's marriage declaration of 1867
+
+Vital information:
+- Full Name: Maria Paz Ballinas
+- Spouse: Benigno Peinado
 
 _Biography not yet written._
 
@@ -4260,6 +4389,42 @@ Carmen Rivera was born in the Villa de Horcasitas, Sonora, about 1856, and was f
 
 **Her surname travelled further than she did.** Her son wrote himself **Ventura Ribera Martinez** on an American draft card in 1942, carrying her name as his middle name in the Spanish way, and his eldest daughter was christened **Carmen** at Superior, Arizona, in 1930.
 
+## Cayetano Diaz
+
+ID: Cayetano_Diaz · Branch: Garcia · Region: Mexico
+Confidence: confirmed
+Summary: Father of Pedro Diaz; named at the Guanacevi font in 1873 and again in 1884
+
+Vital information:
+- Full Name: Cayetano Diaz
+- Spouse: Eusebia Holguin
+
+_Biography not yet written._
+
+## Demetrio Alvarez
+
+ID: Demetrio_Alvarez · Branch: Garcia · Region: Mexico
+Confidence: probable
+Summary: Named as the maternal grandfather at four Guanacevi baptisms, though Andrea Alvarez herself named no father at all
+
+Vital information:
+- Full Name: Demetrio Alvarez
+- Spouse: Trinidad Peinado
+
+_Biography not yet written._
+
+## Eusebia Holguin
+
+ID: Eusebia_Holguin · Branch: Garcia · Region: Mexico
+Confidence: confirmed
+Summary: Mother of Pedro Diaz, named as a grandmother in two Guanacevi baptisms
+
+Vital information:
+- Full Name: Eusebia Holguin
+- Spouse: Cayetano Diaz
+
+_Biography not yet written._
+
 ## Felix Chaves
 
 ID: Felix_Chaves · Born: 1883-05-18 · Died: 1952-10-01 · Branch: Garcia · Region: Mexico
@@ -4297,6 +4462,63 @@ Filomeno Martinez was a stock-raiser of the Villa de Horcasitas in Sonora, born 
 
 **His grandson was named for him**, and so the name came north: Filomeno Martinez, born at Superior, Arizona, in 1928 — a different man, who must not be confused with him.
 
+## Francisco Padilla
+
+ID: Francisco_Padilla · Branch: Garcia · Region: Mexico
+Confidence: confirmed
+Summary: Paternal grandfather of Jose Reynosa Padilla, named at a Jalostotitlán font in 1889
+
+Vital information:
+- Full Name: Francisco Padilla
+- Spouse: Maria Gutierrez
+
+_Biography not yet written._
+
+## Juan Reynoso
+
+ID: Juan_Reynoso · Branch: Garcia · Region: Mexico
+Confidence: confirmed
+Summary: Maternal grandfather of Jose Reynosa Padilla, and his godfather at the font
+
+Vital information:
+- Full Name: Juan Reynoso
+- Spouse: Vicenta Sanchez
+
+_Biography not yet written._
+
+## Maria Gutierrez
+
+ID: Maria_Gutierrez · Branch: Garcia · Region: Mexico
+Confidence: confirmed
+Summary: Paternal grandmother of Jose Reynosa Padilla; the Gutierres of his father's double surname
+
+Vital information:
+- Full Name: Maria Gutierrez
+- Spouse: Francisco Padilla
+
+_Biography not yet written._
+
+## Rufino Ledesma
+
+ID: Rufino_Ledesma · Born: abt 1865 · Branch: Garcia · Region: Mexico
+Confidence: probable
+Summary: Father of Consuelo Ledesma; named on her 1970 death certificate
+
+Vital information:
+- Full Name: Rufino Ledesma
+- Born: about 1865, Mexico
+- Spouse: Longina Diaz, married **7 November 1914** at Sonora, Pinal County, Arizona, by Father Peter Meriz, Catholic pastor
+- Occupation: Labourer at odd jobs, on his own account
+- Residence: A rented house at Clifton, Graham County, Arizona Territory, in 1910, and **the town of Sonora, the Mexican settlement at the Ray mining camp in Pinal County, by September 1914**
+
+**He signed his own name once, and it survives.** On 23 September 1914, at Sonora in Pinal County, Arizona, he swore an affidavit for a licence to marry Longina Diaz and wrote **Rufino Ledesma** at the foot of it in a steady cursive hand — correcting, as he did so, the **Rofino** the clerk had typed throughout. **It is the only specimen of his handwriting this research has found, and it says he could write.**
+
+He gave his age as **forty-eight**, which puts his birth about 1866 and agrees with the 1910 census rather than the 1920 one. **They were married on 7 November 1914 by a Catholic priest at Sonora** — seventeen years after their eldest child was born.
+
+In 1910 he was at **Clifton**, a labourer at odd jobs on his own account. **This page once said that nothing was known of him, not even whether he ever came to Arizona.** That was true when it was written and it is not true now.
+
+**His end is still dark.** The clerk at his daughter’s death wrote his surname **Ledsman**; his wife was a widow by 1962, and the informant at her own death could not supply his name at all.
+
 ## Ventura Ribera Martinez
 
 ID: Ventura_Ribera_Martinez · Born: 1896-03-15 · Died: 1973-07-14 · Branch: Garcia · Region: Mexico → AZ
@@ -4331,6 +4553,18 @@ In April 1942, at forty-six, he registered in the fourth draft at Superior and g
 **He belonged to two societies, and one of them is worth stopping over.** The **Los Reyes Club** was a Mexican-American social club. The **Society of Porfirio Diaz** was named for the president whose fall in 1911 set off the revolution that drove so many families north — and Ventura was born at Horcasitas in 1896 and crossed the line as a young man. A mutual-aid society carrying that name in an Arizona mining town says something about which side of that quarrel its members had been on, or at least about when they left.
 
 **Two sisters were still living in Mexico when he died**, unnamed in the notice, and the only sign in this vault that he kept family on the other side of the line. **Thirty-four grandchildren and thirty-nine great-grandchildren.**
+
+## Vicenta Sanchez
+
+ID: Vicenta_Sanchez · Branch: Garcia · Region: Mexico
+Confidence: confirmed
+Summary: Maternal grandmother of Jose Reynosa Padilla, and his godmother at the font
+
+Vital information:
+- Full Name: Vicenta Sanchez
+- Spouse: Juan Reynoso
+
+_Biography not yet written._
 
 ## Barbara Swope
 
