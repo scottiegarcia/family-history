@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-28 from the family-history website. 245 people, 22 of them living or recent and shown by name only.
+Generated 2026-12-28 from the family-history website. 249 people, 22 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -67,8 +67,12 @@ How to read it:
 | Lucille_Mae_Frauhiger | Lucille Mae Frauhiger | F | 1915-03-21 | 2014-04-22 | Hudkins | 3 | yes | IN | Noah_Fred_Frauhiger | Estina_Catherine_Yarger | confirmed | Lived to ninety-nine; married three times, the last of them in 1968 |
 | Walter_D_Hudkins | Walter D. Hudkins | M | 1909-05-15 | 1979-01-14 | Hudkins | 3 | yes | IN → IL | John_C_Hudkins_1878 | Clara_D_Martindale | confirmed | Of Kewanna, Indiana; retired from the Andy Frain company in Chicago |
 | Consuelo_Ledesma | Consuelo Ledesma | F | 1897-03-15 | 1970-04-04 | Garcia | 4 | yes | Mexico → AZ | Rufino_Ledesma | Longina_Diaz | confirmed | Born at Chihuahua in 1897 and in Arizona from about 1905; mother of Helen Padilla, and a Mexican citizen all her life |
+| Eduviges_Ledesma | Eduviges Ledesma | F | abt 1904 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | probable | A daughter of Rufino Ledesma and Longina Diaz, alive in 1935, and the only candidate for the fourth sister named in both obituaries |
+| Jesus_F_Ledesma | Jesus F. Ledesma | M | abt 1906 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | The only recorded son of Rufino Ledesma and Longina Diaz, alive at Superior in 1935 and almost certainly dead before his mother |
 | Jose_Reynosa_Padilla | Jose Reynosa Padilla | M | 1889-06-30 | 1924-06-24 | Garcia | 4 | yes | Mexico → AZ | Salustino_Padilla | Jesus_Reynoso | probable | Born in Mexico; his daughter was born in the Ray mining district of Arizona in 1914 |
+| Maclovia_Ledesma | Maclovia Ledesma | F | abt 1902 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | A daughter of Rufino Ledesma and Longina Diaz, born in Arizona and living at Superior into her late sixties |
 | Maria_Escalante | Maria Escalante | F | 1888-12 | 1962 | Garcia | 4 | yes | AZ | Ramon_Escalante | Louisa_Escalante | probable | Born in Arizona in December 1888; mother of Ernesto Escalante Garcia, and later the wife of Felix Chaves |
+| Maria_Ledesma | Maria Ledesma | F | abt 1900 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | The eldest surviving daughter of Rufino Ledesma and Longina Diaz, born in Mexico and brought to Arizona as a girl of about nine |
 | Mercedes_Garcia | Mercedes Garcia | M | abt 1870 |  | Garcia | 4 | yes | Mexico |  |  | probable | Labourer; came from Mexico to Arizona in 1900 |
 | Anna_O_Neill | Anna O'Neill | F | 1866-05-15 | 1951-06-02 | Fallon | 4 | yes | NY → OH | Moses_O_Neill | Anna_McHugh | probable | Born at Buffalo, New York, in 1866; twice married, widowed in 1912, of Youngstown, Ohio |
 | Margaret_M_McKenzie | Margaret Mary McKenzie | F | 1870-06-21 | 1933-08-11 | Fallon | 4 | yes | PA → OH | Samuel_McKenzie | Clara_Stoner | probable | Widowed at twenty-eight and married again at thirty-two; mother of Josephine, and of a Lenhart son before that |

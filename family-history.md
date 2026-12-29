@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-28 from the family-history website. 245 people, 22 of them living or recent and shown by name only.
+Generated 2026-12-28 from the family-history website. 249 people, 22 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -407,6 +407,8 @@ Vital information:
 - Born: 20 July 1921, Superior, Pinal County, Arizona
 - Father: Jose Reynosa Padilla
 - Mother: Consuelo Ledesma
+- Occupation: Smelter hand, Magma Copper Company, Superior, 1942
+- Residence: Neary Street, Superior, Pinal County, Arizona, 1942
 
 Born at **Superior, Pinal County**, on 20 July 1921, one of at least five children of Jose Reynosa Padilla and Consuelo Ledesma. The birth went unregistered for nearly thirty years and was entered on the Arizona register only in **February 1945**, on the strength of a school record and an affidavit sworn by the children’s grandmother, **Longina D. Ledesma**.
 
@@ -422,6 +424,8 @@ Vital information:
 - Born: 30 June 1917, Superior, Pinal County, Arizona
 - Father: Jose Reynosa Padilla
 - Mother: Consuelo Ledesma
+- Occupation: Magma Copper Company, Superior, 1940
+- Residence: Box 316, Superior, Pinal County, Arizona, 1940
 
 Born at **Superior, Pinal County**, on 30 June 1917, one of at least five children of Jose Reynosa Padilla and Consuelo Ledesma. The birth went unregistered for nearly thirty years and was entered on the Arizona register only in **February 1945**, on the strength of a school record and an affidavit sworn by the children’s grandmother, **Longina D. Ledesma**.
 
@@ -452,6 +456,7 @@ Vital information:
 - Born: 21 October 1923, Superior, Pinal County, Arizona
 - Father: Jose Reynosa Padilla
 - Mother: Consuelo Ledesma
+- Spouse: Arthur Quesada Hernandez (m. 27 October 1942, Superior)
 
 Born at **Superior, Pinal County**, on 21 October 1923, one of at least five children of Jose Reynosa Padilla and Consuelo Ledesma. The birth went unregistered for nearly thirty years and was entered on the Arizona register only in **February 1945**, on the strength of a school record and an affidavit sworn by the children’s grandmother, **Longina D. Ledesma**.She was **baptised the day after she was born**, at St Francis Church in Superior, by Rev. Basilio Delgado — which makes her delayed certificate the best evidenced of the four, resting on a contemporaneous register rather than on memory. The family were then at **226 Rainbow Street**.
 
@@ -720,6 +725,46 @@ She married **Jose Reynosa Padilla** and had at least five children at Superior 
 
 She married again, to **Ventura Martinez**, and was living at 26 Rainbow Street, Superior, when she died at the hospital in Florence on **4 April 1970**, aged seventy-three. She lies at Fairview Cemetery, Superior, in the same ground as her granddaughter Diana, the baby who died at nine weeks in 1942.
 
+## Eduviges Ledesma
+
+ID: Eduviges_Ledesma · Born: abt 1904 · Branch: Garcia · Gen: 4 · Region: AZ
+Father: Rufino Ledesma (Rufino_Ledesma) · Mother: Longina Diaz (Longina_Diaz)
+Confidence: probable
+Summary: A daughter of Rufino Ledesma and Longina Diaz, alive in 1935, and the only candidate for the fourth sister named in both obituaries
+
+Vital information:
+- Full Name: Eduviges Ledesma
+- Born: about 1904, Arizona
+- Father: Rufino Ledesma
+- Mother: Longina Diaz
+- Residence: The family house at Superior, Pinal County, Arizona, in 1920
+
+Born in **Arizona about 1904**, and **fifteen** in January 1920. Her name is an old Spanish one — Eduviges, from the Germanic Hedwig — and it belongs to her grandmother’s generation rather than her own.
+
+**She was alive at about thirty-one in March 1935**, when her mother crossed the border at Nogales and the card names her among the family she was going to. After that date she disappears from every record held here under this name.
+
+**And that is the whole of the difficulty.** Both her mother’s obituary of 1962 and her sister Consuelo’s of 1970 name **four** daughters. Three are accounted for: Consuelo Martinez, Maria Jiminez and Maclovia Gonzales. The fourth is **Mrs. Vickie Vindiola of Stockton, California**, who matches none of the known daughters by name. **Eduviges is the only daughter left to be her**, and she is known to have been alive in 1935. Whether the two are one woman is set out below and is not yet proved.
+
+## Jesus F. Ledesma
+
+ID: Jesus_F_Ledesma · Born: abt 1906 · Branch: Garcia · Gen: 4 · Region: AZ
+Father: Rufino Ledesma (Rufino_Ledesma) · Mother: Longina Diaz (Longina_Diaz)
+Confidence: confirmed
+Summary: The only recorded son of Rufino Ledesma and Longina Diaz, alive at Superior in 1935 and almost certainly dead before his mother
+
+Vital information:
+- Full Name: Jesus F. Ledesma
+- Born: about 1906, Arizona
+- Father: Rufino Ledesma
+- Mother: Longina Diaz
+- Residence: The family house at Superior, Pinal County, Arizona, in 1920
+
+Born in **Arizona about 1906**, the youngest child in the 1920 household at **thirteen**, and **the only son in it**.
+
+**He was living at Superior in March 1935**, and it was to him that his mother was travelling when she crossed the border at Nogales — the card gives his name and the town. That fixes him alive at about twenty-nine, and it is the last time any record held here speaks of him.
+
+**He was almost certainly dead by July 1962.** His mother’s obituary lists her survivors in detail — four daughters, and a count of ninety-six grandchildren, great-grandchildren and great-great-grandchildren. **It names no son.** A notice that careful about descendants is unlikely to have left out a living son, so his death falls somewhere in the twenty-seven years between March 1935 and July 1962.
+
 ## Jose Reynosa Padilla
 
 ID: Jose_Reynosa_Padilla · Born: 1889-06-30 · Died: 1924-06-24 · Branch: Garcia · Gen: 4 · Direct ancestor: yes · Region: Mexico → AZ
@@ -739,6 +784,25 @@ Vital information:
 He is known from one line of one document: his daughter's delayed birth certificate names him as her father and gives his birthplace as Mexico. His daughter was born at Sonora, in the Ray mining district of Pinal County, at the end of 1914, so he had crossed into Arizona by then — with the great wave of Mexican labour that the Arizona copper mines drew in those years, on the evidence of where he was living.
 
 He is the furthest back this line reaches.
+
+## Maclovia Ledesma
+
+ID: Maclovia_Ledesma · Born: abt 1902 · Branch: Garcia · Gen: 4 · Region: AZ
+Father: Rufino Ledesma (Rufino_Ledesma) · Mother: Longina Diaz (Longina_Diaz)
+Confidence: confirmed
+Summary: A daughter of Rufino Ledesma and Longina Diaz, born in Arizona and living at Superior into her late sixties
+
+Vital information:
+- Full Name: Maclovia Ledesma
+- Born: about 1902, Arizona
+- Father: Rufino Ledesma
+- Mother: Longina Diaz
+- Spouse: A man surnamed **Gonzales** or **Gonzalez**, married before 1962; his given name is not recorded in anything held here
+- Residence: The family house at Superior, Pinal County, Arizona, in 1920
+
+Born in **Arizona about 1902**, and so **the eldest of the children born after the family crossed** — her elder sister Maria was born in Mexico and did not follow until 1909. She was **seventeen** and at home in January 1920.
+
+She married a **Gonzales**, stayed at Superior, and outlived both her parents and her eldest sister. Her mother’s obituary of July 1962 has her as **Mrs. Maclovia Gonzales of Superior**; Consuelo’s of April 1970 spells it **Gonzalez** and still places her at Superior, alive at about sixty-eight. The two spellings are the same woman and the same town, written by two different newspaper hands eight years apart.
 
 ## Maria Escalante
 
@@ -764,6 +828,31 @@ She was eighteen in the spring of 1910, born in Arizona to parents who had both 
 Her surname is what identified her son. He carried **Escalante** as his middle name for the rest of his life, in the Spanish way, and it is hers.
 
 By 1930 she was at **Superior**, married to **Felix Chaves** and with four more children, the youngest a month old; Ernesto, twenty, was still in the house as his stepson. Her age there makes her forty-two and so born about 1888, four years adrift from the 1910 reading, which is ordinary.
+
+## Maria Ledesma
+
+ID: Maria_Ledesma · Born: abt 1900 · Branch: Garcia · Gen: 4 · Region: AZ
+Father: Rufino Ledesma (Rufino_Ledesma) · Mother: Longina Diaz (Longina_Diaz)
+Confidence: confirmed
+Summary: The eldest surviving daughter of Rufino Ledesma and Longina Diaz, born in Mexico and brought to Arizona as a girl of about nine
+
+Vital information:
+- Full Name: Maria Ledesma
+- Born: about 1900, Mexico
+- Immigrated: 1909, nine years after her parents
+- Father: Rufino Ledesma
+- Mother: Longina Diaz
+- Spouse: A man surnamed **Jiminez**, married before 1962; his given name is not recorded in anything held here
+- Occupation: Housekeeping for a private family, 1920
+- Residence: The family house at Superior, Pinal County, Arizona, in 1920
+
+Born in **Mexico about 1900**, the second of the six children Longina Diaz bore in the first thirteen years of her marriage, and **the only one of the four sisters in the 1920 household who was not born in Arizona**.
+
+**She came north separately from her parents.** Rufino and Longina are both entered as arriving in **1900**; Maria is entered as arriving in **1909**, at about nine years old. Nine years is a long time for a child to be left behind, and it is the clearest sign in any record that the family’s move to the United States was done in stages rather than at once.
+
+At nineteen, in January 1920, she was **keeping house for a private family** at Superior — the only one of the children with an occupation recorded, and the only wage earner in the house besides her father.
+
+She married a man named **Jiminez**, and she outlived both her parents. Her mother’s obituary of July 1962 names her as **Mrs. Maria Jiminez of Superior** and her sister Consuelo’s of April 1970 names her again at Superior, still alive at about seventy.
 
 ## Mercedes Garcia
 
@@ -853,7 +942,7 @@ Vital information:
 - Mother: Anne Gannon
 - Spouse: Anna O'Neill
 - Occupation: Conductor in the Lake Shore and Michigan Southern yards at Youngstown; a railroad man from the age of seventeen
-- Residence: Youngstown Ward 2, Mahoning County, Ohio, in 1910
+- Residence: 67 Wick place, Youngstown, Mahoning County, Ohio, in 1910
 
 Thomas Fallon was born in **Preston County, West Virginia, about 1869**, the son of **Patrick Fallon** and his wife **Anne**, both born in Ireland and both in America less than five years when he arrived. His own death certificate gives his father as *John*; the censuses are preferred, and the discrepancy is set out below.
 
@@ -3986,7 +4075,7 @@ Vital information:
 - Mother: Carmen Rivera
 - Spouse: Consuelo Ledesma (m. 7 August 1927, Superior)
 - Occupation: Miner, Ray Consolidated Copper Company, 1917; out of work by 1942; retired from the Magma Copper Corporation
-- Residence: Superior, Pinal County, Arizona
+- Residence: 26 Rainbow Street, Superior, Pinal County, Arizona, 1946
 - Faith: St. Francis Catholic Church, Superior
 
 Ventura Ribera Martinez was born at his family’s rancho La Noria de Landavazo, San Miguel de Horcasitas, Sonora, on 15 March 1896, and was a copper miner at Sonora in Pinal County, Arizona, by 1917, working for the Ray Consolidated Copper Company. He was an alien then and registered as one, and he **entered the United States for permanent residence at Naco, Arizona, on 27 September 1923** — about three years before he took on Consuelo’s five Padilla children.
