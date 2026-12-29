@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-29 from the family-history website. 278 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 281 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -414,18 +414,20 @@ He died on 12 June 2006 at **La Mesa**, outside San Diego, at the age of ninety-
 
 ## Filomeno Martinez
 
-ID: Filomeno_Martinez_1928 · Born: 1928-06-09 · Died: bef 1973 · Branch: Garcia · Gen: 3 · Region: AZ
+ID: Filomeno_Martinez_1928 · Born: 1928-06-09 · Died: 1950-10-01 · Branch: Garcia · Gen: 3 · Region: AZ
 Father: Ventura Ribera Martinez (Ventura_Ribera_Martinez) · Mother: Consuelo Ledesma (Consuelo_Ledesma)
 Confidence: confirmed
-Summary: The first child of Ventura Martinez and Consuelo Ledesma, named for his grandfather, who was dead before his father and left no record of it
+Summary: A corporal of the Air Force who died at twenty-two in 1950 and was buried at Superior, twenty-three years before his father
 
 Vital information:
 - Full Name: Filomeno Martinez
 - Born: 9 June 1928, Superior, Pinal County, Arizona
-- Died: before 1973
+- Died: 1 October 1950
+- Burial: Fairview Cemetery, Superior, Pinal County, Arizona
 - Father: Ventura Ribera Martinez
 - Mother: Consuelo Ledesma
 - Residence: The family house on Pinal Avenue, Superior, Pinal County, Arizona, through 1940
+- Military: Corporal, 26th Fighter-Interceptor Squadron, United States Air Force; in uniform on or before 31 December 1946
 
 Born at **Superior on 9 June 1928**, the eldest of the five children Consuelo Ledesma bore to Ventura Martinez, and **named for his grandfather, the stock-raiser of La Noria de Landavazo in Sonora**.Filomeno Martinez
 
@@ -471,7 +473,7 @@ Vital information:
 - Died: 29 December 1989, Superior, Pinal County, Arizona
 - Father: Jose Reynosa Padilla
 - Mother: Consuelo Ledesma
-- Spouse: Otilia (“Tillie”) Padilla, by October 1942
+- Spouse: Otilia Felix, married 25 May 1941 at Superior
 - Occupation: Smelter hand, Magma Copper Company, Superior, 1942
 - Residence: Neary Street, Superior, Pinal County, Arizona, 1942
 - Military: United States Navy, Second World War
@@ -4374,6 +4376,19 @@ Vital information:
 
 Nothing is known of her but that Marcus Oberholtzer had a wife and that she was the mother of the child or children listed below. The page exists so the sibship has somewhere to hang; naming her is open work.
 
+## Angelita Villarreal
+
+ID: Angelita_Villarreal · Born: abt 1903 · Branch: Garcia · Region: Mexico
+Confidence: confirmed
+Summary: Twenty years old and the mother of four when her fourth child was born at Miami, Arizona
+
+Vital information:
+- Full Name: Angelita Villarreal
+- Born: about 1903, Sinaloa, Mexico
+- Spouse: Jose Felix
+
+_Biography not yet written._
+
 ## Carmen Rivera
 
 ID: Carmen_Rivera · Born: abt 1856 · Branch: Garcia · Region: Mexico
@@ -4474,6 +4489,20 @@ Vital information:
 
 _Biography not yet written._
 
+## Jose Felix
+
+ID: Jose_Felix · Born: abt 1892 · Branch: Garcia · Region: Mexico
+Confidence: confirmed
+Summary: A Sinaloan who kept a pool hall at Miami, Arizona, and was gone from his family by 1930
+
+Vital information:
+- Full Name: Jose Felix
+- Born: about 1892, Sinaloa, Mexico
+- Spouse: Angelita Villarreal
+- Occupation: Pool hall proprietor at Miami, Arizona, in 1923
+
+_Biography not yet written._
+
 ## Juan Reynoso
 
 ID: Juan_Reynoso · Branch: Garcia · Region: Mexico
@@ -4495,6 +4524,25 @@ Summary: Paternal grandmother of Jose Reynosa Padilla; the Gutierres of his fath
 Vital information:
 - Full Name: Maria Gutierrez
 - Spouse: Francisco Padilla
+
+_Biography not yet written._
+
+## Otilia Felix
+
+ID: Otilia_Felix · Born: 1923-10-13 · Died: 1998-09-03 · Branch: Garcia · Region: AZ
+Father: Jose Felix (Jose_Felix) · Mother: Angelita Villarreal (Angelita_Villarreal)
+Confidence: confirmed
+Summary: A seamstress of Superior and Mesa who married at seventeen and raised nine children
+
+Vital information:
+- Full Name: Otilia Felix
+- Born: 13 October 1923, Miami, Gila County, Arizona
+- Died: 3 September 1998, Mesa, Maricopa County, Arizona
+- Burial: Fairview Cemetery, Superior, Pinal County, Arizona
+- Father: Jose Felix
+- Mother: Angelita Villarreal
+- Spouse: Jesus Padilla, married 25 May 1941 at Superior
+- Occupation: Seamstress
 
 _Biography not yet written._
 

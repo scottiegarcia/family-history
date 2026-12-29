@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-29 from the family-history website. 278 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 281 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -55,7 +55,7 @@ How to read it:
 | Carmen_Martinez | Carmen Martinez | F | 1930-10-12 | 1972-08-18 | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | probable | Truant officer for the Pinal County School District; half-sister of Helen Padilla |
 | Consuelo_Martinez_1933 | Consuelo Martinez | F | 1933-11-29 |  | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | confirmed | A daughter of Ventura Martinez and Consuelo Ledesma, named for her mother, and living at Superior as Mrs. Connie Ruiz in 1970 |
 | Ernesto_Escalante_Garcia | Ernesto Escalante Garcia | M | 1909-09-16 | 2006-06-12 | Garcia | 3 | yes | AZ | Mercedes_Garcia | Maria_Escalante | confirmed | Miner in the copper mine at Superior, Arizona; born at Mammoth in 1909, died in California in 2006 |
-| Filomeno_Martinez_1928 | Filomeno Martinez | M | 1928-06-09 | bef 1973 | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | confirmed | The first child of Ventura Martinez and Consuelo Ledesma, named for his grandfather, who was dead before his father and left no record of it |
+| Filomeno_Martinez_1928 | Filomeno Martinez | M | 1928-06-09 | 1950-10-01 | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | confirmed | A corporal of the Air Force who died at twenty-two in 1950 and was buried at Superior, twenty-three years before his father |
 | Helen_Inocencia_Padilla | Helen Inocencia Padilla | F | 1914-12-28 | 1988-08-02 | Garcia | 3 | yes | AZ | Jose_Reynosa_Padilla | Consuelo_Ledesma | confirmed | Born at Sonora in the Ray mining district, a town the open pit later swallowed; a miner's wife at Superior |
 | Jesus_Padilla | Jesus Padilla | M | 1921-07-20 | 1989-12-29 | Garcia | 3 |  | AZ | Jose_Reynosa_Padilla | Consuelo_Ledesma | confirmed | A child of Jose Reynosa Padilla and Consuelo Ledesma, born at Superior; a sibling of Helen Padilla |
 | Jose_Marcial_Padilla | Jose Marcial Padilla | M | 1917-06-30 |  | Garcia | 3 |  | AZ | Jose_Reynosa_Padilla | Consuelo_Ledesma | confirmed | A child of Jose Reynosa Padilla and Consuelo Ledesma, born at Superior; a sibling of Helen Padilla |
@@ -273,6 +273,7 @@ How to read it:
 | Rev_Michael_Ziegler | Michael Ziegler | M | 1685-09-04 | 1765-10-29 | Moyer | 10 | yes | Germany → PA |  |  | probable | Preacher at Skippack Mennonite Meeting, weaver and farmer |
 | Sarah_Classen_Van_Sintern | Sarah Classen Van Sintern | F | 1690-01-06 | 1766-04-25 | Moyer | 10 | yes | Netherlands → PA |  |  | probable | Rotterdam-born; the first bride married in the Germantown meeting house |
 | Unknown_Wife_of_Marcus_Oberholtzer | Unknown Wife of Marcus Oberholtzer | F |  |  | Moyer | 10 | yes |  |  |  | uncertain | Wife of Marcus Oberholtzer; her name is not yet established |
+| Angelita_Villarreal | Angelita Villarreal | F | abt 1903 |  | Garcia |  |  | Mexico |  |  | confirmed | Twenty years old and the mother of four when her fourth child was born at Miami, Arizona |
 | Carmen_Rivera | Carmen Rivera | F | abt 1856 |  | Garcia |  |  | Mexico |  |  | probable | Of La Noria de Landavazo, Sonora; mother of Ventura Martinez |
 | Cayetano_Diaz | Cayetano Diaz | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Father of Pedro Diaz; named at the Guanacevi font in 1873 and again in 1884 |
 | Cheryl_Ann_Garcia | Cheryl Ann Garcia | F | (private) | (private) | Garcia |  |  |  |  |  |  |  |
@@ -282,8 +283,10 @@ How to read it:
 | Felix_Chaves | Felix Chaves | M | 1883-05-18 | 1952-10-01 | Garcia |  |  | Mexico |  |  | probable | Of Superior, Arizona; second husband of Maria Escalante and stepfather of Ernesto Escalante Garcia |
 | Filomeno_Martinez | Filomeno Martinez | M | abt 1844 |  | Garcia |  |  | Mexico |  |  | probable | Stock-raiser of La Noria de Landavazo, Sonora; father of Ventura Martinez |
 | Francisco_Padilla | Francisco Padilla | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Paternal grandfather of Jose Reynosa Padilla, named at a Jalostotitlán font in 1889 |
+| Jose_Felix | Jose Felix | M | abt 1892 |  | Garcia |  |  | Mexico |  |  | confirmed | A Sinaloan who kept a pool hall at Miami, Arizona, and was gone from his family by 1930 |
 | Juan_Reynoso | Juan Reynoso | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Maternal grandfather of Jose Reynosa Padilla, and his godfather at the font |
 | Maria_Gutierrez | Maria Gutierrez | F |  |  | Garcia |  |  | Mexico |  |  | confirmed | Paternal grandmother of Jose Reynosa Padilla; the Gutierres of his father's double surname |
+| Otilia_Felix | Otilia Felix | F | 1923-10-13 | 1998-09-03 | Garcia |  |  | AZ | Jose_Felix | Angelita_Villarreal | confirmed | A seamstress of Superior and Mesa who married at seventeen and raised nine children |
 | Rufino_Ledesma | Rufino Ledesma | M | abt 1865 |  | Garcia |  |  | Mexico |  |  | probable | Father of Consuelo Ledesma; named on her 1970 death certificate |
 | Ventura_Ribera_Martinez | Ventura Ribera Martinez | M | 1896-03-15 | 1973-07-14 | Garcia |  |  | Mexico → AZ | Filomeno_Martinez | Carmen_Rivera | probable | Magma Copper miner of Superior, Arizona; second husband of Consuelo Ledesma |
 | Vicenta_Sanchez | Vicenta Sanchez | F |  |  | Garcia |  |  | Mexico |  |  | confirmed | Maternal grandmother of Jose Reynosa Padilla, and his godmother at the font |
