@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-29 from the family-history website. 261 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 262 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -1446,6 +1446,24 @@ Vital information:
 He was sixty-eight in 1910, farming at Winkelman, and had been in the United States forty years — long enough to have taken citizenship. He was the head of a full house: his wife Louisa, three grown and half-grown sons, his daughter Maria with her husband and their two small boys, and a boarder.
 
 He is the furthest back this line reaches, and he is the great-grandfather of Ernesto David Garcia.
+
+## Rita Diaz
+
+ID: Rita_Diaz · Branch: Garcia · Gen: 5 · Region: Mexico → TX
+Father: Pedro Diaz (Pedro_Diaz) · Mother: Andrea Alvarez (Andrea_Alvarez)
+Confidence: probable
+Summary: Longina’s sister, who sent her niece a birthday portrait from El Paso in 1917
+
+Vital information:
+- Full Name: Rita Diaz
+- Father: Pedro Diaz
+- Mother: Andrea Alvarez
+- Spouse: A man surnamed Flores, given name unknown, living in December 1922
+- Residence: El Paso, El Paso County, Texas, in March 1917
+
+She exists in this tree because three people wrote her name on the back of a photograph. **Her mother called her a daughter, her sister called her a sister, and she called Consuelo a niece** — and the three statements agree.
+
+She was living at El Paso, Texas in March 1917, married to a man named Flores, and still married at the end of 1922 when her mother and sister sent her their portraits from Superior. **Nothing else about her is known**, including when she was born and when she died.
 
 ## Rufino Ledesma
 

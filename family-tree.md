@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-29 from the family-history website. 261 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 262 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -103,6 +103,7 @@ How to read it:
 | Longina_Diaz | Longina Diaz | F | bet 1879 and 1882 | 1962-07-09 | Garcia | 5 | yes | Mexico → AZ | Pedro_Diaz | Andrea_Alvarez | confirmed | Born at Chihuahua about 1880; the grandmother who swore to five Arizona births thirty years after the fact |
 | Louisa_Escalante | Louisa Escalante | F | 1860-02 | 1935-12-18 | Garcia | 5 | yes | Mexico |  |  | probable | Of Arizpe, Sonora; came to Arizona about 1880 and reached Winkelman about 1912 |
 | Ramon_Escalante | Ramon Escalante | M | 1840-05 |  | Garcia | 5 | yes | Mexico |  |  | probable | Farmer at Winkelman, Arizona; came from Mexico in 1870 and naturalised |
+| Rita_Diaz | Rita Diaz | F |  |  | Garcia | 5 |  | Mexico → TX | Pedro_Diaz | Andrea_Alvarez | probable | Longina’s sister, who sent her niece a birthday portrait from El Paso in 1917 |
 | Rufino_Ledesma | Rufino Ledesma | M | abt 1865 |  | Garcia | 5 | yes | Mexico |  |  | probable | Father of Consuelo Ledesma; named on her 1970 death certificate |
 | Salustino_Padilla | Salustino Padilla | M |  |  | Garcia | 5 | yes | Mexico |  |  | uncertain | Named only once, on his son's marriage registration at Juárez |
 | Anna_McHugh | Anna McHugh | F |  |  | Fallon | 5 | yes | Ireland → NY |  |  | probable | Mother of Anna O'Neill of Buffalo, New York |
