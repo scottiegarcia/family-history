@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-29 from the family-history website. 281 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 291 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -932,6 +932,22 @@ Born in **Arizona about 1902**, and so **the eldest of the children born after t
 
 She married a **Gonzales**, stayed at Superior, and outlived both her parents and her eldest sister. Her mother’s obituary of July 1962 has her as **Mrs. Maclovia Gonzales of Superior**; Consuelo’s of April 1970 spells it **Gonzalez** and still places her at Superior, alive at about sixty-eight. The two spellings are the same woman and the same town, written by two different newspaper hands eight years apart.
 
+## Manuel J. Flores Diaz
+
+ID: Manuel_Flores_Diaz · Born: abt 1893 · Died: 1967-09-13 · Branch: Garcia · Gen: 4 · Region: Mexico
+Mother: Rita Diaz (Rita_Diaz)
+Confidence: confirmed
+Summary: Rita Diaz’s son, a locksmith at Ciudad Juarez, and the proof that her 1910 census answer was wrong
+
+Vital information:
+- Full Name: Manuel J. Flores Diaz
+- Born: about 1893, Chihuahua, Chihuahua, Mexico
+- Died: 13 September 1967, Ciudad Juarez, Chihuahua, Mexico
+- Mother: Rita Diaz
+- Spouse: Refugio Romo
+
+_Biography not yet written._
+
 ## Maria Escalante
 
 ID: Maria_Escalante · Born: 1888-12 · Died: 1962 · Branch: Garcia · Gen: 4 · Direct ancestor: yes · Region: AZ
@@ -1415,6 +1431,22 @@ Noah Frauhiger was born in Adams County, Indiana, two days before Christmas 1882
 
 **He left Wells County in 1932** and lived the rest of his life at Goshen, sixty miles north, latterly at 604 East Walnut Street. By 1936 he gave his trade as auctioneer when his daughter Lucille married; in 1942 he registered there in the fourth draft as a self-employed salesman. He died in March 1966.
 
+## Adolfo Diaz
+
+ID: Adolfo_Diaz_1893 · Born: 1893-04-05 · Died: 1893-04-30 · Branch: Garcia · Gen: 5 · Region: Mexico
+Mother: Andrea Alvarez (Andrea_Alvarez)
+Confidence: confirmed
+Summary: Lived twenty-five days, and the dates of his life do not agree with his mother’s widowhood
+
+Vital information:
+- Full Name: Adolfo Diaz
+- Born: 5 April 1893, Chihuahua, Chihuahua, Mexico
+- Baptized: 8 April 1893, Sagrario, Chihuahua
+- Died: 30 April 1893, Chihuahua, Chihuahua, Mexico
+- Mother: Andrea Alvarez
+
+_Biography not yet written._
+
 ## Jesus Reynoso
 
 ID: Jesus_Reynoso · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
@@ -1503,7 +1535,7 @@ Her age is recorded as forty, which cannot be right beside a marriage of thirty 
 
 ## Maria Adelaida Diaz
 
-ID: Maria_Adelaida_Diaz_1890 · Born: 1890-12-17 · Branch: Garcia · Gen: 5 · Region: Mexico
+ID: Maria_Adelaida_Diaz_1890 · Born: 1890-12-17 · Died: 1892-06-03 · Branch: Garcia · Gen: 5 · Region: Mexico
 Father: Pedro Diaz (Pedro_Diaz) · Mother: Andrea Alvarez (Andrea_Alvarez)
 Confidence: confirmed
 Summary: The youngest known child of Pedro Diaz and Andrea Alvarez, and the last record of her father alive
@@ -1512,6 +1544,8 @@ Vital information:
 - Full Name: Maria Adelaida Diaz
 - Born: 17 December 1890, Guanacevi, Durango, Mexico
 - Baptized: 2 March 1891, Inmaculada Concepcion, Guanacevi, Durango
+- Died: 3 June 1892, Chihuahua, Chihuahua, Mexico
+- Burial: Panteon de la Merced, Chihuahua
 - Father: Pedro Diaz
 - Mother: Andrea Alvarez
 
@@ -2094,22 +2128,67 @@ She is named as the mother on her daughter Longina’s 1962 death certificate, b
 
 With her husband Pedro Diaz she is the furthest this tree reaches into Mexico. Nothing else about her is known.
 
+## Asuncion Alvarez
+
+ID: Asuncion_Alvarez · Born: abt 1853 · Branch: Garcia · Gen: 6 · Region: Mexico
+Father: Demetrio Alvarez (Demetrio_Alvarez) · Mother: Trinidad Peinado (Trinidad_Peinado)
+Confidence: confirmed
+Summary: Andrea Alvarez’s sister, who stood at the font and at the registry for her nephew in the same month of 1893
+
+Vital information:
+- Full Name: Asuncion Alvarez
+- Born: about 1853, Guanacevi, Durango, Mexico
+- Father: Demetrio Alvarez
+- Mother: Trinidad Peinado
+
+_Biography not yet written._
+
+## Juana Alvarez
+
+ID: Juana_Alvarez · Born: abt 1862 · Died: 1892-12-27 · Branch: Garcia · Gen: 6 · Region: Mexico
+Father: Demetrio Alvarez (Demetrio_Alvarez) · Mother: Trinidad Peinado (Trinidad_Peinado)
+Confidence: confirmed
+Summary: Andrea Alvarez’s sister, who died of cholera at thirty and was buried in the Panteon de la Merced
+
+Vital information:
+- Full Name: Juana Alvarez
+- Born: about 1862, Guanacevi, Durango, Mexico
+- Died: 27 December 1892, Chihuahua, Chihuahua, Mexico
+- Father: Demetrio Alvarez
+- Mother: Trinidad Peinado
+
+_Biography not yet written._
+
 ## Pedro Diaz
 
-ID: Pedro_Diaz · Born: abt 1845 · Died: bet 1890 and 1895 · Branch: Garcia · Gen: 6 · Direct ancestor: yes · Region: Mexico
+ID: Pedro_Diaz · Born: abt 1845 · Died: bet 1890 and 1892 · Branch: Garcia · Gen: 6 · Direct ancestor: yes · Region: Mexico
 Confidence: probable
 Summary: An operario of Guanacevi who could not name his own grandparents, and died between 1890 and 1895
 
 Vital information:
 - Full Name: Pedro Diaz
 - Born: about 1845, Guanacevi, Durango, Mexico
-- Died: between 1890 and 1895
+- Died: between 1890 and 1892
 - Spouse: Andrea Alvarez
 - Occupation: Operario at San Jose de Ocampo in 1867
 
 He is named on his daughter’s 1962 death certificate, with his birthplace given as **Mexico D.F.** — Mexico City. His daughter was born about 1880, so he belongs to the generation born around the 1840s or 1850s.
 
 He is, with his wife, the furthest back this family reaches on the Mexican side. The surname is written indistinctly on the certificate, closer to *Haz* than *Diaz*; it is read as **Diaz** because his daughter is entered under that surname when her own daughter's death was registered eight years later.
+
+## Vicente Marquez
+
+ID: Vicente_Marquez · Branch: Garcia · Gen: 6 · Region: Mexico
+Father: Jose Marquez (Jose_Marquez) · Mother: Trinidad Peinado (Trinidad_Peinado)
+Confidence: probable
+Summary: Trinidad Peinado’s son by her first marriage, and Andrea Alvarez’s half-brother
+
+Vital information:
+- Full Name: Vicente Marquez
+- Father: Jose Marquez
+- Mother: Trinidad Peinado
+
+_Biography not yet written._
 
 ## Andrew Jackson Stoner
 
@@ -2784,16 +2863,21 @@ Samuel Yarger was born in Perry County, Ohio, on 15 June 1834 — his memorial s
 
 ## Trinidad Peinado
 
-ID: Trinidad_Peinado · Branch: Garcia · Gen: 7 · Direct ancestor: yes · Region: Mexico
+ID: Trinidad_Peinado · Born: 1815-08-12 · Died: 1898-03-14 · Branch: Garcia · Gen: 7 · Direct ancestor: yes · Region: Mexico
 Father: Benigno Peinado (Benigno_Peinado) · Mother: Maria Paz Ballinas (Maria_Paz_Ballinas)
 Confidence: confirmed
 Summary: Mother of Andrea Alvarez, who bore her outside marriage and gave consent for her to marry at fifteen
 
 Vital information:
 - Full Name: Trinidad Peinado
+- Born: 12 August 1815, Inde, Durango, Mexico
+- Baptized: 15 August 1815, San Juan Bautista, Inde, Durango
+- Died: 14 March 1898, Chihuahua, Chihuahua, Mexico
+- Burial: Panteon de la Merced, Chihuahua
 - Father: Benigno Peinado
 - Mother: Maria Paz Ballinas
-- Spouse: Demetrio Alvarez
+- Spouse (1): Jose Marquez
+- Spouse (2): Demetrio Alvarez
 
 _Biography not yet written._
 
@@ -3362,11 +3446,14 @@ _Biography not yet written._
 ## Benigno Peinado
 
 ID: Benigno_Peinado · Branch: Garcia · Gen: 8 · Direct ancestor: yes · Region: Mexico
-Confidence: probable
+Father: Camilo Peinado (Camilo_Peinado) · Mother: Eusevia Inzunza (Eusevia_Inzunza)
+Confidence: confirmed
 Summary: Named by his fifteen-year-old granddaughter before a judge at Dolores in 1867
 
 Vital information:
 - Full Name: Benigno Peinado
+- Father: Camilo Peinado
+- Mother: Eusevia Inzunza
 - Spouse: Maria Paz Ballinas
 
 _Biography not yet written._
@@ -3374,11 +3461,14 @@ _Biography not yet written._
 ## Maria Paz Ballinas
 
 ID: Maria_Paz_Ballinas · Branch: Garcia · Gen: 8 · Direct ancestor: yes · Region: Mexico
-Confidence: probable
+Father: Jose Joaquin Ballina (Jose_Joaquin_Ballina) · Mother: Maria Josefa (Maria_Josefa_Wife_of_Jose_Joaquin_Ballina)
+Confidence: confirmed
 Summary: Mother of Trinidad Peinado, named in her granddaughter's marriage declaration of 1867
 
 Vital information:
 - Full Name: Maria Paz Ballinas
+- Father: Jose Joaquin Ballina
+- Mother: Maria Josefa
 - Spouse: Benigno Peinado
 
 _Biography not yet written._
@@ -3744,6 +3834,54 @@ Vital information:
 - Died: 4 August 1840, Kosciusko County, Indiana
 - Burial: Stony Point Cemetery, Kosciusko County, Indiana
 - Spouse: Adrian Anglin
+
+_Biography not yet written._
+
+## Camilo Peinado
+
+ID: Camilo_Peinado · Branch: Garcia · Gen: 9 · Direct ancestor: yes · Region: Mexico
+Confidence: probable
+Summary: A Don of Indé in Durango, named as a great-grandfather at a baptism in 1815
+
+Vital information:
+- Full Name: Camilo Peinado
+- Spouse: Eusevia Inzunza
+
+_Biography not yet written._
+
+## Eusevia Inzunza
+
+ID: Eusevia_Inzunza · Branch: Garcia · Gen: 9 · Direct ancestor: yes · Region: Mexico
+Confidence: probable
+Summary: Named as a paternal great-grandmother at Indé in 1815
+
+Vital information:
+- Full Name: Eusevia Inzunza
+- Spouse: Camilo Peinado
+
+_Biography not yet written._
+
+## Jose Joaquin Ballina
+
+ID: Jose_Joaquin_Ballina · Branch: Garcia · Gen: 9 · Direct ancestor: yes · Region: Mexico
+Confidence: probable
+Summary: Father of Maria de la Paz Ballina, named at Indé in 1815
+
+Vital information:
+- Full Name: Jose Joaquin Ballina
+- Spouse: Maria Josefa
+
+_Biography not yet written._
+
+## Maria Josefa
+
+ID: Maria_Josefa_Wife_of_Jose_Joaquin_Ballina · Branch: Garcia · Gen: 9 · Direct ancestor: yes · Region: Mexico
+Confidence: probable
+Summary: Named at Inde in 1815, with her surname broken off mid-word
+
+Vital information:
+- Full Name: Maria Josefa
+- Spouse: Jose Joaquin Ballina
 
 _Biography not yet written._
 
@@ -4418,12 +4556,13 @@ _Biography not yet written._
 
 ## Demetrio Alvarez
 
-ID: Demetrio_Alvarez · Branch: Garcia · Region: Mexico
+ID: Demetrio_Alvarez · Died: bef 1892-12-27 · Branch: Garcia · Region: Mexico
 Confidence: probable
 Summary: Named as the maternal grandfather at four Guanacevi baptisms, though Andrea Alvarez herself named no father at all
 
 Vital information:
 - Full Name: Demetrio Alvarez
+- Died: before 1892-12-27
 - Spouse: Trinidad Peinado
 
 _Biography not yet written._
@@ -4500,6 +4639,18 @@ Vital information:
 - Born: about 1892, Sinaloa, Mexico
 - Spouse: Angelita Villarreal
 - Occupation: Pool hall proprietor at Miami, Arizona, in 1923
+
+_Biography not yet written._
+
+## Jose Marquez
+
+ID: Jose_Marquez · Branch: Garcia · Region: Mexico
+Confidence: probable
+Summary: Trinidad Peinado’s first husband, known only from her death registration
+
+Vital information:
+- Full Name: Jose Marquez
+- Spouse: Trinidad Peinado
 
 _Biography not yet written._
 

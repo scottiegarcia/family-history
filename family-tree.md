@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-29 from the family-history website. 281 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 291 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -80,6 +80,7 @@ How to read it:
 | Jose_Reynosa_Padilla | Jose Reynosa Padilla | M | 1889-06-30 | 1924-06-24 | Garcia | 4 | yes | Mexico → AZ | Salustino_Padilla | Jesus_Reynoso | probable | Born in Mexico; his daughter was born in the Ray mining district of Arizona in 1914 |
 | Julia_Padilla_1888 | Julia Padilla | F | abt 1888 |  | Garcia | 4 |  | Mexico | Salustino_Padilla | Jesus_Reynoso | confirmed | The sister Jose Reynosa Padilla had, and the likeliest recipient of the 1924 family portrait |
 | Maclovia_Ledesma | Maclovia Ledesma | F | 1902-09-02 | 1985-10 | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | A daughter of Rufino Ledesma and Longina Diaz, born in Arizona and living at Superior into her late sixties |
+| Manuel_Flores_Diaz | Manuel J. Flores Diaz | M | abt 1893 | 1967-09-13 | Garcia | 4 |  | Mexico |  | Rita_Diaz | confirmed | Rita Diaz’s son, a locksmith at Ciudad Juarez, and the proof that her 1910 census answer was wrong |
 | Maria_Escalante | Maria Escalante | F | 1888-12 | 1962 | Garcia | 4 | yes | AZ | Ramon_Escalante | Louisa_Escalante | probable | Born in Arizona in December 1888; mother of Ernesto Escalante Garcia, and later the wife of Felix Chaves |
 | Maria_Ledesma | Maria Ledesma | F | abt 1900 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | The eldest surviving daughter of Rufino Ledesma and Longina Diaz, born in Mexico and brought to Arizona as a girl of about nine |
 | Mercedes_Garcia | Mercedes Garcia | M | abt 1870 |  | Garcia | 4 | yes | Mexico |  |  | probable | Labourer; came from Mexico to Arizona in 1900 |
@@ -101,12 +102,13 @@ How to read it:
 | Estina_Catherine_Yarger | Estina Catherine Yarger | F | 1887-06-29 | 1974-01-16 | Hudkins | 4 | yes | IN | William_John_Yarger | Sophia_Mae_Schoch | probable | Mother of eleven children born between 1907 and 1930 |
 | John_C_Hudkins_1878 | John C. Hudkins | M | 1878-08-14 | 1950-05-05 | Hudkins | 4 | yes | IN | Archibald_E_Hudkins | Ella_Hudkins | probable | Restaurant owner at Kewanna and then Knox, Indiana |
 | Noah_Fred_Frauhiger | Noah Fred Frauhiger | M | 1882-12-23 | 1966-03-09 | Hudkins | 4 | yes | IN | Philip_Frauhiger | Bertha_Meyer | probable | Father of ten; of Adams and Wells counties, Indiana |
+| Adolfo_Diaz_1893 | Adolfo Diaz | M | 1893-04-05 | 1893-04-30 | Garcia | 5 |  | Mexico |  | Andrea_Alvarez | confirmed | Lived twenty-five days, and the dates of his life do not agree with his mother’s widowhood |
 | Jesus_Reynoso | Jesus Reynoso | F |  |  | Garcia | 5 | yes | Mexico |  |  | confirmed | Her surname is the one her son carried in the middle of his name |
 | Jose_Guadalupe_Diaz_1886 | Jose Guadalupe Diaz | M | 1886-12-12 |  | Garcia | 5 |  | Mexico | Pedro_Diaz | Andrea_Alvarez | confirmed | A brother of Longina and Rita Diaz, born at a rancho called Toro Quemado |
 | Jose_Magdaleno_Diaz_1884 | Jose Magdaleno Diaz | M | 1884-07-22 |  | Garcia | 5 |  | Mexico | Pedro_Diaz | Andrea_Alvarez | confirmed | A brother of Longina and Rita Diaz, baptised on the day he was born and then lost to the record |
 | Longina_Diaz | Longina Diaz | F | bet 1879 and 1882 | 1962-07-09 | Garcia | 5 | yes | Mexico → AZ | Pedro_Diaz | Andrea_Alvarez | confirmed | Born at Chihuahua about 1880; the grandmother who swore to five Arizona births thirty years after the fact |
 | Louisa_Escalante | Louisa Escalante | F | 1860-02 | 1935-12-18 | Garcia | 5 | yes | Mexico |  |  | probable | Of Arizpe, Sonora; came to Arizona about 1880 and reached Winkelman about 1912 |
-| Maria_Adelaida_Diaz_1890 | Maria Adelaida Diaz | F | 1890-12-17 |  | Garcia | 5 |  | Mexico | Pedro_Diaz | Andrea_Alvarez | confirmed | The youngest known child of Pedro Diaz and Andrea Alvarez, and the last record of her father alive |
+| Maria_Adelaida_Diaz_1890 | Maria Adelaida Diaz | F | 1890-12-17 | 1892-06-03 | Garcia | 5 |  | Mexico | Pedro_Diaz | Andrea_Alvarez | confirmed | The youngest known child of Pedro Diaz and Andrea Alvarez, and the last record of her father alive |
 | Ramon_Escalante | Ramon Escalante | M | 1840-05 |  | Garcia | 5 | yes | Mexico |  |  | probable | Farmer at Winkelman, Arizona; came from Mexico in 1870 and naturalised |
 | Rita_Diaz | Rita Diaz | F | 1873-05-22 |  | Garcia | 5 |  | Mexico → TX | Pedro_Diaz | Andrea_Alvarez | probable | Longina’s sister, who sent her niece a birthday portrait from El Paso in 1917 |
 | Salustino_Padilla | Salustino Padilla | M |  |  | Garcia | 5 | yes | Mexico |  |  | confirmed | Named only once, on his son's marriage registration at Juárez |
@@ -136,7 +138,10 @@ How to read it:
 | Sophia_Mae_Schoch | Sophia Mae Schoch | F | 1867-11-10 | 1950-12-10 | Hudkins | 5 | yes | IN | Franklin_Henry_Schoch | Eliza_Jane_Moore | probable | Of Tocsin and Huntington, Indiana |
 | William_John_Yarger | William John Yarger | M | 1865-01-29 | 1943-12-31 | Hudkins | 5 | yes | IN | Samuel_Yarger | Catherine_Archbold | probable | A Wells County farmer who ended up managing a feed store at Warsaw |
 | Andrea_Alvarez | Andrea Alvarez | F | abt 1852 | 1934-01-29 | Garcia | 6 | yes | Mexico |  | Trinidad_Peinado | probable | Born at Guadalupe y Calvo about 1852, the natural daughter of Trinidad Peinado; she outlived her husband by forty years |
-| Pedro_Diaz | Pedro Diaz | M | abt 1845 | bet 1890 and 1895 | Garcia | 6 | yes | Mexico |  |  | probable | An operario of Guanacevi who could not name his own grandparents, and died between 1890 and 1895 |
+| Asuncion_Alvarez | Asuncion Alvarez | F | abt 1853 |  | Garcia | 6 |  | Mexico | Demetrio_Alvarez | Trinidad_Peinado | confirmed | Andrea Alvarez’s sister, who stood at the font and at the registry for her nephew in the same month of 1893 |
+| Juana_Alvarez | Juana Alvarez | F | abt 1862 | 1892-12-27 | Garcia | 6 |  | Mexico | Demetrio_Alvarez | Trinidad_Peinado | confirmed | Andrea Alvarez’s sister, who died of cholera at thirty and was buried in the Panteon de la Merced |
+| Pedro_Diaz | Pedro Diaz | M | abt 1845 | bet 1890 and 1892 | Garcia | 6 | yes | Mexico |  |  | probable | An operario of Guanacevi who could not name his own grandparents, and died between 1890 and 1895 |
+| Vicente_Marquez | Vicente Marquez | M |  |  | Garcia | 6 |  | Mexico | Jose_Marquez | Trinidad_Peinado | probable | Trinidad Peinado’s son by her first marriage, and Andrea Alvarez’s half-brother |
 | Andrew_Jackson_Stoner | Andrew Jackson Stoner | M | 1827-06-15 | 1906-12-02 | Fallon | 6 | yes | PA | Isaac_Stoner | Elizabeth_Stoner | probable | Blacksmith of Pocahontas, Somerset County, and the “Squire” of his wife's obituary; Clara Stoner's father |
 | Anna_Gannon | Anna Gannon | F |  |  | Fallon | 6 | yes | Ireland |  |  | uncertain | Named as the mother of Anne Gannon on her 1896 death register; the surname given is probably her married one |
 | Margaret_Swope | Margaret Swope | F | 1832-04-13 | 1911-02-14 | Fallon | 6 | yes | PA → MD | Frederick_Swope | Unknown_Wife_of_Frederick_Swope | probable | Daughter of a German immigrant butcher; a lifelong Reformed churchwoman, and Clara Stoner's mother |
@@ -173,7 +178,7 @@ How to read it:
 | Peter_Meyer | Peter Meyer | M | abt 1832 |  | Hudkins | 6 | yes | Switzerland → IN |  |  | probable | Swiss-born farmer in Harrison Township, Wells County, Indiana |
 | Salome_Clem | Salome Clem | F | 1815-12-10 | 1901-06-02 | Hudkins | 6 | yes | VA → IN |  |  | probable | Known at Kewanna as Aunt Sally; died at eighty-five |
 | Samuel_Yarger | Samuel Yarger | M | 1834-06-15 | 1916-04-15 | Hudkins | 6 | yes | OH → IN |  |  | probable | Pioneer of north-eastern Wells County, Indiana |
-| Trinidad_Peinado | Trinidad Peinado | F |  |  | Garcia | 7 | yes | Mexico | Benigno_Peinado | Maria_Paz_Ballinas | confirmed | Mother of Andrea Alvarez, who bore her outside marriage and gave consent for her to marry at fifteen |
+| Trinidad_Peinado | Trinidad Peinado | F | 1815-08-12 | 1898-03-14 | Garcia | 7 | yes | Mexico | Benigno_Peinado | Maria_Paz_Ballinas | confirmed | Mother of Andrea Alvarez, who bore her outside marriage and gave consent for her to marry at fifteen |
 | Elizabeth_Stoner | Elizabeth Stoner | F | abt 1787 |  | Fallon | 7 | yes | PA |  |  | uncertain | Isaac Stoner's widow, keeping house at Brothersvalley in 1850; the surname given is her married one |
 | Frederick_Swope | Frederick Swope | M | abt 1791 |  | Fallon | 7 | yes | Germany → PA |  |  | probable | A butcher and drover of Berlin Borough, born in Hesse-Darmstadt; Margaret Swope's father and the one German in this branch |
 | Isaac_Stoner | Isaac Stoner | M |  | 1845 | Fallon | 7 | yes | PA |  |  | uncertain | Left a Somerset County will in 1845 naming eleven children, the last of them Jackson |
@@ -208,8 +213,8 @@ How to read it:
 | Unknown_Wife_of_Moses_Martindale | Unknown Wife of Moses Martindale | F |  |  | Hudkins | 7 | yes |  |  |  | uncertain | Wife of Moses Martindale; her name is not yet established |
 | Unknown_Wife_of_William_S_Chenoweth | Unknown Wife of William S. Chenoweth | F |  |  | Hudkins | 7 | yes |  |  |  | uncertain | Wife of William S. Chenoweth; her name is not yet established |
 | William_S_Chenoweth | William S. Chenoweth | M | 1760-06-10 | 1838-09-23 | Hudkins | 7 | yes | VA → OH |  |  | probable | Revolutionary soldier of Back Creek, Frederick County, Virginia |
-| Benigno_Peinado | Benigno Peinado | M |  |  | Garcia | 8 | yes | Mexico |  |  | probable | Named by his fifteen-year-old granddaughter before a judge at Dolores in 1867 |
-| Maria_Paz_Ballinas | Maria Paz Ballinas | F |  |  | Garcia | 8 | yes | Mexico |  |  | probable | Mother of Trinidad Peinado, named in her granddaughter's marriage declaration of 1867 |
+| Benigno_Peinado | Benigno Peinado | M |  |  | Garcia | 8 | yes | Mexico | Camilo_Peinado | Eusevia_Inzunza | confirmed | Named by his fifteen-year-old granddaughter before a judge at Dolores in 1867 |
+| Maria_Paz_Ballinas | Maria Paz Ballinas | F |  |  | Garcia | 8 | yes | Mexico | Jose_Joaquin_Ballina | Maria_Josefa_Wife_of_Jose_Joaquin_Ballina | confirmed | Mother of Trinidad Peinado, named in her granddaughter's marriage declaration of 1867 |
 | Anna_Barkey_Culp | Anna Barkey | F | 1779-08-19 | 1849-04-14 | Moyer | 8 | yes | PA → OH | Christian_Bergey | Gertrude_Ziegler_Kolb | probable | Widow of Jacob Culp; married second Peter Longenecker in 1841 |
 | Anna_Beitler | Anna Beitler | F | 1745-03-24 | 1835-04-05 | Moyer | 8 | yes | PA |  |  | probable | Daughter of Jacob Beidler of Lower Milford; lived to ninety |
 | Anne_Mary_Cohler | Anne Mary Cohler | F | 1766-03-16 | 1854-04-03 | Moyer | 8 | yes | OH |  |  | probable | Wife of David Garinger; died at eighty-eight |
@@ -232,6 +237,10 @@ How to read it:
 | Rachel_Godshalk | Rachel Godshalk | F | 1763 | 1856-02-29 | Moyer | 8 | yes | PA → OH | John_Johnson_Godshalk | Christina_Hendricks | probable | Mother of thirteen; died in Wayne County, Ohio, in her nineties |
 | Adrian_Anglin | Adrian Anglin | M | 1761-11-16 | 1839-08-31 | Hudkins | 8 | yes | VA → IN |  |  | probable | Revolutionary War private, proved to the DAR; died in Indiana at seventy-seven |
 | Mary_McClung | Mary McClung | F | 1772 | 1840-08-04 | Hudkins | 8 | yes | VA → IN |  |  | probable | Moved with her husband from Harrison County, Virginia, to northern Indiana |
+| Camilo_Peinado | Camilo Peinado | M |  |  | Garcia | 9 | yes | Mexico |  |  | probable | A Don of Indé in Durango, named as a great-grandfather at a baptism in 1815 |
+| Eusevia_Inzunza | Eusevia Inzunza | F |  |  | Garcia | 9 | yes | Mexico |  |  | probable | Named as a paternal great-grandmother at Indé in 1815 |
+| Jose_Joaquin_Ballina | Jose Joaquin Ballina | M |  |  | Garcia | 9 | yes | Mexico |  |  | probable | Father of Maria de la Paz Ballina, named at Indé in 1815 |
+| Maria_Josefa_Wife_of_Jose_Joaquin_Ballina | Maria Josefa | F |  |  | Garcia | 9 | yes | Mexico |  |  | probable | Named at Inde in 1815, with her surname broken off mid-word |
 | Agnes_Kolb | Agnes Kolb | F | 1713-04-15 | 1786-02-20 | Moyer | 9 | yes | PA | Heinrich_Kolb | Barbara_Kolb | probable | Widowed at thirty-one with four children; married again and had four more |
 | Barbara_Funk | Barbara Funk | F | 1767 |  | Moyer | 9 | yes | PA | John_Meyer_Funk | Esther_Yost_Schlichter | probable | Of Bucks County, Pennsylvania; her death is not recorded |
 | Catarina_Barbara_Laey | Catarina Barbara Laey | F | 1741-04-18 | 1776 | Moyer | 9 | yes | PA |  |  | probable | Married at the Quitapahilla Lutheran church in 1760; died at thirty-five |
@@ -277,13 +286,14 @@ How to read it:
 | Carmen_Rivera | Carmen Rivera | F | abt 1856 |  | Garcia |  |  | Mexico |  |  | probable | Of La Noria de Landavazo, Sonora; mother of Ventura Martinez |
 | Cayetano_Diaz | Cayetano Diaz | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Father of Pedro Diaz; named at the Guanacevi font in 1873 and again in 1884 |
 | Cheryl_Ann_Garcia | Cheryl Ann Garcia | F | (private) | (private) | Garcia |  |  |  |  |  |  |  |
-| Demetrio_Alvarez | Demetrio Alvarez | M |  |  | Garcia |  |  | Mexico |  |  | probable | Named as the maternal grandfather at four Guanacevi baptisms, though Andrea Alvarez herself named no father at all |
+| Demetrio_Alvarez | Demetrio Alvarez | M |  | bef 1892-12-27 | Garcia |  |  | Mexico |  |  | probable | Named as the maternal grandfather at four Guanacevi baptisms, though Andrea Alvarez herself named no father at all |
 | Dorothy_Elaine_Baker | Dorothy Elaine Baker | F | (private) | (private) | Garcia |  |  |  |  |  |  |  |
 | Eusebia_Holguin | Eusebia Holguin | F |  |  | Garcia |  |  | Mexico |  |  | confirmed | Mother of Pedro Diaz, named as a grandmother in two Guanacevi baptisms |
 | Felix_Chaves | Felix Chaves | M | 1883-05-18 | 1952-10-01 | Garcia |  |  | Mexico |  |  | probable | Of Superior, Arizona; second husband of Maria Escalante and stepfather of Ernesto Escalante Garcia |
 | Filomeno_Martinez | Filomeno Martinez | M | abt 1844 |  | Garcia |  |  | Mexico |  |  | probable | Stock-raiser of La Noria de Landavazo, Sonora; father of Ventura Martinez |
 | Francisco_Padilla | Francisco Padilla | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Paternal grandfather of Jose Reynosa Padilla, named at a Jalostotitlán font in 1889 |
 | Jose_Felix | Jose Felix | M | abt 1892 |  | Garcia |  |  | Mexico |  |  | confirmed | A Sinaloan who kept a pool hall at Miami, Arizona, and was gone from his family by 1930 |
+| Jose_Marquez | Jose Marquez | M |  |  | Garcia |  |  | Mexico |  |  | probable | Trinidad Peinado’s first husband, known only from her death registration |
 | Juan_Reynoso | Juan Reynoso | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Maternal grandfather of Jose Reynosa Padilla, and his godfather at the font |
 | Maria_Gutierrez | Maria Gutierrez | F |  |  | Garcia |  |  | Mexico |  |  | confirmed | Paternal grandmother of Jose Reynosa Padilla; the Gutierres of his father's double surname |
 | Otilia_Felix | Otilia Felix | F | 1923-10-13 | 1998-09-03 | Garcia |  |  | AZ | Jose_Felix | Angelita_Villarreal | confirmed | A seamstress of Superior and Mesa who married at seventeen and raised nine children |
