@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-30 from the family-history website. 292 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-30 from the family-history website. 294 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -72,6 +72,7 @@ How to read it:
 | Audrey_M_Shank | Audrey M Shank | F | 1908-10-09 | 1986-07-12 | Moyer | 3 | yes | IN | Edward_C_Shank | Esther_E_Schrock | confirmed | Wakarusa farmer's daughter who married at sixteen and raised four children |
 | Cleo_Marie_Moyer | Cleo Marie Moyer | F | 1903-08-21 | 1983-07-13 | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | confirmed | Eldest of the four children of George B. Moyer and Clara Loucks; Howard's elder sister |
 | Howard_H_Moyer | Howard H Moyer | M | 1907-12-18 | 1993-03-18 | Moyer | 3 | yes | IN | George_B_Moyer | Clara_Loucks | confirmed | Builder at Wakarusa, Indiana, of Moyer & Son Construction |
+| Lowell_W_Moyer | Lowell W. Moyer | M | 1912-09-19 | 1977-11-04 | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | confirmed | A Uniroyal man and a farmer who retired six weeks before he died |
 | Lucille_Mae_Frauhiger | Lucille Mae Frauhiger | F | 1915-03-21 | 2014-04-22 | Hudkins | 3 | yes | IN | Noah_Fred_Frauhiger | Estina_Catherine_Yarger | confirmed | Lived to ninety-nine; married three times, the last of them in 1968 |
 | Walter_D_Hudkins | Walter D. Hudkins | M | 1909-05-15 | 1979-01-14 | Hudkins | 3 | yes | IN → IL | John_C_Hudkins_1878 | Clara_D_Martindale | confirmed | Of Kewanna, Indiana; retired from the Andy Frain company in Chicago |
 | Ana_Maria_Parra_1899 | Ana Maria Parra | F | 1899-07-04 |  | Garcia | 4 |  | Mexico | Tomas_Parra | Longina_Diaz | confirmed | The younger sister of Consuelo Ledesma, baptised at Chihuahua in 1899 and then lost to the record |
@@ -79,7 +80,7 @@ How to read it:
 | Eduviges_Ledesma | Eduviges Ledesma | F | abt 1904 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | probable | A daughter of Rufino Ledesma and Longina Diaz, alive in 1935, and the only candidate for the fourth sister named in both obituaries |
 | Jesus_F_Ledesma | Jesus F. Ledesma | M | abt 1906 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | The only recorded son of Rufino Ledesma and Longina Diaz, alive at Superior in 1935 and almost certainly dead before his mother |
 | Jose_Reynosa_Padilla | Jose Reynosa Padilla | M | 1889-06-30 | 1924-06-24 | Garcia | 4 | yes | Mexico → AZ | Salustino_Padilla | Jesus_Reynoso | probable | Born in Mexico; his daughter was born in the Ray mining district of Arizona in 1914 |
-| Julia_Padilla_1888 | Julia Padilla | F | abt 1888 |  | Garcia | 4 |  | Mexico | Salustino_Padilla | Jesus_Reynoso | confirmed | The sister Jose Reynosa Padilla had, and the likeliest recipient of the 1924 family portrait |
+| Julia_Padilla_1888 | Julia Padilla | F | 1891-04-12 |  | Garcia | 4 |  | Mexico | Salustino_Padilla | Jesus_Reynoso | confirmed | The sister Jose Reynosa Padilla had, and the likeliest recipient of the 1924 family portrait |
 | Maclovia_Ledesma | Maclovia Ledesma | F | 1902-09-02 | 1985-10 | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | A daughter of Rufino Ledesma and Longina Diaz, born in Arizona and living at Superior into her late sixties |
 | Manuel_Flores_Diaz | Manuel J. Flores Diaz | M | abt 1893 | 1967-09-13 | Garcia | 4 |  | Mexico |  | Rita_Diaz | confirmed | Rita Diaz’s son, a locksmith at Ciudad Juarez, and the proof that her 1910 census answer was wrong |
 | Maria_Escalante | Maria Escalante | F | 1888-12 | 1962 | Garcia | 4 | yes | AZ | Ramon_Escalante | Louisa_Escalante | probable | Born in Arizona in December 1888; mother of Ernesto Escalante Garcia, and later the wife of Felix Chaves |
@@ -112,7 +113,7 @@ How to read it:
 | Maria_Adelaida_Diaz_1890 | Maria Adelaida Diaz | F | 1890-12-17 | 1892-06-03 | Garcia | 5 |  | Mexico | Pedro_Diaz | Andrea_Alvarez | confirmed | The youngest known child of Pedro Diaz and Andrea Alvarez, and the last record of her father alive |
 | Ramon_Escalante | Ramon Escalante | M | 1840-05 |  | Garcia | 5 | yes | Mexico |  |  | probable | Farmer at Winkelman, Arizona; came from Mexico in 1870 and naturalised |
 | Rita_Diaz | Rita Diaz | F | 1873-05-22 |  | Garcia | 5 |  | Mexico → TX | Pedro_Diaz | Andrea_Alvarez | probable | Longina’s sister, who sent her niece a birthday portrait from El Paso in 1917 |
-| Salustino_Padilla | Salustino Padilla | M |  |  | Garcia | 5 | yes | Mexico |  |  | confirmed | Named only once, on his son's marriage registration at Juárez |
+| Salustino_Padilla | Salustino Padilla | M | abt 1864 | 1893-08-14 | Garcia | 5 | yes | Mexico |  |  | confirmed | A labrador of Los Sauces who married his second cousin by dispensation |
 | Tomas_Parra | Tomas Parra | M | abt 1872 |  | Garcia | 5 | yes | Mexico |  |  | confirmed | A coachman, then a musician, at Chihuahua; the father of Consuelo Ledesma |
 | Anna_McHugh | Anna McHugh | F |  |  | Fallon | 5 | yes | Ireland → NY |  |  | probable | Mother of Anna O'Neill of Buffalo, New York |
 | Anne_Gannon | Anne Gannon | F | abt 1836 | 1896-11-16 | Fallon | 5 | yes | Ireland → WV | Thomas_Gannon | Anna_Gannon | probable | Irish-born mother of seven at Preston County, West Virginia; the only person on this line whose own parents are named by a record |
@@ -308,3 +309,4 @@ How to read it:
 | David_Cooper | David Cooper | M | (private) | (private) | Moyer |  |  |  |  |  |  |  |
 | Debbie_Moyer | Debbie Moyer | F | (private) | (private) | Moyer |  |  |  |  |  |  |  |
 | Devon_Snooks | Devon Snooks | F | (private) | (private) | Moyer |  |  |  |  |  |  |  |
+| Felix_A_Hudkins | Felix A. Hudkins | M | abt 1832 | 1896-12-25 | Hudkins |  |  | VA → MI |  |  | probable | Brother of John C. Hudkins; died at Baroda, Michigan, in 1896 |

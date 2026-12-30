@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-30 from the family-history website. 292 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-30 from the family-history website. 294 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -738,9 +738,12 @@ Vital information:
 - Full Name: Cleo Marie Moyer
 - Born: 21 August 1903, Elkhart County, Indiana
 - Died: 13 July 1983, Goshen, Elkhart County, Indiana
+- Burial: Yellow Creek Union Cemetery, Elkhart County, Indiana
 - Father: George B. Moyer
 - Mother: Clara Loucks
 - Spouse: Curtis Morris Hoover
+- Residence: 26722 C.R. 36, Goshen, Elkhart County, Indiana, from her marriage in 1925 until her death
+- Faith: Yellow Creek Mennonite Church, Goshen
 
 She was born on 21 August 1903, a year and nineteen days after her parents married at Wakarusa, and she was their first child. In April 1910 she is six years old in the house at Harrison Township, with Howard beside her at two, and the census says her mother has borne two children and has two living.
 
@@ -773,6 +776,26 @@ Howard H Moyer was born at Wakarusa on 18 December 1907 to George B Moyer and hi
 **He kept a maple sugar camp at Wakarusa, and his father started it.** Moyer’s Sugar Bush was begun by **George B. Moyer in 1945** and Howard ran it for the next forty-eight years, from a crossroads at County Road 38 and County Road 9. It was the centre of the Wakarusa Maple Syrup Festival through the late 1970s and into the 1980s, with bus tours and school parties coming through the sugar shed all day. In March 1981, at seventy-three, he stood at the far end of a twelve-foot evaporator explaining to a couple of dozen schoolchildren how maple sap becomes syrup, and the *South Bend Tribune* quoted him at length on how deep to bore a tree, why warm days and freezing nights make the sap run, and why fast boiling makes the better syrup. **It is the longest anyone in this tree is quoted anywhere.** The paper’s caption called him *an authority on making maple syrup*.
 
 **His parents were cousins.** George B. Moyer and Clara Loucks both descend from Christian Bergey and Gertrude Ziegler Kolb of Pennsylvania, by two lines that part four generations earlier and meet again at their marriage — third cousins once removed.Bergey cousin marriage **So this family’s Pennsylvania ancestors are counted twice in any pedigree chart drawn from Howard downwards.**
+
+## Lowell W. Moyer
+
+ID: Lowell_W_Moyer · Born: 1912-09-19 · Died: 1977-11-04 · Branch: Moyer · Gen: 3 · Region: IN
+Father: George B. Moyer (George_B_Moyer) · Mother: Clara Loucks (Clara_Loucks)
+Confidence: confirmed
+Summary: A Uniroyal man and a farmer who retired six weeks before he died
+
+Vital information:
+- Full Name: Lowell W. Moyer
+- Born: 19 September 1912, Harrison Township, Elkhart County, Indiana
+- Died: 4 November 1977, Wakarusa, Elkhart County, Indiana
+- Burial: Violett Cemetery, Goshen, Elkhart County, Indiana
+- Father: George B. Moyer
+- Mother: Clara Loucks
+- Spouse: Erdean Stahly, married 24 June 1938
+- Occupation: Rubber worker at Uniroyal, Mishawaka, and a farmer
+- Faith: Church of the Brethren
+
+_Biography not yet written._
 
 ## Lucille Mae Frauhiger
 
@@ -872,6 +895,7 @@ Vital information:
 - Born: about 1904, Arizona
 - Father: Rufino Ledesma
 - Mother: Longina Diaz
+- Spouse: Jose Ramirez, married 8 April 1922 at Florence, Pinal County, Arizona
 - Residence: The family house at Superior, Pinal County, Arizona, in 1920
 
 Born in **Arizona about 1904**, and **fifteen** in January 1920. Her name is an old Spanish one — Eduviges, from the Germanic Hedwig — and it belongs to her grandmother’s generation rather than her own.
@@ -922,14 +946,14 @@ He is the furthest back this line reaches.
 
 ## Julia Padilla
 
-ID: Julia_Padilla_1888 · Born: abt 1888 · Branch: Garcia · Gen: 4 · Region: Mexico
+ID: Julia_Padilla_1888 · Born: 1891-04-12 · Branch: Garcia · Gen: 4 · Region: Mexico
 Father: Salustino Padilla (Salustino_Padilla) · Mother: Jesus Reynoso (Jesus_Reynoso)
 Confidence: confirmed
 Summary: The sister Jose Reynosa Padilla had, and the likeliest recipient of the 1924 family portrait
 
 Vital information:
 - Full Name: Julia Padilla
-- Born: about 1888, Los Sauces, Jalostotitlán, Jalisco, Mexico
+- Born: 12 April 1891, Los Sauces, Jalostotitlán, Jalisco, Mexico
 - Father: Salustino Padilla
 - Mother: Jesus Reynoso
 - Spouse: Jose Casillas, son of Elias Casillas, married 27 November 1905 at Jalostotitlán
@@ -1334,6 +1358,7 @@ Vital information:
 - Father: Valentine Schrock
 - Mother: Mary Garber
 - Spouse: Edward C Shank (m. 31 October 1903, Elkhart County)
+- Faith: Bethel United Missionary Church
 
 She was born in Harrison Township in January 1887, **the fifth of the seven children** of Valentine Schrock and Mary Garber. **Her mother was entered in June 1900 as having borne seven and lost one**, and the six living were all at home — the one missing being an elder Valentine. She was thirteen then and at school, and had been for five months of the year.
 
@@ -1426,7 +1451,7 @@ Vital information:
 - Father: Archibald E. Hudkins
 - Mother: Ella Hudkins
 - Spouse: Clara D. Martindale (m. 13 April 1900, Fulton County)
-- Occupation: Restaurant owner
+- Occupation: Kept the coffee shop on Main Street, Knox, with his sons Dale and Waldron
 
 John C. Hudkins was born at Kewanna on 14 August 1878 and married Clara Martindale there on 13 April 1900. The couple kept a restaurant and were well known in business at Knox, where they had lived for twenty years when he died, after five months' illness, at his daughter Mary Sanders's house on 5 May 1950. His obituary names five children: Waldron and Dale of Knox, Byron of Hammond, Walter of Elkhart and Mrs Sanders.
 
@@ -1617,14 +1642,17 @@ She was living at El Paso, Texas in March 1917, married to a man named Flores, a
 
 ## Salustino Padilla
 
-ID: Salustino_Padilla · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
+ID: Salustino_Padilla · Born: abt 1864 · Died: 1893-08-14 · Branch: Garcia · Gen: 5 · Direct ancestor: yes · Region: Mexico
 Confidence: confirmed
-Summary: Named only once, on his son's marriage registration at Juárez
+Summary: A labrador of Los Sauces who married his second cousin by dispensation
 
 Vital information:
 - Full Name: Salustino Padilla
+- Born: about 1864
+- Died: 14 August 1893, Jalostotitlán, Jalisco, Mexico
+- Occupation: Labrador
 
-He is a name and nothing else. The civil registration of his son’s marriage, entered at Ciudad Juárez in December 1924 and six months after that son had died, gives the groom’s parents as Salustino Padilla and Jesus Reynoso. No other record in this vault mentions him.
+He was twenty when he married, a labrador on the small ranch of Los Sauces, and he was dead at about twenty-nine. The civil registration of his son’s marriage, entered at Ciudad Juárez in December 1924 and six months after that son had died, gives the groom’s parents as Salustino Padilla and Jesus Reynoso. No other record in this vault mentions him.
 
 ## Tomas Parra
 
@@ -4866,6 +4894,20 @@ Vital information:
 **The date of her death is exact and comes from her husband.** Applying for a second marriage licence at Somerset in January 1903, Thomas R. O’Leary was asked the date of death of his former wife and answered **16 March 1898**. The form did not ask her name, so that record stands on his page and not on hers.
 
 She had borne John Thomas in January 1893 and Marie in December 1895, both at **Du Bois**, the Clearfield County coal town her husband was born in. She was probably in her late twenties or early thirties when she died, leaving a boy of five and a girl of two.
+
+## Felix A. Hudkins
+
+ID: Felix_A_Hudkins · Born: abt 1832 · Died: 1896-12-25 · Branch: Hudkins · Region: VA → MI
+Confidence: probable
+Summary: Brother of John C. Hudkins; died at Baroda, Michigan, in 1896
+
+Vital information:
+- Full Name: Felix A. Hudkins
+- Born: about 1832, Virginia
+- Died: 25 December 1896, Baroda, Berrien County, Michigan
+- Occupation: Landlord
+
+_Biography not yet written._
 
 ## Context and hypothesis notes
 
