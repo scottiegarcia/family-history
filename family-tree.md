@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-29 from the family-history website. 292 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-30 from the family-history website. 292 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 

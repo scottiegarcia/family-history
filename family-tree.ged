@@ -2,7 +2,7 @@
 1 SOUR GENEALOGY_TOOLKIT
 2 NAME genealogy-toolkit
 1 DEST ANY
-1 DATE 29 DEC 2026
+1 DATE 30 DEC 2026
 1 SUBM @U1@
 1 FILE family-tree.ged
 1 GEDC
@@ -1281,6 +1281,8 @@
 1 DEAT
 2 DATE 20 NOV 1982
 2 PLAC Good Samaritan Medical Center, Phoenix, Arizona
+1 BURI
+2 PLAC Greenwood Memory Lawn Cemetery, Phoenix, Maricopa County, Arizona
 1 NOTE Pennsylvania-born; came to Phoenix from Youngstown in 1941, and helped found a parish there
 2 CONT
 2 CONT Research confidence: confirmed.
@@ -1289,6 +1291,7 @@
 2 CONT Full Name: Josephine O'Leary
 2 CONT Born: 17 September 1903, Garrett, Somerset County, Pennsylvania
 2 CONT Died: 20 November 1982, Good Samaritan Medical Center, Phoenix, Arizona
+2 CONT Burial: Greenwood Memory Lawn Cemetery, Phoenix, Maricopa County, Arizona
 2 CONT Father: Thomas R. O'Leary
 2 CONT Mother: Margaret Mary McKenzie
 2 CONT Spouse: Regis Fallon
@@ -1366,6 +1369,8 @@
 2 PLAC McKees Rocks, Allegheny County, Pennsylvania
 1 DEAT
 2 DATE 7 MAR 1990
+1 BURI
+2 PLAC Greenwood Memory Lawn Cemetery, Phoenix, Maricopa County, Arizona
 1 OCCU Linotype operator, and retired from the composing room of the *Arizona Republic* and *Gazette* by May 1969
 1 NOTE Linotype operator; born in Pennsylvania in 1904, of Youngstown, Ohio, and from 1941 of Phoenix, Arizona
 2 CONT
@@ -1375,6 +1380,7 @@
 2 CONT Full Name: Regis Fallon
 2 CONT Born: 16 February 1904, McKees Rocks, Allegheny County, Pennsylvania
 2 CONT Died: 7 March 1990
+2 CONT Burial: Greenwood Memory Lawn Cemetery, Phoenix, Maricopa County, Arizona
 2 CONT Father: Thomas Fallon
 2 CONT Mother: Anna O'Neill
 2 CONT Spouse: Josephine O'Leary
@@ -2069,13 +2075,13 @@
 2 CONT
 2 CONT She married twice and buried or lost a husband young.
 2 CONT
-2 CONT She was eighteen in the spring of 1910, born in Arizona to parents who had both come from Mexico, and she had been married three years — so married at about fifteen. Two children had been born to he
+2 CONT **In the spring of 1910 she was twenty-one, not eighteen as the enumerator wrote**, and she had been married three years — so **married at about eighteen**, in 1907. Two children had been born to he
 2 CONC r and both were living: Rosalio, two, and Ernesto, five months. The household was her father's, at Winkelman on the Gila, and her husband Mercedes Garcia was more than twice her age.
 2 CONT
 2 CONT Her surname is what identified her son. He carried **Escalante** as his middle name for the rest of his life, in the Spanish way, and it is hers.
 2 CONT
-2 CONT By 1930 she was at **Superior**, married to **Felix Chaves** and with four more children, the youngest a month old; Ernesto, twenty, was still in the house as his stepson. Her age there makes her fort
-2 CONC y-two and so born about 1888, four years adrift from the 1910 reading, which is ordinary.
+2 CONT By 1930 she was at **Superior**, married to **Felix Chaves** and with four more children, the youngest a month old; Ernesto, twenty, was still in the house as his stepson. **Her age there makes her fo
+2 CONC rty-two and so born about 1888, which is what the 1900 census said outright thirty years before** — the 1910 reading is the odd one out, not these two.
 1 SOUR @S1@
 2 PAGE /person/Maria_Escalante
 1 SOUR @S91@
@@ -2685,25 +2691,27 @@
 2 CONT Mother: Mary Garber
 2 CONT Spouse: Edward C Shank (m. 31 October 1903, Elkhart County)
 2 CONT
-2 CONT She was born in Harrison Township in January 1887, the fourth of the nine children of Valentine Schrock and Mary Garber, all nine of whom were still living when the census taker called in June 1900. S
-2 CONC he was thirteen then and at school, and had been for five months of the year.
+2 CONT She was born in Harrison Township in January 1887, **the fifth of the seven children** of Valentine Schrock and Mary Garber. **Her mother was entered in June 1900 as having borne seven and lost one**
+2 CONC , and the six living were all at home — the one missing being an elder Valentine. She was thirteen then and at school, and had been for five months of the year.
 2 CONT
 2 CONT **She died on the night of Thursday 17 September 1964 at Elkhart General Hospital, aged seventy-seven**, and was buried from the **Bethel United Missionary Church** north-east of Wakarusa, where she w
 2 CONC as a member. The same two ministers, Forrest Shuck and D. A. Yoder, buried her husband four years later.
 2 CONT
-2 CONT **Three of her eight brothers and sisters outlived her**, and her obituary names them: **Charles Schrock**, **Victor Schrock** and **Mrs. Sadie Drake**, all of Elkhart County. None of the three is any
-2 CONC where else in this vault, and they are the nearest unexplored relatives on the Schrock side.
+2 CONT **Three of her six brothers and sisters outlived her**, and her obituary names them: **Charles Schrock**, **Victor Schrock** and **Mrs. Sadie Drake**, all of Elkhart County. **All three are on their m
+2 CONC other’s page**, with full names and death years that confirm the roster: Charles A. Schrock died in 1966, Victor Eugene Schrock in 1965, and Sadie Belle Schrock in 1967 — **each of them after Esther**
+2 CONC . **None of the three has a page**, and they remain the nearest unworked relatives on the Schrock side.
 1 SOUR @S1@
 2 PAGE /person/Esther_E_Schrock
 1 SOUR @S227@
 1 SOUR @S229@
 1 SOUR @S146@
 1 SOUR @S61@
-1 SOUR @S147@
 1 SOUR @S230@
+1 SOUR @S147@
+1 SOUR @S231@
 1 SOUR @S148@
 1 SOUR @S149@
-1 SOUR @S231@
+1 SOUR @S232@
 1 FAMC @F36@
 1 FAMS @F21@
 1 REFN Esther_E_Schrock
@@ -2751,21 +2759,21 @@
 2 PAGE /person/George_B_Moyer
 1 SOUR @S150@
 1 SOUR @S154@
-1 SOUR @S232@
-1 SOUR @S156@
 1 SOUR @S233@
+1 SOUR @S156@
 1 SOUR @S234@
+1 SOUR @S235@
 1 SOUR @S151@
 1 SOUR @S65@
-1 SOUR @S235@
-1 SOUR @S152@
 1 SOUR @S236@
+1 SOUR @S152@
+1 SOUR @S237@
 1 SOUR @S160@
 1 SOUR @S225@
 1 SOUR @S161@
-1 SOUR @S237@
-1 SOUR @S153@
 1 SOUR @S238@
+1 SOUR @S153@
+1 SOUR @S239@
 1 FAMC @F37@
 1 FAMS @F22@
 1 REFN George_B_Moyer
@@ -2799,18 +2807,18 @@
 2 CONC s her name.
 1 SOUR @S1@
 2 PAGE /person/Clara_D_Martindale
-1 SOUR @S239@
+1 SOUR @S240@
 1 SOUR @S168@
 1 SOUR @S162@
-1 SOUR @S240@
 1 SOUR @S241@
 1 SOUR @S242@
 1 SOUR @S243@
 1 SOUR @S244@
+1 SOUR @S245@
 1 SOUR @S165@
 1 SOUR @S169@
 1 SOUR @S72@
-1 SOUR @S245@
+1 SOUR @S246@
 1 FAMC @F38@
 1 FAMS @F24@
 1 REFN Clara_D_Martindale
@@ -2849,20 +2857,20 @@
 1 SOUR @S1@
 2 PAGE /person/Estina_Catherine_Yarger
 1 SOUR @S162@
-1 SOUR @S246@
 1 SOUR @S247@
+1 SOUR @S248@
 1 SOUR @S163@
 1 SOUR @S164@
-1 SOUR @S244@
-1 SOUR @S248@
-1 SOUR @S166@
+1 SOUR @S245@
 1 SOUR @S249@
+1 SOUR @S166@
 1 SOUR @S250@
 1 SOUR @S251@
 1 SOUR @S252@
 1 SOUR @S253@
 1 SOUR @S254@
 1 SOUR @S255@
+1 SOUR @S256@
 1 FAMC @F39@
 1 FAMS @F23@
 1 REFN Estina_Catherine_Yarger
@@ -2897,13 +2905,13 @@
 2 CONC hart and Mrs Sanders.
 1 SOUR @S1@
 2 PAGE /person/John_C_Hudkins_1878
-1 SOUR @S239@
+1 SOUR @S240@
 1 SOUR @S168@
 1 SOUR @S162@
-1 SOUR @S241@
 1 SOUR @S242@
 1 SOUR @S243@
 1 SOUR @S244@
+1 SOUR @S245@
 1 SOUR @S169@
 1 SOUR @S72@
 1 FAMC @F40@
@@ -2953,22 +2961,22 @@
 1 SOUR @S1@
 2 PAGE /person/Noah_Fred_Frauhiger
 1 SOUR @S162@
-1 SOUR @S246@
 1 SOUR @S247@
-1 SOUR @S163@
-1 SOUR @S244@
 1 SOUR @S248@
-1 SOUR @S166@
+1 SOUR @S163@
+1 SOUR @S245@
 1 SOUR @S249@
+1 SOUR @S166@
 1 SOUR @S250@
-1 SOUR @S256@
-1 SOUR @S257@
 1 SOUR @S251@
+1 SOUR @S257@
+1 SOUR @S258@
 1 SOUR @S252@
 1 SOUR @S253@
-1 SOUR @S258@
-1 SOUR @S255@
+1 SOUR @S254@
 1 SOUR @S259@
+1 SOUR @S256@
+1 SOUR @S260@
 1 FAMC @F41@
 1 FAMS @F23@
 1 REFN Noah_Fred_Frauhiger
@@ -2995,7 +3003,7 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Adolfo_Diaz_1893
-1 SOUR @S260@
+1 SOUR @S261@
 1 FAMC @F42@
 1 REFN Adolfo_Diaz_1893
 0 @I89@ INDI
@@ -3038,7 +3046,7 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Jose_Guadalupe_Diaz_1886
-1 SOUR @S261@
+1 SOUR @S262@
 1 FAMC @F43@
 1 REFN Jose_Guadalupe_Diaz_1886
 0 @I91@ INDI
@@ -3061,7 +3069,7 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Jose_Magdaleno_Diaz_1884
-1 SOUR @S262@
+1 SOUR @S263@
 1 FAMC @F43@
 1 REFN Jose_Magdaleno_Diaz_1884
 0 @I92@ INDI
@@ -3097,8 +3105,8 @@
 2 CONC d at Fairview Cemetery by Harold M. Smith, who had buried her great-granddaughter Diana twenty years before.
 1 SOUR @S1@
 2 PAGE /person/Longina_Diaz
-1 SOUR @S263@
 1 SOUR @S264@
+1 SOUR @S265@
 1 SOUR @S190@
 1 SOUR @S109@
 1 SOUR @S174@
@@ -3106,19 +3114,18 @@
 1 SOUR @S170@
 1 SOUR @S177@
 1 SOUR @S99@
-1 SOUR @S265@
-1 SOUR @S178@
 1 SOUR @S266@
+1 SOUR @S178@
 1 SOUR @S267@
-1 SOUR @S171@
 1 SOUR @S268@
-1 SOUR @S198@
+1 SOUR @S171@
+1 SOUR @S269@
 1 SOUR @S76@
 1 SOUR @S182@
 1 SOUR @S191@
 1 SOUR @S183@
-1 SOUR @S269@
 1 SOUR @S270@
+1 SOUR @S271@
 1 SOUR @S189@
 1 FAMC @F43@
 1 FAMS @F25@
@@ -3155,7 +3162,7 @@
 2 CONT Her age is recorded as forty, which cannot be right beside a marriage of thirty years. She was probably some years older.
 1 SOUR @S1@
 2 PAGE /person/Louisa_Escalante
-1 SOUR @S271@
+1 SOUR @S272@
 1 SOUR @S92@
 1 SOUR @S201@
 1 SOUR @S202@
@@ -3188,8 +3195,8 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Maria_Adelaida_Diaz_1890
-1 SOUR @S272@
 1 SOUR @S273@
+1 SOUR @S274@
 1 FAMC @F43@
 1 REFN Maria_Adelaida_Diaz_1890
 0 @I95@ INDI
@@ -3217,11 +3224,11 @@
 2 CONT He is the furthest back this line reaches, and he is the great-grandfather of Ernesto David Garcia.
 1 SOUR @S1@
 2 PAGE /person/Ramon_Escalante
-1 SOUR @S271@
+1 SOUR @S272@
 1 SOUR @S92@
 1 SOUR @S201@
-1 SOUR @S274@
 1 SOUR @S275@
+1 SOUR @S276@
 1 SOUR @S202@
 1 FAMS @F29@
 1 REFN Ramon_Escalante
@@ -3251,11 +3258,11 @@
 2 CONC out her is known**, including when she was born and when she died.
 1 SOUR @S1@
 2 PAGE /person/Rita_Diaz
-1 SOUR @S276@
+1 SOUR @S277@
 1 SOUR @S178@
 1 SOUR @S200@
-1 SOUR @S269@
-1 SOUR @S277@
+1 SOUR @S270@
+1 SOUR @S278@
 1 SOUR @S187@
 1 FAMC @F43@
 1 FAMS @F28@
@@ -3309,8 +3316,8 @@
 1 SOUR @S170@
 1 SOUR @S177@
 1 SOUR @S178@
-1 SOUR @S266@
 1 SOUR @S267@
+1 SOUR @S268@
 1 SOUR @S171@
 1 FAMS @F25@
 1 REFN Tomas_Parra
@@ -3334,11 +3341,11 @@
 2 PAGE /person/Anna_McHugh
 1 SOUR @S203@
 1 SOUR @S204@
-1 SOUR @S278@
 1 SOUR @S279@
-1 SOUR @S133@
 1 SOUR @S280@
+1 SOUR @S133@
 1 SOUR @S281@
+1 SOUR @S282@
 1 SOUR @S206@
 1 FAMS @F30@
 1 REFN Anna_McHugh
@@ -3377,7 +3384,7 @@
 1 SOUR @S1@
 2 PAGE /person/Anne_Gannon
 1 SOUR @S216@
-1 SOUR @S282@
+1 SOUR @S283@
 1 SOUR @S143@
 1 SOUR @S207@
 1 SOUR @S208@
@@ -3420,9 +3427,9 @@
 2 PAGE /person/Clara_Stoner
 1 SOUR @S209@
 1 SOUR @S211@
-1 SOUR @S283@
 1 SOUR @S284@
 1 SOUR @S285@
+1 SOUR @S286@
 1 SOUR @S214@
 1 FAMC @F45@
 1 FAMS @F32@
@@ -3456,9 +3463,9 @@
 2 PAGE /person/Hanora_O_Leary
 1 SOUR @S124@
 1 SOUR @S211@
-1 SOUR @S286@
-1 SOUR @S221@
 1 SOUR @S287@
+1 SOUR @S221@
+1 SOUR @S288@
 1 FAMS @F33@
 1 REFN Hanora_O_Leary
 0 @I103@ INDI
@@ -3481,11 +3488,11 @@
 2 PAGE /person/Moses_O_Neill
 1 SOUR @S203@
 1 SOUR @S204@
-1 SOUR @S278@
 1 SOUR @S279@
-1 SOUR @S133@
 1 SOUR @S280@
+1 SOUR @S133@
 1 SOUR @S281@
+1 SOUR @S282@
 1 SOUR @S206@
 1 FAMS @F30@
 1 REFN Moses_O_Neill
@@ -3548,7 +3555,7 @@
 2 PAGE /person/Samuel_McKenzie
 1 SOUR @S209@
 1 SOUR @S211@
-1 SOUR @S283@
+1 SOUR @S284@
 1 SOUR @S214@
 1 FAMS @F32@
 1 REFN Samuel_McKenzie
@@ -3580,9 +3587,9 @@
 2 PAGE /person/Thomas_O_Leary_Sr
 1 SOUR @S124@
 1 SOUR @S211@
-1 SOUR @S286@
-1 SOUR @S221@
 1 SOUR @S287@
+1 SOUR @S221@
+1 SOUR @S288@
 1 FAMS @F33@
 1 REFN Thomas_O_Leary_Sr
 0 @I107@ INDI
@@ -3614,8 +3621,8 @@
 2 CONC n near Nappanee, leaving his widow, two daughters, twelve grandchildren, six great-grandchildren and two brothers.
 1 SOUR @S1@
 2 PAGE /person/Augustus_Shank
-1 SOUR @S288@
 1 SOUR @S289@
+1 SOUR @S290@
 1 FAMC @F46@
 1 FAMS @F35@
 1 REFN Augustus_Shank
@@ -3658,16 +3665,16 @@
 2 CONT **He owned the ground and he owed on it.** In June 1900 the farm is entered as **owned and mortgaged**, and he was forty-four, twenty-two years married, with six of his eight children still at home.
 1 SOUR @S1@
 2 PAGE /person/Daniel_F_Moyer
-1 SOUR @S290@
-1 SOUR @S233@
 1 SOUR @S291@
+1 SOUR @S234@
 1 SOUR @S292@
-1 SOUR @S151@
-1 SOUR @S236@
-1 SOUR @S237@
 1 SOUR @S293@
+1 SOUR @S151@
+1 SOUR @S237@
+1 SOUR @S238@
 1 SOUR @S294@
 1 SOUR @S295@
+1 SOUR @S296@
 1 FAMC @F47@
 1 FAMS @F37@
 1 REFN Daniel_F_Moyer
@@ -3701,11 +3708,11 @@
 2 CONC e 1928, aged 92.
 1 SOUR @S1@
 2 PAGE /person/John_Loucks
-1 SOUR @S296@
 1 SOUR @S297@
-1 SOUR @S223@
 1 SOUR @S298@
+1 SOUR @S223@
 1 SOUR @S299@
+1 SOUR @S300@
 1 FAMC @F48@
 1 FAMS @F34@
 1 REFN John_Loucks
@@ -3740,13 +3747,13 @@
 2 CONT **In June 1900 she had borne eight and seven were living**, with six of them at home: a carpenter of nineteen, a farm labourer of seventeen, and four between six and sixteen.
 1 SOUR @S1@
 2 PAGE /person/Magdalena_Culp
-1 SOUR @S300@
 1 SOUR @S301@
-1 SOUR @S233@
-1 SOUR @S151@
-1 SOUR @S236@
-1 SOUR @S237@
 1 SOUR @S302@
+1 SOUR @S234@
+1 SOUR @S151@
+1 SOUR @S237@
+1 SOUR @S238@
+1 SOUR @S303@
 1 FAMC @F49@
 1 FAMS @F37@
 1 REFN Magdalena_Culp
@@ -3783,12 +3790,12 @@
 2 CONC e others is an open question; see below.
 1 SOUR @S1@
 2 PAGE /person/Mary_Garber
-1 SOUR @S303@
 1 SOUR @S304@
 1 SOUR @S305@
-1 SOUR @S306@
 1 SOUR @S230@
+1 SOUR @S306@
 1 SOUR @S231@
+1 SOUR @S232@
 1 SOUR @S307@
 1 SOUR @S308@
 1 FAMC @F50@
@@ -3827,11 +3834,11 @@
 2 CONC er eight years.
 1 SOUR @S1@
 2 PAGE /person/Mary_Metzler
-1 SOUR @S296@
+1 SOUR @S297@
 1 SOUR @S309@
 1 SOUR @S223@
-1 SOUR @S298@
 1 SOUR @S299@
+1 SOUR @S300@
 1 FAMC @F51@
 1 FAMS @F34@
 1 REFN Mary_Metzler
@@ -3863,8 +3870,8 @@
 2 CONC aughter Mrs Frank Coller at Vandalia, Michigan. A short service was held there, and another at the Yellow Creek Mennonite church near Wakarusa, before burial in the Yellow Creek cemetery.
 1 SOUR @S1@
 2 PAGE /person/Minnie_Seitz
-1 SOUR @S288@
 1 SOUR @S289@
+1 SOUR @S290@
 1 SOUR @S310@
 1 SOUR @S147@
 1 SOUR @S311@
@@ -3904,10 +3911,10 @@
 2 CONC nter months idle — and four younger children were at home. **It is the only record in this vault of what he did with his life.**
 1 SOUR @S1@
 2 PAGE /person/Valentine_Schrock
-1 SOUR @S303@
 1 SOUR @S304@
+1 SOUR @S305@
 1 SOUR @S306@
-1 SOUR @S231@
+1 SOUR @S232@
 1 FAMC @F53@
 1 FAMS @F36@
 1 REFN Valentine_Schrock
@@ -3945,13 +3952,13 @@
 2 CONC 17, of pneumonia of seven days with a clot on the heart; her husband gave the particulars. She was seventy-one, and was buried at Rochester three days after Christmas.
 1 SOUR @S1@
 2 PAGE /person/Angeline_Cook
-1 SOUR @S240@
+1 SOUR @S241@
 1 SOUR @S312@
 1 SOUR @S313@
 1 SOUR @S314@
-1 SOUR @S243@
+1 SOUR @S244@
 1 SOUR @S315@
-1 SOUR @S245@
+1 SOUR @S246@
 1 SOUR @S316@
 1 FAMC @F54@
 1 FAMS @F38@
@@ -4033,15 +4040,15 @@
 1 SOUR @S1@
 2 PAGE /person/Bertha_Meyer
 1 SOUR @S320@
-1 SOUR @S246@
+1 SOUR @S247@
 1 SOUR @S321@
 1 SOUR @S322@
 1 SOUR @S163@
 1 SOUR @S323@
 1 SOUR @S166@
 1 SOUR @S324@
-1 SOUR @S258@
-1 SOUR @S255@
+1 SOUR @S259@
+1 SOUR @S256@
 1 FAMC @F56@
 1 FAMS @F41@
 1 REFN Bertha_Meyer
@@ -4076,7 +4083,7 @@
 1 SOUR @S1@
 2 PAGE /person/Ella_Hudkins
 1 SOUR @S317@
-1 SOUR @S242@
+1 SOUR @S243@
 1 SOUR @S318@
 1 FAMC @F57@
 1 FAMS @F40@
@@ -4113,11 +4120,11 @@
 2 CONC h is where Barbara Chenoweth was born. He was farming at Rochester with five of his children still at home, the eldest a farm labourer and the youngest three at school.
 1 SOUR @S1@
 2 PAGE /person/George_Bean_Martindale
-1 SOUR @S240@
+1 SOUR @S241@
 1 SOUR @S312@
 1 SOUR @S313@
 1 SOUR @S315@
-1 SOUR @S245@
+1 SOUR @S246@
 1 FAMC @F58@
 1 FAMS @F38@
 1 REFN George_Bean_Martindale
@@ -4171,14 +4178,14 @@
 2 PAGE /person/Philip_Frauhiger
 1 SOUR @S325@
 1 SOUR @S320@
-1 SOUR @S246@
+1 SOUR @S247@
 1 SOUR @S321@
 1 SOUR @S323@
 1 SOUR @S326@
-1 SOUR @S258@
+1 SOUR @S259@
 1 SOUR @S327@
 1 SOUR @S328@
-1 SOUR @S255@
+1 SOUR @S256@
 1 FAMC @F59@
 1 FAMS @F41@
 1 REFN Philip_Frauhiger
@@ -4217,14 +4224,14 @@
 2 PAGE /person/Sophia_Mae_Schoch
 1 SOUR @S329@
 1 SOUR @S330@
-1 SOUR @S246@
 1 SOUR @S247@
+1 SOUR @S248@
 1 SOUR @S331@
 1 SOUR @S332@
 1 SOUR @S333@
 1 SOUR @S334@
-1 SOUR @S254@
 1 SOUR @S255@
+1 SOUR @S256@
 1 SOUR @S335@
 1 SOUR @S336@
 1 FAMC @F60@
@@ -4267,12 +4274,12 @@
 1 SOUR @S1@
 2 PAGE /person/William_John_Yarger
 1 SOUR @S329@
-1 SOUR @S246@
+1 SOUR @S247@
 1 SOUR @S331@
 1 SOUR @S337@
 1 SOUR @S333@
-1 SOUR @S254@
 1 SOUR @S255@
+1 SOUR @S256@
 1 SOUR @S335@
 1 SOUR @S338@
 1 FAMC @F61@
@@ -4304,25 +4311,25 @@
 2 CONT With her husband Pedro Diaz she is the furthest this tree reaches into Mexico. Nothing else about her is known.
 1 SOUR @S1@
 2 PAGE /person/Andrea_Alvarez
-1 SOUR @S272@
-1 SOUR @S276@
-1 SOUR @S262@
+1 SOUR @S273@
+1 SOUR @S277@
+1 SOUR @S263@
 1 SOUR @S174@
 1 SOUR @S170@
-1 SOUR @S273@
+1 SOUR @S274@
 1 SOUR @S177@
 1 SOUR @S178@
-1 SOUR @S266@
+1 SOUR @S267@
 1 SOUR @S339@
 1 SOUR @S192@
-1 SOUR @S267@
-1 SOUR @S261@
+1 SOUR @S268@
+1 SOUR @S262@
 1 SOUR @S340@
 1 SOUR @S171@
-1 SOUR @S260@
+1 SOUR @S261@
 1 SOUR @S341@
 1 SOUR @S191@
-1 SOUR @S277@
+1 SOUR @S278@
 1 FAMC @F62@
 1 FAMS @F42@
 1 FAMS @F43@
@@ -4347,7 +4354,7 @@
 1 SOUR @S1@
 2 PAGE /person/Asuncion_Alvarez
 1 SOUR @S340@
-1 SOUR @S260@
+1 SOUR @S261@
 1 FAMC @F63@
 1 REFN Asuncion_Alvarez
 0 @I125@ INDI
@@ -4374,7 +4381,7 @@
 1 SOUR @S1@
 2 PAGE /person/Juana_Alvarez
 1 SOUR @S339@
-1 SOUR @S261@
+1 SOUR @S262@
 1 FAMC @F63@
 1 REFN Juana_Alvarez
 0 @I126@ INDI
@@ -4404,18 +4411,18 @@
 2 CONC s daughter is entered under that surname when her own daughter's death was registered eight years later.
 1 SOUR @S1@
 2 PAGE /person/Pedro_Diaz
-1 SOUR @S272@
-1 SOUR @S276@
-1 SOUR @S262@
-1 SOUR @S174@
 1 SOUR @S273@
+1 SOUR @S277@
+1 SOUR @S263@
+1 SOUR @S174@
+1 SOUR @S274@
 1 SOUR @S177@
 1 SOUR @S178@
-1 SOUR @S266@
 1 SOUR @S267@
-1 SOUR @S261@
+1 SOUR @S268@
+1 SOUR @S262@
 1 SOUR @S171@
-1 SOUR @S260@
+1 SOUR @S261@
 1 SOUR @S341@
 1 FAMS @F43@
 1 REFN Pedro_Diaz
@@ -4475,8 +4482,8 @@
 2 PAGE /person/Andrew_Jackson_Stoner
 1 SOUR @S342@
 1 SOUR @S343@
-1 SOUR @S284@
 1 SOUR @S285@
+1 SOUR @S286@
 1 SOUR @S344@
 1 FAMC @F65@
 1 FAMS @F45@
@@ -4498,7 +4505,7 @@
 2 CONC r own surname is unknown, and the page on which she is recorded is the only page she is on. She shares a given name with the daughter who carried it to West Virginia.
 1 SOUR @S1@
 2 PAGE /person/Anna_Gannon
-1 SOUR @S282@
+1 SOUR @S283@
 1 SOUR @S345@
 1 FAMS @F44@
 1 REFN Anna_Gannon
@@ -4537,8 +4544,8 @@
 1 SOUR @S1@
 2 PAGE /person/Margaret_Swope
 1 SOUR @S346@
-1 SOUR @S284@
 1 SOUR @S285@
+1 SOUR @S286@
 1 FAMC @F66@
 1 FAMS @F45@
 1 REFN Margaret_Swope
@@ -4560,7 +4567,7 @@
 2 CONC n who had left Ireland thirty years before she died.
 1 SOUR @S1@
 2 PAGE /person/Thomas_Gannon
-1 SOUR @S282@
+1 SOUR @S283@
 1 FAMS @F44@
 1 REFN Thomas_Gannon
 0 @I132@ INDI
@@ -4633,7 +4640,7 @@
 2 CONC e company of relatives and friends following her.
 1 SOUR @S1@
 2 PAGE /person/Anna_Barkey_Loucks
-1 SOUR @S297@
+1 SOUR @S298@
 1 SOUR @S350@
 1 SOUR @S223@
 1 FAMC @F67@
@@ -4682,12 +4689,12 @@
 2 CONC d the informant was **her own daughter Magdalena**.
 1 SOUR @S1@
 2 PAGE /person/Anna_Holderman
-1 SOUR @S301@
-1 SOUR @S233@
+1 SOUR @S302@
+1 SOUR @S234@
 1 SOUR @S351@
-1 SOUR @S237@
+1 SOUR @S238@
 1 SOUR @S352@
-1 SOUR @S294@
+1 SOUR @S295@
 1 FAMC @F68@
 1 FAMS @F49@
 1 REFN Anna_Holderman
@@ -4726,12 +4733,12 @@
 2 CONC ; in January his widow was paid $515 for land sold to the guardian for the boy.
 1 SOUR @S1@
 2 PAGE /person/David_Metzler
-1 SOUR @S296@
+1 SOUR @S297@
 1 SOUR @S353@
 1 SOUR @S354@
 1 SOUR @S355@
 1 SOUR @S356@
-1 SOUR @S299@
+1 SOUR @S300@
 1 FAMC @F69@
 1 FAMS @F51@
 1 REFN David_Metzler
@@ -4798,11 +4805,11 @@
 2 CONC th a cross, the clerk writing *her mark* above and below it. It is the only thing in this vault that speaks to her schooling.
 1 SOUR @S1@
 2 PAGE /person/Elizabeth_Slupe
-1 SOUR @S296@
+1 SOUR @S297@
 1 SOUR @S309@
 1 SOUR @S354@
 1 SOUR @S355@
-1 SOUR @S299@
+1 SOUR @S300@
 1 FAMS @F51@
 1 REFN Elizabeth_Slupe
 0 @I138@ INDI
@@ -4838,10 +4845,10 @@
 2 PAGE /person/George_W_Moyer
 1 SOUR @S359@
 1 SOUR @S360@
-1 SOUR @S292@
-1 SOUR @S236@
-1 SOUR @S237@
 1 SOUR @S293@
+1 SOUR @S237@
+1 SOUR @S238@
+1 SOUR @S294@
 1 FAMC @F70@
 1 FAMS @F47@
 1 REFN George_W_Moyer
@@ -4880,7 +4887,7 @@
 2 PAGE /person/Jacob_John_Garber
 1 SOUR @S361@
 1 SOUR @S362@
-1 SOUR @S304@
+1 SOUR @S305@
 1 SOUR @S363@
 1 SOUR @S364@
 1 SOUR @S365@
@@ -4935,7 +4942,7 @@
 2 PAGE /person/Lucy_Harp
 1 SOUR @S361@
 1 SOUR @S362@
-1 SOUR @S304@
+1 SOUR @S305@
 1 SOUR @S364@
 1 SOUR @S365@
 1 SOUR @S366@
@@ -5016,10 +5023,10 @@
 1 SOUR @S374@
 1 SOUR @S359@
 1 SOUR @S360@
-1 SOUR @S292@
-1 SOUR @S236@
-1 SOUR @S237@
 1 SOUR @S293@
+1 SOUR @S237@
+1 SOUR @S238@
+1 SOUR @S294@
 1 FAMC @F73@
 1 FAMS @F47@
 1 REFN Mary_Ingle
@@ -5087,7 +5094,7 @@
 2 CONC s, 6 months and 29 days, leaving six sons and two daughters.
 1 SOUR @S1@
 2 PAGE /person/Peter_Loucks
-1 SOUR @S297@
+1 SOUR @S298@
 1 SOUR @S350@
 1 FAMC @F75@
 1 FAMS @F48@
@@ -5117,7 +5124,7 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Sarah_Caroline_Humrichouse
-1 SOUR @S289@
+1 SOUR @S290@
 1 SOUR @S375@
 1 SOUR @S376@
 1 FAMS @F46@
@@ -5179,8 +5186,8 @@
 2 PAGE /person/Solomon_Culp
 1 SOUR @S377@
 1 SOUR @S351@
-1 SOUR @S237@
-1 SOUR @S294@
+1 SOUR @S238@
+1 SOUR @S295@
 1 FAMC @F76@
 1 FAMS @F49@
 1 REFN Solomon_Culp
@@ -5215,7 +5222,7 @@
 1 SOUR @S325@
 1 SOUR @S321@
 1 SOUR @S326@
-1 SOUR @S258@
+1 SOUR @S259@
 1 SOUR @S327@
 1 FAMS @F59@
 1 REFN Barbara_Wife_of_John_Frauhiger
@@ -5242,7 +5249,15 @@
 2 CONT Mother: Unknown Wife of William S. Chenoweth
 2 CONT Spouse: Jesse Martindale
 2 CONT
-2 CONT _Biography not yet written._
+2 CONT Almost everything known of her is cut on two stones and one will, and none of the three was written by her.
+2 CONT
+2 CONT She was born in **Virginia on 3 September 1802** and died on **23 August 1871**, **eleven days short of sixty-nine**, and lies in **Jacoby Cemetery** in Ohio beside **Jesse Martindale**, her husband
+2 CONC . Her son **George Bean Martindale** is the line that reaches this family, and he is buried away from both of them, at Rochester.
+2 CONT
+2 CONT **Her father is probable, not proved, and the reason is a will that does not name her.** William Chenoweth of Warren County, Ohio signed one on 15 April 1816 naming four daughters — Nancy Miller, Hann
+2 CONC ah Dunham, Sarah and Mary — and Barbara, thirteen that spring and unmarried, is not among them. **Whether that testator is her father is a question with a decidable answer**, and it is set out below.
+2 CONT
+2 CONT **No record in this vault was made in her own lifetime except the will**, and the will may not be about her family at all.
 1 SOUR @S1@
 2 PAGE /person/Barbara_Chenoweth
 1 SOUR @S378@
@@ -5291,7 +5306,7 @@
 1 SOUR @S333@
 1 SOUR @S385@
 1 SOUR @S386@
-1 SOUR @S255@
+1 SOUR @S256@
 1 FAMS @F61@
 1 REFN Catherine_Archbold
 0 @I151@ INDI
@@ -5625,7 +5640,7 @@
 2 PAGE /person/John_Frauhiger
 1 SOUR @S325@
 1 SOUR @S321@
-1 SOUR @S258@
+1 SOUR @S259@
 1 SOUR @S327@
 1 FAMS @F59@
 1 REFN John_Frauhiger
@@ -5730,7 +5745,7 @@
 1 SOUR @S333@
 1 SOUR @S385@
 1 SOUR @S386@
-1 SOUR @S255@
+1 SOUR @S256@
 1 FAMS @F61@
 1 REFN Samuel_Yarger
 0 @I164@ INDI
@@ -5762,14 +5777,14 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Trinidad_Peinado
-1 SOUR @S276@
-1 SOUR @S262@
-1 SOUR @S273@
+1 SOUR @S277@
+1 SOUR @S263@
+1 SOUR @S274@
 1 SOUR @S401@
 1 SOUR @S339@
-1 SOUR @S261@
+1 SOUR @S262@
 1 SOUR @S340@
-1 SOUR @S260@
+1 SOUR @S261@
 1 SOUR @S341@
 1 FAMC @F82@
 1 FAMS @F62@
@@ -5916,7 +5931,7 @@
 2 PAGE /person/Abraham_Moyer
 1 SOUR @S360@
 1 SOUR @S405@
-1 SOUR @S292@
+1 SOUR @S293@
 1 FAMS @F70@
 1 REFN Abraham_Moyer
 0 @I170@ INDI
@@ -5947,7 +5962,7 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Anna_Overholt
-1 SOUR @S297@
+1 SOUR @S298@
 1 SOUR @S406@
 1 FAMC @F83@
 1 FAMS @F75@
@@ -6005,7 +6020,7 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Catherine_Gertrude_Culp
-1 SOUR @S301@
+1 SOUR @S302@
 1 SOUR @S408@
 1 SOUR @S409@
 1 SOUR @S352@
@@ -6293,7 +6308,7 @@
 2 CONT **Nine of the eleven children in the house had been born in Ohio**; only Tobias, aged one, was born in Indiana, which puts the family’s move west at about 1849.
 1 SOUR @S1@
 2 PAGE /person/John_Holderman
-1 SOUR @S301@
+1 SOUR @S302@
 1 SOUR @S408@
 1 SOUR @S409@
 1 SOUR @S352@
@@ -6439,7 +6454,7 @@
 1 SOUR @S1@
 2 PAGE /person/Susanna_Albert
 1 SOUR @S360@
-1 SOUR @S292@
+1 SOUR @S293@
 1 FAMS @F70@
 1 REFN Susanna_Albert
 0 @I187@ INDI
@@ -8747,10 +8762,10 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Cayetano_Diaz
-1 SOUR @S276@
+1 SOUR @S277@
+1 SOUR @S263@
+1 SOUR @S274@
 1 SOUR @S262@
-1 SOUR @S273@
-1 SOUR @S261@
 1 SOUR @S341@
 1 REFN Cayetano_Diaz
 0 @I271@ INDI
@@ -8775,13 +8790,13 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Demetrio_Alvarez
-1 SOUR @S276@
-1 SOUR @S262@
-1 SOUR @S273@
+1 SOUR @S277@
+1 SOUR @S263@
+1 SOUR @S274@
 1 SOUR @S339@
-1 SOUR @S261@
+1 SOUR @S262@
 1 SOUR @S340@
-1 SOUR @S260@
+1 SOUR @S261@
 1 FAMS @F63@
 1 REFN Demetrio_Alvarez
 0 @I273@ INDI
@@ -8802,10 +8817,10 @@
 2 CONT _Biography not yet written._
 1 SOUR @S1@
 2 PAGE /person/Eusebia_Holguin
-1 SOUR @S276@
+1 SOUR @S277@
+1 SOUR @S263@
+1 SOUR @S274@
 1 SOUR @S262@
-1 SOUR @S273@
-1 SOUR @S261@
 1 SOUR @S341@
 1 REFN Eusebia_Holguin
 0 @I275@ INDI
@@ -9025,16 +9040,15 @@
 2 CONT **His end is still dark.** The clerk at his daughter’s death wrote his surname **Ledsman**; his wife was a widow by 1962, and the informant at her own death could not supply his name at all.
 1 SOUR @S1@
 2 PAGE /person/Rufino_Ledesma
-1 SOUR @S264@
+1 SOUR @S265@
 1 SOUR @S174@
 1 SOUR @S175@
-1 SOUR @S265@
-1 SOUR @S268@
-1 SOUR @S198@
+1 SOUR @S266@
+1 SOUR @S269@
 1 SOUR @S492@
 1 SOUR @S191@
 1 SOUR @S183@
-1 SOUR @S270@
+1 SOUR @S271@
 1 SOUR @S189@
 1 FAMS @F26@
 1 REFN Rufino_Ledesma
@@ -11032,423 +11046,423 @@
 1 NOTE Vital Record; 1964-09-17; Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/Esther_E_Schrock_death_certificate_1964
 1 REFN Esther_E_Schrock_death_certificate_1964
 0 @S230@ SOUR
+1 TITL Mary Garber memorial
+1 TEXT Find a Grave memorial 74989757 for Mary Garber, Yellow Creek Brick Cemetery, Elkhart County, Indiana.
+1 NOTE Gravestone; on the family website at /source/Archive/Moyer/Mary_Garber_memorial
+1 REFN Mary_Garber_memorial
+0 @S231@ SOUR
 1 TITL Esther E Schrock memorial
 1 TEXT Find a Grave memorial 69586396 for Esther E Schrock, Olive Cemetery, Wakarusa, Elkhart County, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Moyer/Esther_E_Schrock_memorial
 1 REFN Esther_E_Schrock_memorial
-0 @S231@ SOUR
+0 @S232@ SOUR
 1 TITL US census 1900 Harrison Schrock household
 1 TEXT 1900 U.S. census, Elkhart County, Indiana, population schedule, Harrison Township, enumeration district 24, sheet 6B, dwelling 87, family 88, lines 89–96, Valentine Schrock household; enumerated 9 Jun
 2 CONC e 1900 by Orville L. Weathershead; Ancestry collection 7602, record 15486439.
 1 NOTE Census; 1900-06-09; Harrison Township, Elkhart County, Indiana; on the family website at /source/Census/Moyer/US_census_1900_Harrison_Schrock_household
 1 REFN US_census_1900_Harrison_Schrock_household
-0 @S232@ SOUR
+0 @S233@ SOUR
 1 TITL George B Moyer death certificate 1962
 1 TEXT Indiana State Board of Health, Certificate of Death, for George B. Moyer, died 1 November 1962; Indiana Archives and Records Administration, Indianapolis, via Ancestry collection 60716, record 631944.
 1 NOTE Vital Record; 1962-11-01; Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/George_B_Moyer_death_certificate_1962
 1 REFN George_B_Moyer_death_certificate_1962
-0 @S233@ SOUR
+0 @S234@ SOUR
 1 TITL Magdalena Culp memorial
 1 TEXT Find a Grave memorial 56850261 for Magdalena Culp, Yellow Creek Brick Cemetery, Elkhart County, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Moyer/Magdalena_Culp_memorial
 1 REFN Magdalena_Culp_memorial
-0 @S234@ SOUR
+0 @S235@ SOUR
 1 TITL George B Moyer memorial
 1 TEXT Find a Grave memorial 77189456 for George B. Moyer, Olive Cemetery, Wakarusa, Elkhart County, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Moyer/George_B_Moyer_memorial
 1 REFN George_B_Moyer_memorial
-0 @S235@ SOUR
+0 @S236@ SOUR
 1 TITL George B Moyer card of thanks 1962
 1 TEXT “Card of Thanks: George B. Moyer”, *The Truth* (Elkhart, Indiana), Saturday 10 November 1962, page 15.
 1 NOTE Newspaper; 1962-11-10; Wakarusa, Elkhart County, Indiana; on the family website at /source/Newspaper/Moyer/George_B_Moyer_card_of_thanks_1962
 1 REFN George_B_Moyer_card_of_thanks_1962
-0 @S236@ SOUR
+0 @S237@ SOUR
 1 TITL Daniel F Moyer obituary 1934
 1 TEXT “Daniel F. Moyer”, obituary, *The Elkhart Truth* (Elkhart, Indiana), Monday 19 November 1934, page 2.
 1 NOTE Obituary; 1934-11-19; Elkhart, Indiana; on the family website at /source/Newspaper/Moyer/Daniel_F_Moyer_obituary_1934
 1 REFN Daniel_F_Moyer_obituary_1934
-0 @S237@ SOUR
+0 @S238@ SOUR
 1 TITL US census 1900 Olive Daniel Moyer household
 1 TEXT 1900 U.S. census, Elkhart County, Indiana, population schedule, Olive Township, supervisor's district 13, enumeration district 29, sheet 16B, dwelling 285, family 299, lines 61–68, Daniel Moyer househ
 2 CONC old; enumerated 29 June 1900 by David Harrington.
 1 NOTE Census; 1900-06-29; Olive Township, Elkhart County, Indiana; on the family website at /source/Census/Moyer/US_census_1900_Olive_Daniel_Moyer_household
 1 REFN US_census_1900_Olive_Daniel_Moyer_household
-0 @S238@ SOUR
+0 @S239@ SOUR
 1 TITL George B Moyer newspaper portrait c1952
 1 TEXT George B. Moyer, and the first time anyone in this tree has seen his face
 1 NOTE Portrait; bet 1950 and 1953; on the family website at /source/Photos/Moyer/George_B_Moyer_newspaper_portrait_c1952
 1 REFN George_B_Moyer_newspaper_portrait_c1952
-0 @S239@ SOUR
+0 @S240@ SOUR
 1 TITL Byron E Hudkins death certificate 1977
 1 TEXT Indiana State Board of Health, certificate of death, Byron E. Hudkins, died 16 November 1977 at Winamac, Pulaski County; Indiana Archives and Records Administration, image 44494_350984-00807; Ancestr
 2 CONC y collection 60716, record 3510207.
 1 NOTE Vital Record; 1977-11-16; Winamac, Pulaski County, Indiana; on the family website at /source/Vital_Records/Hudkins/Byron_E_Hudkins_death_certificate_1977
 1 REFN Byron_E_Hudkins_death_certificate_1977
-0 @S240@ SOUR
+0 @S241@ SOUR
 1 TITL Clara Martindale death certificate 1952
 1 TEXT Indiana State Board of Health, certificate of death, Clara Martindale Hudkins, died 30 June 1952 at Knox, Starke County; Indiana Archives and Records Administration, Death Certificates, image 45232_35
 2 CONC 4364-00807; Ancestry collection 60716, record 1681420.
 1 NOTE Vital Record; 1952-06-30; Knox, Starke County, Indiana; on the family website at /source/Vital_Records/Hudkins/Clara_Martindale_death_certificate_1952
 1 REFN Clara_Martindale_death_certificate_1952
-0 @S241@ SOUR
+0 @S242@ SOUR
 1 TITL Hudkins Martindale marriage 1900
 1 TEXT Fulton County, Indiana, marriage licence and return, book G, page 78, John C. Hudkins and Clara Martindale, 13 April 1900; FamilySearch ark:/61903/1:1:VW5X-GQQ, image 3:1:939Z-BV78-J.
 1 NOTE Vital Record; 1900-04-13; Fulton County, Indiana; on the family website at /source/Vital_Records/Hudkins/Hudkins_Martindale_marriage_1900
 1 REFN Hudkins_Martindale_marriage_1900
-0 @S242@ SOUR
+0 @S243@ SOUR
 1 TITL John C Hudkins 1878 memorial
 1 TEXT Find a Grave memorial 85224236 for John C. Hudkins, Kewanna Citizens IOOF Cemetery, Fulton County, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Hudkins/John_C_Hudkins_1878_memorial
 1 REFN John_C_Hudkins_1878_memorial
-0 @S243@ SOUR
+0 @S244@ SOUR
 1 TITL Clara D Martindale memorial
 1 TEXT Find a Grave memorial 85224243 for Clara D. Martindale, Kewanna Citizens IOOF Cemetery, Fulton County, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Hudkins/Clara_D_Martindale_memorial
 1 REFN Clara_D_Martindale_memorial
-0 @S244@ SOUR
+0 @S245@ SOUR
 1 TITL Social Security index Frauhiger Hudkins
 1 TEXT United States, Social Security Applications and Claims Index, 1936-2007, entries for Velma Frauhiger Beck (record 20274487) and Martin Dale Hudkins (record 39645051), with the related non-primary clai
 2 CONC ms entries for Noah F Frauhiger (620274487), Estina K Yarger (770274487) and Clara D Hudkins (789645051); Ancestry collection 60901.
 1 NOTE Other; United States; on the family website at /source/Archive/Hudkins/Social_Security_index_Frauhiger_Hudkins
 1 REFN Social_Security_index_Frauhiger_Hudkins
-0 @S245@ SOUR
+0 @S246@ SOUR
 1 TITL US census 1900 Rochester George Martindale household
 1 TEXT 1900 U.S. census, Fulton County, Indiana, population schedule, Rochester Township (part of), supervisor's district 13, enumeration district 41, sheet 1A, page 276, dwelling 9, family 9, lines 32–38, G
 2 CONC eorge Martindale household; enumerated 1 June 1900 by James T. Gainer.
 1 NOTE Census; 1900-06-01; Rochester Township, Fulton County, Indiana; on the family website at /source/Census/Hudkins/US_census_1900_Rochester_George_Martindale_household
 1 REFN US_census_1900_Rochester_George_Martindale_household
-0 @S246@ SOUR
+0 @S247@ SOUR
 1 TITL Frauhiger Yarger marriage 1907
 1 TEXT Wells County, Indiana, marriage licence applications, sworn 11 April 1907, and marriage register, book C-11, page 77, Noah Frauhiger and Esta Yarger, married 13 April 1907; FamilySearch ark:/61903/1:1
 2 CONC :QVM1-PLKF (application, image 3:1:3QS7-L9XF-X93Q-N) and ark:/61903/1:1:QVM1-T6GS (register, image 3:1:3QS7-89XF-K9YS).
 1 NOTE Vital Record; 1907-04-13; Wells County, Indiana; on the family website at /source/Vital_Records/Hudkins/Frauhiger_Yarger_marriage_1907
 1 REFN Frauhiger_Yarger_marriage_1907
-0 @S247@ SOUR
+0 @S248@ SOUR
 1 TITL Estina Catherine Yarger memorial
 1 TEXT Find a Grave memorial 184029566 for Estina Catherine Yarger, Oakridge Cemetery, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Hudkins/Estina_Catherine_Yarger_memorial
 1 REFN Estina_Catherine_Yarger_memorial
-0 @S248@ SOUR
+0 @S249@ SOUR
 1 TITL Marjorie Suter obituary 2022
 1 TEXT Marjorie L. Suter, obituary, The Elkhart Truth, 26 January 2022; transcribed at Find a Grave memorial 201543728.
 1 NOTE Obituary; 2022-01-26; Goshen, Elkhart County, Indiana; on the family website at /source/Newspaper/Hudkins/Marjorie_Suter_obituary_2022
 1 REFN Marjorie_Suter_obituary_2022
-0 @S249@ SOUR
+0 @S250@ SOUR
 1 TITL Elizabeth Schussele obituary 2022
 1 TEXT Elizabeth Frauhiger Schussele, obituary, InkFreeNews, 28 March 2022.
 1 NOTE Obituary; 2022-03-28; Goshen, Elkhart County, Indiana; on the family website at /source/Newspaper/Hudkins/Elizabeth_Schussele_obituary_2022
 1 REFN Elizabeth_Schussele_obituary_2022
-0 @S250@ SOUR
+0 @S251@ SOUR
 1 TITL Della Baumgartner obituary 2010
 1 TEXT Della Marie Baumgartner, obituary, Times-Union, Warsaw, Indiana, October 2010; with Find a Grave memorial 60051106.
 1 NOTE Obituary; 2010-10; Milford, Kosciusko County, Indiana; on the family website at /source/Newspaper/Hudkins/Della_Baumgartner_obituary_2010
 1 REFN Della_Baumgartner_obituary_2010
-0 @S251@ SOUR
+0 @S252@ SOUR
 1 TITL Estina Yarger obituary 1974
 1 TEXT “Mrs. Estina K. Frauhiger,” South Bend Tribune (South Bend, Indiana), Thursday 17 January 1974, page 6, with the death listing on page 26. Newspapers.com images 516144449, 516144429.
 1 NOTE Obituary; 1974-01-17; Goshen, Elkhart County, Indiana; on the family website at /source/Newspaper/Hudkins/Estina_Yarger_obituary_1974
 1 REFN Estina_Yarger_obituary_1974
-0 @S252@ SOUR
+0 @S253@ SOUR
 1 TITL Noah Frauhiger draft card 1918
 1 TEXT World War I draft registration card for Noah F. Frauhiger, Bluffton, Wells County, Indiana, registered 12 September 1918; National Archives, RG 163; Ancestry collection 6482, record 23412144, image 00
 2 CONC 5250501_01412.
 1 NOTE Military; 1918-09-12; Bluffton, Wells County, Indiana; on the family website at /source/Military/Hudkins/Noah_Frauhiger_draft_card_1918
 1 REFN Noah_Frauhiger_draft_card_1918
-0 @S253@ SOUR
+0 @S254@ SOUR
 1 TITL Noah Frauhiger draft card 1942
 1 TEXT World War II draft registration card (fourth registration) for Noah Fred Frauhiger, Goshen, Indiana, 1942; National Archives, RG 147; Ancestry collection 1002, record 78978, image IN-2281154-2196.
 1 NOTE Military; 1942-04-27; Goshen, Elkhart County, Indiana; on the family website at /source/Military/Hudkins/Noah_Frauhiger_draft_card_1942
 1 REFN Noah_Frauhiger_draft_card_1942
-0 @S254@ SOUR
+0 @S255@ SOUR
 1 TITL US census 1900 Lancaster Yarger household
 1 TEXT 1900 U.S. census, Wells County, Indiana, population schedule, Lancaster Township, enumeration district 147, sheet 2B, dwelling 36, family 36, lines 68–74, William J. Yarger household; enumerated 7 Jun
 2 CONC e 1900.
 1 NOTE Census; 1900-06-07; Lancaster Township, Wells County, Indiana; on the family website at /source/Census/Hudkins/US_census_1900_Lancaster_Yarger_household
 1 REFN US_census_1900_Lancaster_Yarger_household
-0 @S255@ SOUR
+0 @S256@ SOUR
 1 TITL US census 1910 Lancaster Yarger Frauhiger households
 1 TEXT 1910 U.S. census, Wells County, Indiana, population schedule, Lancaster Township, ED 165, sheet 4A, dwellings 75-79; digital image, Ancestry.com; citing NARA microfilm T624.
 1 NOTE Census; 1910-04-23; Lancaster Township, Wells County, Indiana; on the family website at /source/Census/Hudkins/US_census_1910_Lancaster_Yarger_Frauhiger_households
 1 REFN US_census_1910_Lancaster_Yarger_Frauhiger_households
-0 @S256@ SOUR
+0 @S257@ SOUR
 1 TITL Noah Frauhiger deputy 1922
 1 TEXT “Deputy Sheriff At Bluffton Resigns”, *The Star Press* (Muncie, Indiana), Tuesday 24 January 1922, page 1.
 1 NOTE Newspaper; 1922-01-24; Bluffton, Wells County, Indiana; on the family website at /source/Newspaper/Hudkins/Noah_Frauhiger_deputy_1922
 1 REFN Noah_Frauhiger_deputy_1922
-0 @S257@ SOUR
+0 @S258@ SOUR
 1 TITL Noah Frauhiger arrest 1923
 1 TEXT “Sheriff Frauhiger Placed Under Arrest”, *The Star Press* (Muncie, Indiana), Wednesday 17 October 1923, page 4.
 1 NOTE Newspaper; 1923-10-17; Bluffton, Wells County, Indiana; on the family website at /source/Newspaper/Hudkins/Noah_Frauhiger_arrest_1923
 1 REFN Noah_Frauhiger_arrest_1923
-0 @S258@ SOUR
+0 @S259@ SOUR
 1 TITL US census 1900 Lancaster Frauhiger households
 1 TEXT 1900 U.S. census, Wells County, Indiana, population schedule, Lancaster Township, sheet 4, dwellings 65 and 66, Philip Frauhiger and William Frauhiger households; digital image, Ancestry.com.
 1 NOTE Census; 1900-06; Lancaster Township, Wells County, Indiana; on the family website at /source/Census/Hudkins/US_census_1900_Lancaster_Frauhiger_households
 1 REFN US_census_1900_Lancaster_Frauhiger_households
-0 @S259@ SOUR
+0 @S260@ SOUR
 1 TITL Noah Fred Frauhiger trade card c1908
 1 TEXT Printed trade card bearing an oval halftone portrait and the line ‘Speaks English, German and Swiss Languages’; family item supplied by Scott Garcia, 29 December 2026.
 1 NOTE Object; bet 1905 and 1915; on the family website at /source/Photos/Hudkins/Noah_Fred_Frauhiger_trade_card_c1908
 1 REFN Noah_Fred_Frauhiger_trade_card_c1908
-0 @S260@ SOUR
+0 @S261@ SOUR
 1 TITL Adolfo Diaz death 1893
 1 TEXT Sagrario, Chihuahua, baptism of Adolfo Díaz, 8 April 1893 (Mexico, Chihuahua, Catholic Church Records 1632-2005, image 1036); and Chihuahua civil death registration, Defunciones 1892-1894, act 241, 3
 2 CONC 0 April 1893, image 398; FamilySearch, accessed 29 December 2026.
 1 NOTE Vital Record; 1893-04-30; Chihuahua, Chihuahua, Mexico; on the family website at /source/Vital_Records/Garcia/Adolfo_Diaz_death_1893
 1 REFN Adolfo_Diaz_death_1893
-0 @S261@ SOUR
+0 @S262@ SOUR
 1 TITL Jose Guadalupe Diaz baptism 1887
 1 TEXT Inmaculada Concepción, Guanaceví, Durango, baptism of J. Guadalupe Díaz, 21 March 1887, page 34, entry 184; FamilySearch, Mexico, Durango, Catholic Church Records 1604-1985, accessed 29 December 2026.
 1 NOTE Church Record; 1887-03-21; Guanaceví, Durango, Mexico; on the family website at /source/Vital_Records/Garcia/Jose_Guadalupe_Diaz_baptism_1887
 1 REFN Jose_Guadalupe_Diaz_baptism_1887
-0 @S262@ SOUR
+0 @S263@ SOUR
 1 TITL Jose Magdaleno Diaz baptism 1884
 1 TEXT Inmaculada Concepción, Guanaceví, Durango, baptism of José Magdaleno Díaz, 22 July 1884, page 293, entry 1044; FamilySearch, Mexico, Durango, Catholic Church Records 1604-1985, accessed 29 December 20
 2 CONC 26.
 1 NOTE Church Record; 1884-07-22; Guanaceví, Durango, Mexico; on the family website at /source/Vital_Records/Garcia/Jose_Magdaleno_Diaz_baptism_1884
 1 REFN Jose_Magdaleno_Diaz_baptism_1884
-0 @S263@ SOUR
+0 @S264@ SOUR
 1 TITL Longina Diaz border index 1934 1935
 1 TEXT Index card DIAZ, L., entry 368-C, for Longina Diaz de Ledesma, crossings of 16 November 1934 and 26 January 1935; Index to Alien Arrivals, El Paso, Texas; digital image, Ancestry.
 1 NOTE Immigration; 1935-01-26; El Paso, El Paso County, Texas; on the family website at /source/Immigration/Garcia/Longina_Diaz_border_index_1934_1935
 1 REFN Longina_Diaz_border_index_1934_1935
-0 @S264@ SOUR
+0 @S265@ SOUR
 1 TITL Rufino Ledesma identification card 1924
 1 TEXT United States, Department of Labor, Immigration Service, Form 600, U.S. Officer's Identification Card no. 22548: Ledesma, Rufino, age 56, miner, issued El Paso, Texas, 29 July 1924; endorsed Longina D
 2 CONC iaz Only, manifest 368-C, 16 November 1934; digital image, Ancestry.
 1 NOTE Immigration; 1924-07-29; El Paso, El Paso County, Texas; on the family website at /source/Immigration/Garcia/Rufino_Ledesma_identification_card_1924
 1 REFN Rufino_Ledesma_identification_card_1924
-0 @S265@ SOUR
+0 @S266@ SOUR
 1 TITL Ledesma Diaz marriage affidavit 1914
 1 TEXT Arizona, Pinal County, Superior Court, Affidavits for Marriage, 1910-1917, affidavit of Rofino Ledesma for a licence to marry Lonquina Diaz, sworn 23 September 1914; Arizona History and Archives Divis
 2 CONC ion, Phoenix; Ancestry collection 60873, record 216331, image 924 of 2013.
 1 NOTE Vital Record; 1914-09-23; Sonora, Pinal County, Arizona; on the family website at /source/Vital_Records/Garcia/Ledesma_Diaz_marriage_affidavit_1914
 1 REFN Ledesma_Diaz_marriage_affidavit_1914
-0 @S266@ SOUR
+0 @S267@ SOUR
 1 TITL Diaz Parra marriage presentation 1895
 1 TEXT Chihuahua, Mexico, Registro Civil, Matrimonios, 1895, entry no. 222, presentación de Tomás Parra con Longina Díaz, 23 July 1895, p. 119; digital image, Ancestry.com.
 1 NOTE Vital Record; 1895-07-23; Chihuahua, Chihuahua, Mexico; on the family website at /source/Vital_Records/Garcia/Diaz_Parra_marriage_presentation_1895
 1 REFN Diaz_Parra_marriage_presentation_1895
-0 @S267@ SOUR
+0 @S268@ SOUR
 1 TITL Diaz Parra marriage 1895
 1 TEXT Chihuahua, Chihuahua, civil marriage records, Matrimonios 1894-1895, page 137, act no. 257, marriage of Tomás Parra and Longina Díaz, 12 August 1895; FamilySearch, Mexico, Chihuahua, Civil Registratio
 2 CONC n 1861-1997, accessed 29 December 2026.
 1 NOTE Vital Record; 1895-08-12; Chihuahua, Chihuahua, Mexico; on the family website at /source/Vital_Records/Garcia/Diaz_Parra_marriage_1895
 1 REFN Diaz_Parra_marriage_1895
-0 @S268@ SOUR
+0 @S269@ SOUR
 1 TITL Ledesma Diaz marriage 1914
 1 TEXT Arizona, Pinal County, Marriage Licenses, 1881-1919, licence and certificate for Rofino Ledesma and Loquina Diaz, licence issued 25 September 1914 and marriage solemnised 7 November 1914 at Sonora, pa
 2 CONC ge 159; Arizona History and Archives Division, Phoenix; Ancestry collection 60873, record 528424, image 674 of 1187.
 1 NOTE Vital Record; 1914-11-07; Sonora, Pinal County, Arizona; on the family website at /source/Vital_Records/Garcia/Ledesma_Diaz_marriage_1914
 1 REFN Ledesma_Diaz_marriage_1914
-0 @S269@ SOUR
+0 @S270@ SOUR
 1 TITL Longina Diaz portrait 1922
 1 TEXT Portrait of Longina Diaz de Ledesma, inscribed by her at Superior, Arizona, 30 December 1922, to her sister Rita D. Flores; family photograph supplied by Scott Garcia, 29 December 2026.
 1 NOTE Portrait; 1922-12-30; Superior, Pinal County, Arizona; on the family website at /source/Photos/Garcia/Longina_Diaz_portrait_1922
 1 REFN Longina_Diaz_portrait_1922
-0 @S270@ SOUR
+0 @S271@ SOUR
 1 TITL Ledesma family photograph 1924
 1 TEXT Photograph affixed to United States, Department of Labor, Immigration Service, Form 600, U.S. Officer's Identification Card no. 22548, Rufino Ledesma, El Paso, Texas, 29 July 1924; digital image, Ance
 2 CONC stry.
 1 NOTE Photo; 1924-07-29; El Paso, El Paso County, Texas; on the family website at /source/Photos/Garcia/Ledesma_family_photograph_1924
 1 REFN Ledesma_family_photograph_1924
-0 @S271@ SOUR
+0 @S272@ SOUR
 1 TITL Luisa Escalante death certificate 1935
 1 TEXT Arizona State Board of Health, Standard Certificate of Death, State File No. 102-1935-000093, for Luisa Escalanta, died 18 December 1935 at Winkelman, Gila County; Arizona Department of Health Service
 2 CONC s genealogy records.
 1 NOTE Vital Record; 1935-12-18; Winkelman, Gila County, Arizona; on the family website at /source/Vital_Records/Garcia/Luisa_Escalante_death_certificate_1935
 1 REFN Luisa_Escalante_death_certificate_1935
-0 @S272@ SOUR
+0 @S273@ SOUR
 1 TITL Adelaida Diaz death 1892
 1 TEXT Chihuahua, Chihuahua, civil death registration, Defunciones 1890-1892, act 411, death of Adelaida Díaz, 4 June 1892, image 794 of 813; Mexico, Chihuahua, Civil Registration 1861-1997, FamilySearch, ac
 2 CONC cessed 29 December 2026.
 1 NOTE Vital Record; 1892-06-04; Chihuahua, Chihuahua, Mexico; on the family website at /source/Vital_Records/Garcia/Adelaida_Diaz_death_1892
 1 REFN Adelaida_Diaz_death_1892
-0 @S273@ SOUR
+0 @S274@ SOUR
 1 TITL Maria Adelaida Diaz baptism 1891
 1 TEXT Inmaculada Concepción, Guanaceví, Durango, baptism of M. Adelaida Díaz, 2 March 1891, page 254, entry 4216; FamilySearch, Mexico, Durango, Catholic Church Records 1604-1985, accessed 29 December 2026.
 1 NOTE Church Record; 1891-03-02; Guanaceví, Durango, Mexico; on the family website at /source/Vital_Records/Garcia/Maria_Adelaida_Diaz_baptism_1891
 1 REFN Maria_Adelaida_Diaz_baptism_1891
-0 @S274@ SOUR
+0 @S275@ SOUR
 1 TITL Escalante Pinal great registers 1902 1904
 1 TEXT Great Register of Pinal County, Arizona Territory, 1902 (page 59, line 223) and 1904 (page 61, line 269); Arizona State Library, via Ancestry collection 60875, records 597968 and 598000.
 1 NOTE Deed & Legal; 1904-10-17; Dudleyville, Pinal County, Arizona; on the family website at /source/Legal/Garcia/Escalante_Pinal_great_registers_1902_1904
 1 REFN Escalante_Pinal_great_registers_1902_1904
-0 @S275@ SOUR
+0 @S276@ SOUR
 1 TITL Rumaldo Escalante declaration of intention 1900
 1 TEXT Declaration of Intention of Rumaldo Escalante, District Court of the First Judicial District of the Territory of Arizona, in and for the County of Pima, November 1900; NARA, *Naturalization Records o
 2 CONC f the U.S. District Court for the Territory of Arizona, 1864-1915*, microfilm M1615, roll 1, image 0501, page 192; via Ancestry collection 1193, record 1544427.
 1 NOTE Deed & Legal; 1900-11; Pima County, Territory of Arizona; on the family website at /source/Legal/Garcia/Rumaldo_Escalante_declaration_of_intention_1900
 1 REFN Rumaldo_Escalante_declaration_of_intention_1900
-0 @S276@ SOUR
+0 @S277@ SOUR
 1 TITL Rita Diaz baptism 1873
 1 TEXT Inmaculada Concepción parish, Guanaceví, Durango, baptism of María Petronila Rita de Jesús Díaz, 31 May 1873; FamilySearch, Mexico, Durango, Catholic Church Records 1604-1985, baptisms 1871-1876, acce
 2 CONC ssed 29 December 2026.
 1 NOTE Church Record; 1873-05-31; Guanaceví, Durango, Mexico; on the family website at /source/Vital_Records/Garcia/Rita_Diaz_baptism_1873
 1 REFN Rita_Diaz_baptism_1873
-0 @S277@ SOUR
+0 @S278@ SOUR
 1 TITL Andrea Alvarez portrait 1922
 1 TEXT Portrait of Andrea Alvarez, widow of Pedro Diaz, inscribed by her at Superior, Arizona, 30 December 1922, to her daughter Rita D. de Flores; family photograph supplied by Scott Garcia, 29 December 202
 2 CONC 6.
 1 NOTE Portrait; 1922-12-30; Superior, Pinal County, Arizona; on the family website at /source/Photos/Garcia/Andrea_Alvarez_portrait_1922
 1 REFN Andrea_Alvarez_portrait_1922
-0 @S278@ SOUR
+0 @S279@ SOUR
 1 TITL Sharon directory 1903 O Neil
 1 TEXT Sharon Directory (Sharon, Pennsylvania, 1903), page 180, O'Neil and O'Neill entries; digital image, Ancestry.com.
 1 NOTE Book; 1903; Sharon, Mercer County, Pennsylvania; on the family website at /source/Archive/Fallon/Sharon_directory_1903_O_Neil
 1 REFN Sharon_directory_1903_O_Neil
-0 @S279@ SOUR
+0 @S280@ SOUR
 1 TITL Sharon directory 1913 O Neil
 1 TEXT Sharon Alphabetical Directory (Sharon, Pennsylvania, 1913), page 235, O'Neil and O'Neill entries; digital image, Ancestry.com.
 1 NOTE Book; 1913; Sharon, Mercer County, Pennsylvania; on the family website at /source/Archive/Fallon/Sharon_directory_1913_O_Neil
 1 REFN Sharon_directory_1913_O_Neil
-0 @S280@ SOUR
+0 @S281@ SOUR
 1 TITL US census 1870 Sharon O Neil household
 1 TEXT 1870 U.S. census, Mercer County, Pennsylvania, population schedule, Sharon Borough, page 48 (stamped 294B), dwelling 6, family 6, Moses O'Neil household; enumerated 12 July 1870 by Elijah Baker, Ass'
 2 CONC t Marshal; digital image, Ancestry.com.
 1 NOTE Census; 1870-07-12; Sharon, Mercer County, Pennsylvania; on the family website at /source/Census/Fallon/US_census_1870_Sharon_O_Neil_household
 1 REFN US_census_1870_Sharon_O_Neil_household
-0 @S281@ SOUR
+0 @S282@ SOUR
 1 TITL US census 1910 Sharon Dalzell household
 1 TEXT 1910 U.S. census, Mercer County, Pennsylvania, population schedule, Sharon Borough, Precinct 2, Ward 1, enumeration district 176, sheet 45A, dwelling 89, family 953, Catherine Dalzell household; enume
 2 CONC rated 11 May 1910 by David H. Conlon; digital image, Ancestry.com.
 1 NOTE Census; 1910-05-11; Sharon, Mercer County, Pennsylvania; on the family website at /source/Census/Fallon/US_census_1910_Sharon_Dalzell_household
 1 REFN US_census_1910_Sharon_Dalzell_household
-0 @S282@ SOUR
+0 @S283@ SOUR
 1 TITL Anna Fallon death 1896
 1 TEXT Register of Deaths, Preston County, West Virginia, F page 16, line 2, death of Anna Fallen, 16 November 1896, Rowlesburg; FamilySearch film 827559, DGS 004229115, image 86; index entry 1:1:NMRF-JVB; A
 2 CONC ncestry collection 2568, record 1579457.
 1 NOTE Vital Record; 1896-11-16; Rowlesburg, Preston County, West Virginia; on the family website at /source/Vital_Records/Fallon/Anna_Fallon_death_1896
 1 REFN Anna_Fallon_death_1896
-0 @S283@ SOUR
+0 @S284@ SOUR
 1 TITL Clara Stoner McKenzie death 1934
 1 TEXT Ohio Department of Health, death certificate file no. 25163 (1934), registered no. 642, registration district 735, Clara Agnes Mckenzie, Youngstown, Mahoning County; FamilySearch ark:/61903/1:1:X6Q1-F
 2 CONC C4, image 3:1:S3HY-DYV9-8RV.
 1 NOTE Vital Record; 1934-04-25; Youngstown, Mahoning County, Ohio; on the family website at /source/Vital_Records/Fallon/Clara_Stoner_McKenzie_death_1934
 1 REFN Clara_Stoner_McKenzie_death_1934
-0 @S284@ SOUR
+0 @S285@ SOUR
 1 TITL Margaret Swope Stoner obituary 1911
 1 TEXT “Mrs. A. J. Stoner,” The Republic (Meyersdale, Pennsylvania), 16 February 1911, page 5; Newspapers.com image 296946273.
 1 NOTE Obituary; 1911-02-16; Meyersdale, Somerset County, Pennsylvania; on the family website at /source/Newspaper/Fallon/Margaret_Swope_Stoner_obituary_1911
 1 REFN Margaret_Swope_Stoner_obituary_1911
-0 @S285@ SOUR
+0 @S286@ SOUR
 1 TITL US census 1860 Larimer Stoner household
 1 TEXT 1860 U.S. census, Somerset County, Pennsylvania, population schedule, Larimer Township, post office Berlin, page 268, dwelling 744, Andrew J. Stoner household; NARA microfilm M653 roll 1183; Ancestr
 2 CONC y collection 7667, record 4982405. With the same household in 1870: Greenville Township, post office Wellersburg, page 308, dwelling 15, family 16, enumerated 13 July 1870; M593 roll 1452; Ancestry co
 2 CONC llection 7163, record 3693622.
 1 NOTE Census; 1860-08-01; Larimer Township, Somerset County, Pennsylvania; on the family website at /source/Census/Fallon/US_census_1860_Larimer_Stoner_household
 1 REFN US_census_1860_Larimer_Stoner_household
-0 @S286@ SOUR
+0 @S287@ SOUR
 1 TITL Mary A Hice death 1921
 1 TEXT Pennsylvania Department of Health, Bureau of Vital Statistics, certificate of death file no. 16649 (1921), Mrs. Mary A. Hice, Du Bois, Clearfield County; Pennsylvania Historical and Museum Commission
 2 CONC ; Ancestry collection 5164, record 2064275.
 1 NOTE Vital Record; 1921-02-06; Du Bois, Clearfield County, Pennsylvania; on the family website at /source/Vital_Records/Fallon/Mary_A_Hice_death_1921
 1 REFN Mary_A_Hice_death_1921
-0 @S287@ SOUR
+0 @S288@ SOUR
 1 TITL US census 1900 DuBois Hice household
 1 TEXT 1900 U.S. census, Clearfield County, Pennsylvania, population schedule, Du Bois ward 1, enumeration district 70, sheet 22, dwelling 401, family 414, Hice household, 924 Weber Avenue; NARA microfilm ro
 2 CONC ll 1396; Ancestry collection 7602, record 46379339.
 1 NOTE Census; 1900-06-01; Du Bois, Clearfield County, Pennsylvania; on the family website at /source/Census/Fallon/US_census_1900_DuBois_Hice_household
 1 REFN US_census_1900_DuBois_Hice_household
-0 @S288@ SOUR
+0 @S289@ SOUR
 1 TITL Shank Seitz marriage 1879
 1 TEXT Elkhart County, Indiana, marriage licence and return, book 3, page 307, Augustus Shank and Minnie Seitz, licence 23 October 1879, married 26 October 1879; FamilySearch ark:/61903/1:1:XXBW-2JW, image 3
 2 CONC :1:939Z-BF97-MF.
 1 NOTE Vital Record; 1879-10-26; Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/Shank_Seitz_marriage_1879
 1 REFN Shank_Seitz_marriage_1879
-0 @S289@ SOUR
+0 @S290@ SOUR
 1 TITL Augustus Shank memorial
 1 TEXT Find a Grave memorial 75093780 for Augustus Shank, Yellow Creek Brick Cemetery, Elkhart County, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Moyer/Augustus_Shank_memorial
 1 REFN Augustus_Shank_memorial
-0 @S290@ SOUR
+0 @S291@ SOUR
 1 TITL Daniel F Moyer death certificate 1934
 1 TEXT Indiana, Certificate of Death, Registered No. 34323, Local 115, for Daniel F. Moyer; Indiana Archives and Records Administration, via Ancestry collection 60716, 1934, Roll 11, image 44494_351253-01328
 2 CONC .
 1 NOTE Vital Record; 1934-11-18; Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/Daniel_F_Moyer_death_certificate_1934
 1 REFN Daniel_F_Moyer_death_certificate_1934
-0 @S291@ SOUR
+0 @S292@ SOUR
 1 TITL Daniel F Moyer memorial
 1 TEXT Find a Grave memorial 56850194 for Daniel F Moyer, Yellow Creek Brick Cemetery, Elkhart County, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Moyer/Daniel_F_Moyer_memorial
 1 REFN Daniel_F_Moyer_memorial
-0 @S292@ SOUR
+0 @S293@ SOUR
 1 TITL Weaver 1916 Elkhart County Abraham H Moyer
 1 TEXT Abraham H. Moyer, in Abraham E. Weaver, A Standard History of Elkhart County, Indiana, volume II, pages 500-502. Chicago and New York, American Historical Society, 1916.
 1 NOTE Book; 1916; Elkhart County, Indiana; on the family website at /source/Archive/Moyer/Weaver_1916_Elkhart_County_Abraham_H_Moyer
 1 REFN Weaver_1916_Elkhart_County_Abraham_H_Moyer
-0 @S293@ SOUR
+0 @S294@ SOUR
 1 TITL US census 1860 Harrison George Moyer household
 1 TEXT 1860 U.S. census, Elkhart County, Indiana, population schedule, Harrison Township, page 93, dwelling and family 668, lines 34–38, George Moyer household; enumerated 24 July 1860 by C. S. Hascall, assi
 2 CONC stant marshal.
 1 NOTE Census; 1860-07-24; Harrison Township, Elkhart County, Indiana; on the family website at /source/Census/Moyer/US_census_1860_Harrison_George_Moyer_household
 1 REFN US_census_1860_Harrison_George_Moyer_household
-0 @S294@ SOUR
+0 @S295@ SOUR
 1 TITL Solomon Culp estate 1891
 1 TEXT Elkhart County, Indiana, Circuit Court probate, estate of Solomon Culp, case 813: renunciation of Anna Culp, widow, dated 26 October 1891, witnessed by D. F. Moyer; application for administration file
 2 CONC d 28 October 1891, Harry S. Chester, Clerk; receipt of Smeltzer & Wagner, Wakarusa, 24 November 1891; FamilySearch film 9045, images 1209, 1210, 1266.
 1 NOTE Will & Probate; 1891-10-26; Olive Township, Elkhart County, Indiana; on the family website at /source/Legal/Moyer/Solomon_Culp_estate_1891
 1 REFN Solomon_Culp_estate_1891
-0 @S295@ SOUR
+0 @S296@ SOUR
 1 TITL Daniel F Moyer portrait c1910
 1 TEXT Sepia photographic portrait of Daniel F. Moyer, Elkhart County, Indiana, about 1905-18; cropped from a larger print. Family photograph supplied by Scott Garcia, 29 December 2026.
 1 NOTE Portrait; bet 1905 and 1918; on the family website at /source/Photos/Moyer/Daniel_F_Moyer_portrait_c1910
 1 REFN Daniel_F_Moyer_portrait_c1910
-0 @S296@ SOUR
+0 @S297@ SOUR
 1 TITL Mary Metzler Loucks death certificate 1919
 1 TEXT Indiana State Board of Health, certificate of death no. 30747, registered no. 1869, Mary Loucks, died 3 October 1919, Olive Township, Elkhart County; filed 4 October 1919.
 1 NOTE Vital Record; 1919-10-03; Olive Township, Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/Mary_Metzler_Loucks_death_certificate_1919
 1 REFN Mary_Metzler_Loucks_death_certificate_1919
-0 @S297@ SOUR
+0 @S298@ SOUR
 1 TITL Peter Loucks memorial
 1 TEXT Find a Grave memorial 33214431 for Peter Loucks, Yellow Creek Frame Cemetery, Elkhart County, Indiana.
 1 NOTE Gravestone; on the family website at /source/Archive/Moyer/Peter_Loucks_memorial
 1 REFN Peter_Loucks_memorial
-0 @S298@ SOUR
+0 @S299@ SOUR
 1 TITL US census 1920 Olive Solomon Moyer household
 1 TEXT 1920 U.S. census, Elkhart County, Indiana, population schedule, Olive Township, supervisor's district 13, enumeration district 31, sheet 4B, dwelling 77, family 81, lines 83–85, Solomon Moyer househol
 2 CONC d; enumerated 17, 19, 20 and 23 January 1920 by Willis Eby.
 1 NOTE Census; 1920-01-20; Olive Township, Elkhart County, Indiana; on the family website at /source/Census/Moyer/US_census_1920_Olive_Solomon_Moyer_household
 1 REFN US_census_1920_Olive_Solomon_Moyer_household
-0 @S299@ SOUR
+0 @S300@ SOUR
 1 TITL David Metzler guardianship 1887
 1 TEXT Elkhart County, Indiana, Circuit Court probate packet, estate of David Metzler (1887), guardian's bond of Noah Metzler for Jesse S. Metzler, sealed 20 December 1887 and approved 23 December 1887 by Da
 2 CONC niel Zook, Clerk; with receipt of Elizabeth Metzler, Wakarusa, 10 January 1888; FamilySearch film 007666252, images 673, 678, 688.
 1 NOTE Will & Probate; 1887-12-20; Wakarusa, Elkhart County, Indiana; on the family website at /source/Legal/Moyer/David_Metzler_guardianship_1887
 1 REFN David_Metzler_guardianship_1887
-0 @S300@ SOUR
+0 @S301@ SOUR
 1 TITL Magdalena Culp death certificate 1935
 1 TEXT Indiana, Certificate of Death, Registered No. 4437, Local 1234, for Magdalena (Culp) Moyer; Indiana Archives and Records Administration, via Ancestry collection 60716, 1935, Roll 02, image 45232_35616
 2 CONC 6-01441.
 1 NOTE Vital Record; 1935-02-15; Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/Magdalena_Culp_death_certificate_1935
 1 REFN Magdalena_Culp_death_certificate_1935
-0 @S301@ SOUR
+0 @S302@ SOUR
 1 TITL Anna Holderman Jones death certificate 1903
 1 TEXT Indiana State Board of Health, certificate of death no. 245, Ann Jones, died 22 April 1903, Olive Township, Elkhart County.
 1 NOTE Vital Record; 1903-04-22; Wakarusa, Olive Township, Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/Anna_Holderman_Jones_death_certificate_1903
 1 REFN Anna_Holderman_Jones_death_certificate_1903
-0 @S302@ SOUR
+0 @S303@ SOUR
 1 TITL Magdalena Culp portrait c1918
 1 TEXT Sepia photographic portrait of Magdalena Culp, Elkhart County, Indiana, about 1912-25; cropped close to the face. Family photograph supplied by Scott Garcia, 29 December 2026.
 1 NOTE Portrait; bet 1912 and 1925; on the family website at /source/Photos/Moyer/Magdalena_Culp_portrait_c1918
 1 REFN Magdalena_Culp_portrait_c1918
-0 @S303@ SOUR
+0 @S304@ SOUR
 1 TITL Schrock Garber marriage 1879
 1 TEXT Elkhart County, Indiana, marriage licence and return, book 5, page 299, Valentine Schrock and Mary A. Garber, licence 29 September 1879, married 30 September 1879; FamilySearch ark:/61903/1:1:XXBW-2QD
 2 CONC , image 3:1:939Z-BF9Q-XC.
 1 NOTE Vital Record; 1879-09-30; Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/Schrock_Garber_marriage_1879
 1 REFN Schrock_Garber_marriage_1879
-0 @S304@ SOUR
+0 @S305@ SOUR
 1 TITL Mary A Schrock death certificate 1933
 1 TEXT Indiana State Board of Health, Division of Vital Statistics, standard certificate of death, local no. 20309, registered no. 1412, Mary A. Schrock, died 23 July 1933, Harrison Township, Elkhart County
 2 CONC ; informant Frank Schrock of Foraker; digital image, Ancestry.com, accessed 2026-12-25.
 1 NOTE Vital Record; 1933-07-23; Harrison Township, Elkhart County, Indiana; on the family website at /source/Vital_Records/Moyer/Mary_A_Schrock_death_certificate_1933
 1 REFN Mary_A_Schrock_death_certificate_1933
-0 @S305@ SOUR
-1 TITL Mary Garber memorial
-1 TEXT Find a Grave memorial 74989757 for Mary Garber, Yellow Creek Brick Cemetery, Elkhart County, Indiana.
-1 NOTE Gravestone; on the family website at /source/Archive/Moyer/Mary_Garber_memorial
-1 REFN Mary_Garber_memorial
 0 @S306@ SOUR
 1 TITL Valentine Schrock memorial
 1 TEXT Find a Grave memorial 74989769 for Valentine Schrock, Yellow Creek Brick Cemetery, Elkhart County, Indiana.

@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-29 from the family-history website. 292 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-30 from the family-history website. 292 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -602,6 +602,7 @@ Vital information:
 - Full Name: Josephine O'Leary
 - Born: 17 September 1903, Garrett, Somerset County, Pennsylvania
 - Died: 20 November 1982, Good Samaritan Medical Center, Phoenix, Arizona
+- Burial: Greenwood Memory Lawn Cemetery, Phoenix, Maricopa County, Arizona
 - Father: Thomas R. O'Leary
 - Mother: Margaret Mary McKenzie
 - Spouse: Regis Fallon
@@ -647,6 +648,7 @@ Vital information:
 - Full Name: Regis Fallon
 - Born: 16 February 1904, McKees Rocks, Allegheny County, Pennsylvania
 - Died: 7 March 1990
+- Burial: Greenwood Memory Lawn Cemetery, Phoenix, Maricopa County, Arizona
 - Father: Thomas Fallon
 - Mother: Anna O'Neill
 - Spouse: Josephine O'Leary
@@ -989,11 +991,11 @@ Vital information:
 
 She married twice and buried or lost a husband young.
 
-She was eighteen in the spring of 1910, born in Arizona to parents who had both come from Mexico, and she had been married three years — so married at about fifteen. Two children had been born to her and both were living: Rosalio, two, and Ernesto, five months. The household was her father's, at Winkelman on the Gila, and her husband Mercedes Garcia was more than twice her age.
+**In the spring of 1910 she was twenty-one, not eighteen as the enumerator wrote**, and she had been married three years — so **married at about eighteen**, in 1907. Two children had been born to her and both were living: Rosalio, two, and Ernesto, five months. The household was her father's, at Winkelman on the Gila, and her husband Mercedes Garcia was more than twice her age.
 
 Her surname is what identified her son. He carried **Escalante** as his middle name for the rest of his life, in the Spanish way, and it is hers.
 
-By 1930 she was at **Superior**, married to **Felix Chaves** and with four more children, the youngest a month old; Ernesto, twenty, was still in the house as his stepson. Her age there makes her forty-two and so born about 1888, four years adrift from the 1910 reading, which is ordinary.
+By 1930 she was at **Superior**, married to **Felix Chaves** and with four more children, the youngest a month old; Ernesto, twenty, was still in the house as his stepson. **Her age there makes her forty-two and so born about 1888, which is what the 1900 census said outright thirty years before** — the 1910 reading is the odd one out, not these two.
 
 ## Maria Ledesma
 
@@ -1333,11 +1335,11 @@ Vital information:
 - Mother: Mary Garber
 - Spouse: Edward C Shank (m. 31 October 1903, Elkhart County)
 
-She was born in Harrison Township in January 1887, the fourth of the nine children of Valentine Schrock and Mary Garber, all nine of whom were still living when the census taker called in June 1900. She was thirteen then and at school, and had been for five months of the year.
+She was born in Harrison Township in January 1887, **the fifth of the seven children** of Valentine Schrock and Mary Garber. **Her mother was entered in June 1900 as having borne seven and lost one**, and the six living were all at home — the one missing being an elder Valentine. She was thirteen then and at school, and had been for five months of the year.
 
 **She died on the night of Thursday 17 September 1964 at Elkhart General Hospital, aged seventy-seven**, and was buried from the **Bethel United Missionary Church** north-east of Wakarusa, where she was a member. The same two ministers, Forrest Shuck and D. A. Yoder, buried her husband four years later.
 
-**Three of her eight brothers and sisters outlived her**, and her obituary names them: **Charles Schrock**, **Victor Schrock** and **Mrs. Sadie Drake**, all of Elkhart County. None of the three is anywhere else in this vault, and they are the nearest unexplored relatives on the Schrock side.
+**Three of her six brothers and sisters outlived her**, and her obituary names them: **Charles Schrock**, **Victor Schrock** and **Mrs. Sadie Drake**, all of Elkhart County. **All three are on their mother’s page**, with full names and death years that confirm the roster: Charles A. Schrock died in 1966, Victor Eugene Schrock in 1965, and Sadie Belle Schrock in 1967 — **each of them after Esther**. **None of the three has a page**, and they remain the nearest unworked relatives on the Schrock side.
 
 ## George B. Moyer
 
@@ -2636,7 +2638,13 @@ Vital information:
 - Mother: Unknown Wife of William S. Chenoweth
 - Spouse: Jesse Martindale
 
-_Biography not yet written._
+Almost everything known of her is cut on two stones and one will, and none of the three was written by her.
+
+She was born in **Virginia on 3 September 1802** and died on **23 August 1871**, **eleven days short of sixty-nine**, and lies in **Jacoby Cemetery** in Ohio beside **Jesse Martindale**, her husband. Her son **George Bean Martindale** is the line that reaches this family, and he is buried away from both of them, at Rochester.
+
+**Her father is probable, not proved, and the reason is a will that does not name her.** William Chenoweth of Warren County, Ohio signed one on 15 April 1816 naming four daughters — Nancy Miller, Hannah Dunham, Sarah and Mary — and Barbara, thirteen that spring and unmarried, is not among them. **Whether that testator is her father is a question with a decidable answer**, and it is set out below.
+
+**No record in this vault was made in her own lifetime except the will**, and the will may not be about her family at all.
 
 ## Catherine Archbold
 
