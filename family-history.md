@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-29 from the family-history website. 291 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 292 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -119,6 +119,28 @@ He died on 14 August 1990, aged 52, and was buried at Fairview Cemetery in the t
 **By then he was in the Air Force**, and the affidavit says which part of it. Where the form asks what town he is a resident of, he has written in his own hand **29th Air Div. — Malmstrom A.F.B. Montana**, and signed it *Ernest D. Garcia*. Hers on the same sheet is her parents’ house at 3220 W. Polk. The *Republic* printed the base in its list of licences the next morning, setting it *Malstrom*.
 
 **This is the thread that leads to Iowa.** Their son was born at **Sioux City** in April 1962, which no family account has ever explained. The 29th Air Division was an Air Defense Command formation, and the **Sioux City Air Defense Sector passed to the 29th on 1 July 1961** — nine months before the birth. An airman following his own division to a new sector is the ordinary reason a Phoenix couple were in Iowa. **It is inference**: no record here places him at Sioux City, and the division’s own lineage is reported inconsistently. But it is the first explanation the evidence has offered, and his service file would confirm or kill it in a line.
+
+## Joseph Daniel Dominguez
+
+ID: Joseph_Daniel_Dominguez_1941 · Born: abt 1941 · Died: 1994-10-27 · Branch: Garcia · Gen: 2 · Region: CA
+Mother: Mary Padilla (Mary_Padilla)
+Confidence: confirmed
+Summary: The eldest of the seven children of Mary Padilla and Jess L. Dominguez; a construction manager in Santa Clara County
+
+Vital information:
+- Full Name: Joseph Daniel Dominguez
+- Born: about 1941
+- Died: 27 October 1994, Mountain View, Santa Clara County, California
+- Burial: Gate of Heaven Cemetery, Los Altos, Santa Clara County, California
+- Mother: Mary Padilla
+- Spouse: Lynne Dominguez
+- Occupation: Construction manager for Summerhill Homes of Palo Alto
+
+The **eldest of the seven children** of Mary Padilla and Jess L. Dominguez, born about 1941 — almost certainly in Arizona, where his mother was living at Superior in 1940, the year before he was born. **He is necessarily absent from that schedule**, and no record in this vault states his birthplace in words. **He was two when the family left for California**, and he lived there the remaining fifty-one years of his life.
+
+**He is the only one of his generation this vault can see growing up.** A studio photograph of about 1945 shows him at four or five with his brother Jess and his sister Irene; he is one of the children at the McKinley monument in San Jose in 1948; and about 1959, in cap and gown, he sent his graduation portrait to his aunt at Superior — the pencil on it begins *Aunt Helen*, read off the print by Scott Garcia, which is how we know his brother was not the only nephew to send one.
+
+**He died at Mountain View on 27 October 1994, aged fifty-three**, a construction manager for Summerhill Homes of Palo Alto, and was buried at Gate of Heaven Cemetery in Los Altos. He left a wife, **Lynne**, and two children, **Stephanie and Mark**, none of whom appears anywhere else in this vault. **His mother outlived him by eighteen years** and her own obituary named him first among her children, as the one who had died.
 
 ## Roy Lorenzo Garcia
 
@@ -1251,14 +1273,15 @@ Summary: Of Wakarusa, Elkhart County, Indiana; a Yellow Creek Brethren churchwom
 Vital information:
 - Full Name: Clara Loucks
 - Born: 6 October 1879, Olive Township, Elkhart County, Indiana
-- Died: 15 September 1967, Goshen, Elkhart County, Indiana
+- Died: 15 September 1967, Elkhart, Elkhart County, Indiana
 - Burial: Olive Cemetery, Wakarusa, Elkhart County, Indiana
 - Father: John Loucks
 - Mother: Mary Metzler
 - Spouse: George B. Moyer (m. 2 August 1901 or 1902)
+- Residence: Goshen Rt. 4, Elkhart County, Indiana
 - Faith: Yellow Creek Brethren Church; buried from the Olive Mennonite Church
 
-Clara Loucks was born in Olive Township, Elkhart County, in October 1879, a daughter of John Loucks’s second marriage, and married George B. Moyer at Wakarusa on 2 August 1902. They had four children, of whom only Howard was known to this tree until her husband’s obituary was read.
+Clara Loucks was born in Olive Township, Elkhart County, in October 1879, a daughter of John Loucks’s second marriage, and married George B. Moyer at Wakarusa on 2 August 1901 or 1902 — the records differ and the census leans to 1901. They had four children, of whom only Howard was known to this tree until her husband’s obituary was read.
 
 The eldest was **Cleo**, born a year after the wedding, and for a while this vault did not know her name: her father’s obituary printed her as *Mrs Curtis Hoover of Goshen* and nothing else. She is six years old in the 1910 census, with Howard beside her at two and the column for children born and living reading two and two. She died at Goshen in 1983, aged seventy-nine.
 
@@ -2690,7 +2713,7 @@ Summary: Mother of twelve in Union Township, Fulton County, Indiana
 
 Vital information:
 - Full Name: Dorcas Marteney
-- Born: 26 December 1830, West Virginia
+- Born: 26 December 1830, Virginia, in territory that became West Virginia in 1863
 - Died: 17 September 1892, Indiana
 - Burial: Kewanna Citizens IOOF Cemetery, Fulton County, Indiana
 - Spouse: John C. Hudkins
@@ -2780,14 +2803,14 @@ Summary: County commissioner of Fulton County, Indiana; father of twelve
 
 Vital information:
 - Full Name: John C. Hudkins
-- Born: 30 December 1829, West Virginia
+- Born: 30 December 1829, Virginia, in territory that became West Virginia in 1863
 - Died: 22 December 1896, Baroda, Berrien County, Michigan
 - Burial: Kewanna Citizens IOOF Cemetery, Fulton County, Indiana
 - Father: Bennet Hudkins
 - Mother: Sarah Anglin
 - Spouse: Dorcas Marteney
 
-John C. Hudkins came to Fulton County about 1856 and settled in Union Township, where he served as county commissioner. He and his wife Dorcas Marteney had twelve children, of whom four were living at his death. In December 1896 he went up to Baroda, Michigan, to nurse his sick brother Felix, took ill himself with the kidney complaint that had troubled him for years, and died there on the Tuesday, aged 67.
+John C. Hudkins came to Fulton County about 1856 and settled in Union Township, where he served as county commissioner. He and his wife Dorcas Marteney had twelve children, of whom four were living at his death. In December 1896 he went up to Baroda, Michigan, to nurse his sick brother Felix, took ill himself with the kidney complaint that had troubled him for years, and died there on the Tuesday. **The notice called him sixty-seven; he was sixty-six**, and died eight days short of that birthday.
 
 ## John Frauhiger
 

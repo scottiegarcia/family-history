@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-29 from the family-history website. 291 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-29 from the family-history website. 292 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -40,6 +40,7 @@ How to read it:
 | Diana_Gloria_Garcia | Diana Gloria Garcia | F | 1942-08-31 | 1942-11-05 | Garcia | 2 |  | AZ | Ernesto_Escalante_Garcia | Helen_Inocencia_Padilla | confirmed | Born and died at Superior in 1942, aged nine weeks; sister of Ernesto David Garcia |
 | Ernesto_David_Garcia | Ernesto David Garcia | M | 1937-10-14 | 1990-08-14 | Garcia | 2 | yes | AZ | Ernesto_Escalante_Garcia | Helen_Inocencia_Padilla | confirmed | Born and buried at the copper-mining town of Superior, Arizona; died in 1990, aged fifty-two |
 | Jeanette_Garcia | Helen Jeanette Garcia | F | (private) | (private) | Garcia | 2 |  |  | Ernesto_Escalante_Garcia | Helen_Inocencia_Padilla |  |  |
+| Joseph_Daniel_Dominguez_1941 | Joseph Daniel Dominguez | M | abt 1941 | 1994-10-27 | Garcia | 2 |  | CA |  | Mary_Padilla | confirmed | The eldest of the seven children of Mary Padilla and Jess L. Dominguez; a construction manager in Santa Clara County |
 | Roy_Lorenzo_Garcia | Roy Lorenzo Garcia | M | 1940-12-13 | 1989-12-15 | Garcia | 2 |  | AZ | Ernesto_Escalante_Garcia | Helen_Inocencia_Padilla | confirmed | Born at Superior in 1940 and died in 1989; brother of Ernesto David Garcia |
 | JoAnn_Fallon | JoAnn Fallon | F | 1936-02-29 | 2018-03-22 | Fallon | 2 | yes | OH → AZ | Regis_Fallon | Josephine_O_Leary | confirmed | Schoolteacher in the Isaac School District, Phoenix, for thirty years |
 | Patricia_Fallon | Mary Patricia Fallon | F | 1928-01-30 | 2005-04-18 | Fallon | 2 |  | OH → AZ | Regis_Fallon | Josephine_O_Leary | confirmed | Nurse at Phoenix; eldest of Regis and Josephine Fallon's three children, and JoAnn Garcia's sister |
