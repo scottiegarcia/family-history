@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-30 from the family-history website. 300 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-31 from the family-history website. 308 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -42,6 +42,7 @@ How to read it:
 | Jeanette_Garcia | Helen Jeanette Garcia | F | (private) | (private) | Garcia | 2 |  |  | Ernesto_Escalante_Garcia | Helen_Inocencia_Padilla |  |  |
 | Joseph_Daniel_Dominguez_1941 | Joseph Daniel Dominguez | M | abt 1941 | 1994-10-27 | Garcia | 2 |  | CA |  | Mary_Padilla | confirmed | The eldest of the seven children of Mary Padilla and Jess L. Dominguez; a construction manager in Santa Clara County |
 | Roy_Lorenzo_Garcia | Roy Lorenzo Garcia | M | 1940-12-13 | 1989-12-15 | Garcia | 2 |  | AZ | Ernesto_Escalante_Garcia | Helen_Inocencia_Padilla | confirmed | Born at Superior in 1940 and died in 1989; brother of Ernesto David Garcia |
+| Male_Infant_Fallon_1932 | Infant Fallon | M | 1932-10-02 | 1932-10-03 | Fallon | 2 |  | OH | Regis_Fallon | Josephine_O_Leary | confirmed | Born on a Sunday and buried on the Monday, without a given name |
 | JoAnn_Fallon | JoAnn Fallon | F | 1936-02-29 | 2018-03-22 | Fallon | 2 | yes | OH → AZ | Regis_Fallon | Josephine_O_Leary | confirmed | Schoolteacher in the Isaac School District, Phoenix, for thirty years |
 | Patricia_Fallon | Mary Patricia Fallon | F | 1928-01-30 | 2005-04-18 | Fallon | 2 |  | OH → AZ | Regis_Fallon | Josephine_O_Leary | confirmed | Nurse at Phoenix; eldest of Regis and Josephine Fallon's three children, and JoAnn Garcia's sister |
 | Thomas_Fallon | Thomas James Fallon | M | 1930-02-06 | 2001-12-17 | Fallon | 2 |  | OH → AZ | Regis_Fallon | Josephine_O_Leary | confirmed | Teacher and assistant principal in the Isaac School District at Phoenix; the only son of Regis and Josephine Fallon |
@@ -50,9 +51,9 @@ How to read it:
 | Loren_Keith_Moyer | Loren Keith Moyer | M | 1926-06-13 | 2014 | Moyer | 2 |  | IN → OH | Howard_H_Moyer | Audrey_M_Shank | probable | The eldest of the four; at Toledo by 1956 |
 | Marilyn_Jean_Moyer | Marilyn Jean Moyer | F | 1928-01-14 | 2012-08-20 | Moyer | 2 |  | IN | Howard_H_Moyer | Audrey_M_Shank | probable | The only daughter; married Kenneth D. Mattern |
 | Clara_Leann_Hudkins | Clara Leann Hudkins | F | (private) | (private) | Hudkins | 2 | yes |  | Walter_D_Hudkins | Lucille_Mae_Frauhiger |  |  |
-| Kenneth_F_Hudkins | Kenneth F Hudkins | M | 1939-10-13 | 2008-02-26 | Hudkins | 2 |  | IN | Walter_D_Hudkins | Lucille_Mae_Frauhiger | probable | The youngest of the three; known as Kenny |
+| Kenneth_F_Hudkins | Kenneth F Hudkins | M | 1939-10-13 | 2008-02-26 | Hudkins | 2 |  | IN | Walter_D_Hudkins | Lucille_Mae_Frauhiger | confirmed | Elkhart patrolman, heavy scorer in the police league, and realty broker |
 | Walter_J_Hudkins | Walter J Hudkins | M | 1938-08-26 | 2026-03-17 | Hudkins | 2 |  | IN → MI | Walter_D_Hudkins | Lucille_Mae_Frauhiger | confirmed | A tool and die maker for forty-five years; he outlived his wife by twenty-four days |
-| Antonio_Daniel_Martinez | Antonio Daniel Martinez | M | 1938-06-13 | 2001-01-20 | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | probable | Half-brother of Helen Padilla; born at Superior, Arizona, in 1938 |
+| Antonio_Daniel_Martinez | Antonio Daniel Martinez | M | 1938-06-13 | 2001-01-20 | Garcia | 3 |  |  | Ventura_Ribera_Martinez | Consuelo_Ledesma | probable | Half-brother of Helen Padilla; born at Superior, Arizona, in 1938 |
 | Carmen_Martinez | Carmen Martinez | F | 1930-10-12 | 1972-08-18 | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | probable | Truant officer for the Pinal County School District; half-sister of Helen Padilla |
 | Consuelo_Martinez_1933 | Consuelo Martinez | F | 1933-11-29 |  | Garcia | 3 |  | AZ | Ventura_Ribera_Martinez | Consuelo_Ledesma | confirmed | A daughter of Ventura Martinez and Consuelo Ledesma, named for her mother, and living at Superior as Mrs. Connie Ruiz in 1970 |
 | Ernesto_Escalante_Garcia | Ernesto Escalante Garcia | M | 1909-09-16 | 2006-06-12 | Garcia | 3 | yes | AZ | Mercedes_Garcia | Maria_Escalante | confirmed | Miner in the copper mine at Superior, Arizona; born at Mammoth in 1909, died in California in 2006 |
@@ -73,6 +74,7 @@ How to read it:
 | Bernice_Moyer | Bernice Moyer | F | aft 1910 |  | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | probable | Named in print four times across forty-one years, and never with a date |
 | Cleo_Marie_Moyer | Cleo Marie Moyer | F | 1903-08-21 | 1983-07-13 | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | confirmed | Eldest of the four children of George B. Moyer and Clara Loucks; Howard's elder sister |
 | Howard_H_Moyer | Howard H Moyer | M | 1907-12-18 | 1993-03-18 | Moyer | 3 | yes | IN | George_B_Moyer | Clara_Loucks | confirmed | Builder at Wakarusa, Indiana, of Moyer & Son Construction |
+| Lowell_H_Shank | Lowell H. Shank | M |  |  | Moyer | 3 |  | IN | Edward_C_Shank | Esther_E_Schrock | confirmed | Edward and Esther Shank’s only son; of Elkhart, and the last of the four |
 | Lowell_W_Moyer | Lowell W. Moyer | M | 1912-09-19 | 1977-11-04 | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | confirmed | A Uniroyal man and a farmer who retired six weeks before he died |
 | Lucille_Mae_Frauhiger | Lucille Mae Frauhiger | F | 1915-03-21 | 2014-04-22 | Hudkins | 3 | yes | IN | Noah_Fred_Frauhiger | Estina_Catherine_Yarger | confirmed | Lived to ninety-nine; married three times, the last of them in 1968 |
 | Walter_D_Hudkins | Walter D. Hudkins | M | 1909-05-15 | 1979-01-14 | Hudkins | 3 | yes | IN → IL | John_C_Hudkins_1878 | Clara_D_Martindale | confirmed | Of Kewanna, Indiana; retired from the Andy Frain company in Chicago |
@@ -90,13 +92,19 @@ How to read it:
 | Anna_O_Neill | Anna O'Neill | F | 1866-05-15 | 1951-06-02 | Fallon | 4 | yes | NY → OH | Moses_O_Neill | Anna_McHugh | probable | Born at Buffalo, New York, in 1866; twice married, widowed in 1912, of Youngstown, Ohio |
 | Anne_Fallon_1864 | Anne Fallon | F | abt 1864 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A daughter of Patrick Fallon and Anne Gannon, whose birthplace changes between the two censuses |
 | Bridget_Fallon | Bridget Fallon | F | abt 1858 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | The eldest child of Patrick Fallon and Anne Gannon, born in Ireland and gone from the household by 1880 |
+| Hugh_O_Neill | Hugh O'Neill | M | abt 1877 |  | Fallon | 4 |  | PA | Moses_O_Neill | Anna_McHugh | probable | A steel roller who boarded with his widowed mother at twenty-six |
 | John_Fallon | John Fallon | M | abt 1867 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A son of Patrick Fallon and Anne Gannon, two years older than Thomas, and the likeliest source of an error on Thomas's death certificate |
+| John_O_Neill | John O'Neill | M | abt 1877 |  | Fallon | 4 |  | PA | Moses_O_Neill | Anna_McHugh | probable | Three years old in 1880, entered at the same age as his brother Hugh |
+| Laura_O_Neill | Laura O'Neill | F | abt 1872 |  | Fallon | 4 |  | PA | Moses_O_Neill | Anna_McHugh | probable | Married at eighteen, and the consent her marriage needed is what proves her parents |
 | Margaret_Fallon | Margaret Fallon | F | abt 1874 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | The youngest child of Patrick Fallon and Anne Gannon, born in West Virginia |
 | Margaret_M_McKenzie | Margaret Mary McKenzie | F | 1870-06-21 | 1933-08-11 | Fallon | 4 | yes | PA → OH | Samuel_McKenzie | Clara_Stoner | probable | Widowed at twenty-eight and married again at thirty-two; mother of Josephine, and of a Lenhart son before that |
 | Mary_Fallon | Mary Fallon | F | abt 1860 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A daughter of Patrick Fallon and Anne Gannon, born in Ireland and the eldest still at home in 1880 |
+| Mary_O_Neill | Mary O'Neill | F | abt 1868 |  | Fallon | 4 |  | PA | Moses_O_Neill | Anna_McHugh | probable | Twelve in 1880, and the first of the children born in Pennsylvania |
 | Michael_Fallon | Michael Fallon | M | 1871-09-17 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A son of Patrick Fallon and Anne Gannon, and the only one of the seven with a birth record |
+| Mike_O_Neill | Mike O'Neill | M | abt 1879 |  | Fallon | 4 |  | PA | Moses_O_Neill | Anna_McHugh | probable | The baby of the house in 1880, and nothing after it |
 | Thomas_Fallon_1871 | Thomas Fallon | M | abt 1869 | 1912-10-28 | Fallon | 4 | yes | WV → PA → OH | Patrick_Fallon | Anne_Gannon | confirmed | Railroader, born in West Virginia about 1870 to Irish parents; died at Youngstown, Ohio, in 1912 |
 | Thomas_R_O_Leary | Thomas R. O'Leary | M | 1869-08-27 | 1936-05-21 | Fallon | 4 | yes | PA → OH | Thomas_O_Leary_Sr | Hanora_O_Leary | probable | A Garrett, Pennsylvania coal miner who moved his family to Youngstown |
+| William_O_Neill | William O'Neill | M | abt 1871 |  | Fallon | 4 |  | PA | Moses_O_Neill | Anna_McHugh | probable | Nine years old at Sharon in 1880, and not traced since |
 | Charles_A_Schrock | Charles A. Schrock | M | 1892-01-06 | 1966-04-09 | Moyer | 4 |  | IN | Valentine_Schrock | Mary_Garber | confirmed | A farmer who made maple sugar at Five Points for thirty-five years |
 | Clara_Loucks | Clara Loucks | F | 1879-10-06 | 1967-09-15 | Moyer | 4 | yes | IN | John_Loucks | Mary_Metzler | probable | Of Wakarusa, Elkhart County, Indiana; a Yellow Creek Brethren churchwoman who outlived her husband by five years |
 | Edward_C_Shank | Edward C Shank | M | 1882-09-07 | 1968-05-15 | Moyer | 4 | yes | IN | Augustus_Shank | Minnie_Seitz | probable | Farmer and dairy employee of Harrison Township, Elkhart County |
@@ -170,7 +178,7 @@ How to read it:
 | Sarah_Caroline_Humrichouse | Sarah Caroline Humrichouse | F | 1836-10-07 | 1896-03-31 | Moyer | 6 | yes | PA → IN |  |  | probable | Widow of Noah Shank; died of a cancer of the stomach at fifty-nine |
 | Sarah_Lehman | Sarah Lehman | F | 1835-09-18 | 1884-07-27 | Moyer | 6 | yes | PA |  |  | uncertain | Divorced Abner Schrock while he was on war service; married Jacob Reighard |
 | Solomon_Culp | Solomon Culp | M | 1830-11-11 | 1891-10-14 | Moyer | 6 | yes | OH → IN | George_H_Culp | Magdalena_Garringer | probable | Wakarusa farmer, father of sixteen, who left a will nobody has read |
-| Barbara_Wife_of_John_Frauhiger | Barbara Ann Wife of John Frauhiger | F | abt 1825 |  | Hudkins | 6 | yes | Switzerland → OH → IN |  |  | probable | Widowed in Ohio, remarried in Indiana, and kept her five children with her |
+| Barbara_Wife_of_John_Frauhiger | Barbara Ann Neuheuser | F | abt 1825 | 1905-02-08 | Hudkins | 6 | yes | Switzerland → OH → IN |  |  | probable | Widowed in Ohio, remarried in Indiana, kept her five children, and died a widow twice over |
 | Barbara_Chenoweth | Barbara Chenoweth | F | 1802-09-03 | 1871-08-23 | Hudkins | 6 | yes | VA → OH | William_S_Chenoweth | Unknown_Wife_of_William_S_Chenoweth | probable | Daughter of the Revolutionary soldier William Chenoweth of Frederick County |
 | Catherine_Archbold | Catherine Archbold | F | 1840-12-25 | 1905-01-04 | Hudkins | 6 | yes | OH → IN |  |  | probable | Daughter of Joseph and Elwila Archbold; mother of seven |
 | Catherine_Keller | Catherine Keller | F | abt 1819 |  | Hudkins | 6 | yes | PA → IN |  |  | probable | Charles Cook's wife; could not read or write; known under two given names |

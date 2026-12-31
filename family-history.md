@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-30 from the family-history website. 300 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-31 from the family-history website. 308 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -162,6 +162,23 @@ He was born at 11.12 on the morning of 13 December 1940, at the family's house a
 
 **He took his Social Security number in Arizona in 1958**, at seventeen, so he was still in the state then and the first work of his life was Arizona work. Between that and his death thirty-one years later there is nothing here at all — no marriage, no residence, no burial. **He is the least documented of Helen’s four children**, and the only one of them who reached adulthood whose life is a blank.
 
+## Infant Fallon
+
+ID: Male_Infant_Fallon_1932 · Born: 1932-10-02 · Died: 1932-10-03 · Branch: Fallon · Gen: 2 · Region: OH
+Father: Regis Fallon (Regis_Fallon) · Mother: Josephine O'Leary (Josephine_O_Leary)
+Confidence: confirmed
+Summary: Born on a Sunday and buried on the Monday, without a given name
+
+Vital information:
+- Full Name: Infant Fallon
+- Born: 2 October 1932, Youngstown, Mahoning County, Ohio
+- Died: 3 October 1932, Youngstown, Mahoning County, Ohio
+- Burial: Calvary Cemetery, Youngstown, Mahoning County, Ohio, in the family lot
+- Father: Regis Fallon
+- Mother: Josephine O'Leary
+
+_Biography not yet written._
+
 ## JoAnn Fallon
 
 ID: JoAnn_Fallon · Born: 1936-02-29 · Died: 2018-03-22 · Branch: Fallon · Gen: 2 · Direct ancestor: yes · Region: OH → AZ
@@ -308,15 +325,19 @@ She and her husband are both in the report of her brother’s wedding in August 
 
 ID: Kenneth_F_Hudkins · Born: 1939-10-13 · Died: 2008-02-26 · Branch: Hudkins · Gen: 2 · Region: IN
 Father: Walter D. Hudkins (Walter_D_Hudkins) · Mother: Lucille Mae Frauhiger (Lucille_Mae_Frauhiger)
-Confidence: probable
-Summary: The youngest of the three; known as Kenny
+Confidence: confirmed
+Summary: Elkhart patrolman, heavy scorer in the police league, and realty broker
 
 Vital information:
 - Full Name: Kenneth F Hudkins
 - Born: 13 October 1939, Kewanna, Fulton County, Indiana
 - Died: 26 February 2008, Elkhart, Elkhart County, Indiana
+- Burial: Rice Cemetery, Elkhart, Elkhart County, Indiana
 - Father: Walter D. Hudkins
 - Mother: Lucille Mae Frauhiger
+- Spouse: Married in 1962; her name is withheld here because she may be living
+- Occupation: An Elkhart patrolman in the 1960s and a realty broker by 1977; his obituary adds basketball coach
+- Residence: 181 N. Elkhart Avenue, Elkhart, where he died
 
 The youngest of Walter and Lucille’s three children, born at Kewanna in October 1939 and ten years old at Elkhart in 1950. He was living at Elkhart in 1979, when his father died, and he died there himself in February 2008, eighteen years before his brother.
 
@@ -344,7 +365,7 @@ He was born at Kewanna in August 1938, the second of three children and a year b
 
 ## Antonio Daniel Martinez
 
-ID: Antonio_Daniel_Martinez · Born: 1938-06-13 · Died: 2001-01-20 · Branch: Garcia · Gen: 3 · Region: AZ
+ID: Antonio_Daniel_Martinez · Born: 1938-06-13 · Died: 2001-01-20 · Branch: Garcia · Gen: 3
 Father: Ventura Ribera Martinez (Ventura_Ribera_Martinez) · Mother: Consuelo Ledesma (Consuelo_Ledesma)
 Confidence: probable
 Summary: Half-brother of Helen Padilla; born at Superior, Arizona, in 1938
@@ -352,7 +373,8 @@ Summary: Half-brother of Helen Padilla; born at Superior, Arizona, in 1938
 Vital information:
 - Full Name: Antonio Daniel Martinez
 - Born: 13 June 1938, Superior, Pinal County, Arizona
-- Died: 20 January 2001
+- Died: 20 January 2001, Missouri
+- Burial: Slater City Cemetery, Slater, Saline County, Missouri
 - Father: Ventura Ribera Martinez
 - Mother: Consuelo Ledesma
 
@@ -793,6 +815,21 @@ Howard H Moyer was born at Wakarusa on 18 December 1907 to George B Moyer and hi
 
 **His parents were cousins.** George B. Moyer and Clara Loucks both descend from Christian Bergey and Gertrude Ziegler Kolb of Pennsylvania, by two lines that part four generations earlier and meet again at their marriage — third cousins once removed.Bergey cousin marriage **So this family’s Pennsylvania ancestors are counted twice in any pedigree chart drawn from Howard downwards.**
 
+## Lowell H. Shank
+
+ID: Lowell_H_Shank · Branch: Moyer · Gen: 3 · Region: IN
+Father: Edward C Shank (Edward_C_Shank) · Mother: Esther E Schrock (Esther_E_Schrock)
+Confidence: confirmed
+Summary: Edward and Esther Shank’s only son; of Elkhart, and the last of the four
+
+Vital information:
+- Full Name: Lowell H. Shank
+- Father: Edward C Shank
+- Mother: Esther E Schrock
+- Residence: Elkhart, Elkhart County, Indiana, from 1964 to 1986 at least
+
+The only son of Edward C. Shank and Esther Schrock, and brother to Audrey, who married a Crabb. He was living at Elkhart when his mother died in 1964, answered the registrar’s questions when his father died in 1968, and was still at Elkhart when his sister died in July 1986 — **the last of that family of four.**
+
 ## Lowell W. Moyer
 
 ID: Lowell_W_Moyer · Born: 1912-09-19 · Died: 1977-11-04 · Branch: Moyer · Gen: 3 · Region: IN
@@ -1152,6 +1189,23 @@ Born in **Ireland about 1858**, the eldest of the seven children of Patrick Fall
 
 She is the only one of the seven who appears in one census and not the other.
 
+## Hugh O'Neill
+
+ID: Hugh_O_Neill · Born: abt 1877 · Branch: Fallon · Gen: 4 · Region: PA
+Father: Moses O'Neill (Moses_O_Neill) · Mother: Anna McHugh (Anna_McHugh)
+Confidence: probable
+Summary: A steel roller who boarded with his widowed mother at twenty-six
+
+Vital information:
+- Full Name: Hugh O'Neill
+- Born: about 1877, Pennsylvania
+- Father: Moses O'Neill
+- Mother: Anna McHugh
+- Occupation: Roller in a steel mill at Sharon in 1903
+- Residence: Boarding at 89 North Railroad Avenue, Sharon, with his mother, in 1903
+
+_Biography not yet written._
+
 ## John Fallon
 
 ID: John_Fallon · Born: abt 1867 · Branch: Fallon · Gen: 4 · Region: WV
@@ -1170,6 +1224,38 @@ Born in **West Virginia about 1867**, the eldest of the children born after the 
 **His name may be the reason his brother’s death certificate is wrong.** When Thomas Fallon was killed at Youngstown in October 1912, the informant was **William Brice, his stepson**, who had known him about ten years. Brice gave Thomas’s father as **John Fallon** and could not give his mother’s name at all. **Two censuses give the father as Patrick, with a brother John two years Thomas’s elder.** A stepson asked at speed after a fatal accident, reaching for a name he had heard in the family, is far likelier to produce the brother than the father.
 
 **That is an argument, not a record.** It is the best explanation the evidence supports, and the tree follows the censuses.
+
+## John O'Neill
+
+ID: John_O_Neill · Born: abt 1877 · Branch: Fallon · Gen: 4 · Region: PA
+Father: Moses O'Neill (Moses_O_Neill) · Mother: Anna McHugh (Anna_McHugh)
+Confidence: probable
+Summary: Three years old in 1880, entered at the same age as his brother Hugh
+
+Vital information:
+- Full Name: John O'Neill
+- Born: about 1877, Pennsylvania
+- Father: Moses O'Neill
+- Mother: Anna McHugh
+
+_Biography not yet written._
+
+## Laura O'Neill
+
+ID: Laura_O_Neill · Born: abt 1872 · Branch: Fallon · Gen: 4 · Region: PA
+Father: Moses O'Neill (Moses_O_Neill) · Mother: Anna McHugh (Anna_McHugh)
+Confidence: probable
+Summary: Married at eighteen, and the consent her marriage needed is what proves her parents
+
+Vital information:
+- Full Name: Laura O'Neill
+- Born: about 1872, Pennsylvania
+- Father: Moses O'Neill
+- Mother: Anna McHugh
+- Spouse: John J. Hall, a stove moulder (m. 6 November 1890, Sharon)
+- Occupation: Dress maker at Sharon in 1890
+
+_Biography not yet written._
 
 ## Margaret Fallon
 
@@ -1235,6 +1321,21 @@ Born in **Ireland about 1860**. She was **ten** in July 1870 in the Kingwood Dis
 
 **Her brothers and sisters, in order:** Bridget about 1858, Mary about 1860, Anne about 1864, John about 1867, **Thomas in 1869**, Michael in September 1871 and Margaret about 1874.
 
+## Mary O'Neill
+
+ID: Mary_O_Neill · Born: abt 1868 · Branch: Fallon · Gen: 4 · Region: PA
+Father: Moses O'Neill (Moses_O_Neill) · Mother: Anna McHugh (Anna_McHugh)
+Confidence: probable
+Summary: Twelve in 1880, and the first of the children born in Pennsylvania
+
+Vital information:
+- Full Name: Mary O'Neill
+- Born: about 1868, Pennsylvania
+- Father: Moses O'Neill
+- Mother: Anna McHugh
+
+_Biography not yet written._
+
 ## Michael Fallon
 
 ID: Michael_Fallon · Born: 1871-09-17 · Branch: Fallon · Gen: 4 · Region: WV
@@ -1253,6 +1354,21 @@ Born on **17 September 1871** in the **Kingwood District of Preston County**, an
 **Those misspellings are worth more than a correct entry would be.** They show how the name sounded to a West Virginia clerk in 1871, and they are a warning about what to search for: Fallon, Follon, Fahlon, Farlen, Faloon.
 
 He was **eight** in 1880 at Reno. He is not in the Kingwood household of July 1870, because he had not been born.
+
+## Mike O'Neill
+
+ID: Mike_O_Neill · Born: abt 1879 · Branch: Fallon · Gen: 4 · Region: PA
+Father: Moses O'Neill (Moses_O_Neill) · Mother: Anna McHugh (Anna_McHugh)
+Confidence: probable
+Summary: The baby of the house in 1880, and nothing after it
+
+Vital information:
+- Full Name: Mike O'Neill
+- Born: about 1879, Pennsylvania
+- Father: Moses O'Neill
+- Mother: Anna McHugh
+
+_Biography not yet written._
 
 ## Thomas Fallon
 
@@ -1308,6 +1424,21 @@ He died at Youngstown on **21 May 1936**, aged sixty-six, and was buried at **Ca
 **He was not from Garrett.** His death certificate gives his birthplace as **Du Bois**, in Clearfield County a hundred miles to the north, and the 1880 census finds him there at eleven, already entered as a **miner**, with three older brothers down the pits beside him and both parents born in **Ireland**.
 
 **And he had a family before Josephine’s.** The 1903 application says only that his first wife died on 16 March 1898. Her name was **Winifred Maloney**, and there were two children: **John Thomas**, born at Du Bois in January 1893, and **Marie**, born there in December 1895. Both outlived him by twenty-five years. When he died, the Somerset paper called him *father of Mrs. E. A. Morin* — that is Marie.
+
+## William O'Neill
+
+ID: William_O_Neill · Born: abt 1871 · Branch: Fallon · Gen: 4 · Region: PA
+Father: Moses O'Neill (Moses_O_Neill) · Mother: Anna McHugh (Anna_McHugh)
+Confidence: probable
+Summary: Nine years old at Sharon in 1880, and not traced since
+
+Vital information:
+- Full Name: William O'Neill
+- Born: about 1871, Pennsylvania
+- Father: Moses O'Neill
+- Mother: Anna McHugh
+
+_Biography not yet written._
 
 ## Charles A. Schrock
 
@@ -2213,7 +2344,7 @@ George B. Martindale was born on 22 March 1839 and married Angeline Cook on 24 J
 ## Philip Frauhiger
 
 ID: Philip_Frauhiger · Born: 1856-05-05 · Died: 1916-07-29 · Branch: Hudkins · Gen: 5 · Direct ancestor: yes · Region: OH → IN
-Father: John Frauhiger (John_Frauhiger) · Mother: Barbara Ann Wife of John Frauhiger (Barbara_Wife_of_John_Frauhiger)
+Father: John Frauhiger (John_Frauhiger) · Mother: Barbara Ann Neuheuser (Barbara_Wife_of_John_Frauhiger)
 Confidence: probable
 Summary: Well-known farmer near the Wells-Adams county line, Indiana
 
@@ -2223,7 +2354,7 @@ Vital information:
 - Died: 29 July 1916, Wells County, Indiana
 - Burial: Apostolic Christian Church Cemetery, Indiana
 - Father: John Frauhiger
-- Mother: Barbara Ann Wife of John Frauhiger
+- Mother: Barbara Ann Neuheuser
 - Spouse: Bertha Meyer
 - Occupation: Farmer
 - Residence: French Township, Adams County, Indiana, in 1870
@@ -2750,15 +2881,17 @@ Solomon Culp farmed in **Olive Township**, Elkhart County, and died there on 14 
 
 **He left a will, and it has not been found.** Twelve days after his death his widow asked the Elkhart Circuit Court to appoint an administrator **with the will annexed** — the form of words used when a will exists but names no executor who will serve. **So a will of Solomon Culp is in the Elkhart County records.** For a man who left sixteen children it is the one document most worth having, and this vault records only one of them.
 
-## Barbara Ann Wife of John Frauhiger
+## Barbara Ann Neuheuser
 
-ID: Barbara_Wife_of_John_Frauhiger · Born: abt 1825 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: Switzerland → OH → IN
+ID: Barbara_Wife_of_John_Frauhiger · Born: abt 1825 · Died: 1905-02-08 · Branch: Hudkins · Gen: 6 · Direct ancestor: yes · Region: Switzerland → OH → IN
 Confidence: probable
-Summary: Widowed in Ohio, remarried in Indiana, and kept her five children with her
+Summary: Widowed in Ohio, remarried in Indiana, kept her five children, and died a widow twice over
 
 Vital information:
-- Full Name: Barbara Ann Wife of John Frauhiger
+- Full Name: Barbara Ann Neuheuser
 - Born: about 1825, Switzerland
+- Died: 8 February 1905, Lancaster Township, Wells County, Indiana
+- Burial: A cemetery at Vera Cruz, Wells County, Indiana, entered by the clerk as “Ne[u]mause”
 - Spouse (1): John Frauhiger
 - Spouse (2): Frederick Roof (m. 23 February 1867, Wells County, Indiana)
 
@@ -2857,7 +2990,7 @@ Vital information:
 - Burial: Shaffer Cemetery, Fulton County, Indiana
 - Father: Henry Hudkins
 - Mother: Mary Isner
-- Spouse: Salome Clem (m. 21 May 1835)
+- Spouse: Salome Clem (m. 11 May 1835; an obituary of 1901 says the 21st)
 
 _Biography not yet written._
 
@@ -2978,7 +3111,7 @@ Vital information:
 - Full Name: John Frauhiger
 - Born: about 1825, Switzerland
 - Died: before 1867-02-18
-- Spouse: Barbara Ann Wife of John Frauhiger
+- Spouse: Barbara Ann Neuheuser
 
 John Frauhiger was thirty-five and born in Switzerland when the census taker reached his house in East Union Township, Wayne County, Ohio, on 19 June 1860. The enumerator wrote the name down as he heard it, *Frowricker*, which is why the household stayed lost for so long.
 
@@ -3015,7 +3148,7 @@ Vital information:
 - Born: 10 December 1815, Virginia
 - Died: 2 June 1901, Kewanna, Fulton County, Indiana
 - Burial: Shaffer Cemetery, Fulton County, Indiana
-- Spouse: Daniel Hudkins (m. 21 May 1835)
+- Spouse: Daniel Hudkins (m. 11 May 1835; an obituary of 1901 says the 21st)
 
 Salome Clem married Daniel Hudkins on 21 May 1835 and was still in western Virginia eleven years later, when their son Archibald was born there in September 1846. The family reached Fulton County, Indiana, after that. She outlived Daniel by sixteen years and died at Kewanna on 2 June 1901, aged eighty-five years, five months and twenty-two days by the Rochester Sentinel’s reckoning.
 
