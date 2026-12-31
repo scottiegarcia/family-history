@@ -1,6 +1,6 @@
 # Garcia Family History: family history as text
 
-Generated 2026-12-30 from the family-history website. 294 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-30 from the family-history website. 300 people, 25 of them living or recent and shown by name only.
 
 Each person's facts, vital information and biography, nearest generation first. Source citations are left out; the website lists each person's sources.
 
@@ -727,6 +727,22 @@ Vital information:
 
 Audrey M Shank was born in Elkhart County on 9 October 1908, the daughter of the farmer Edward C Shank and his wife Esther Schrock. She married Howard H Moyer in 1925 and had four children by him; she married second Verle R Crabb, and it was as Mrs Verl Crabb of Elkhart that her father's 1968 obituary named her. She died at Elkhart on 12 July 1986.
 
+## Bernice Moyer
+
+ID: Bernice_Moyer · Born: aft 1910 · Branch: Moyer · Gen: 3 · Region: IN
+Father: George B. Moyer (George_B_Moyer) · Mother: Clara Loucks (Clara_Loucks)
+Confidence: probable
+Summary: Named in print four times across forty-one years, and never with a date
+
+Vital information:
+- Full Name: Bernice Moyer
+- Born: after 1910, Elkhart County, Indiana
+- Father: George B. Moyer
+- Mother: Clara Loucks
+- Spouse: Dean Holdeman
+
+_Biography not yet written._
+
 ## Cleo Marie Moyer
 
 ID: Cleo_Marie_Moyer · Born: 1903-08-21 · Died: 1983-07-13 · Branch: Moyer · Gen: 3 · Region: IN
@@ -946,17 +962,21 @@ He is the furthest back this line reaches.
 
 ## Julia Padilla
 
-ID: Julia_Padilla_1888 · Born: 1891-04-12 · Branch: Garcia · Gen: 4 · Region: Mexico
+ID: Julia_Padilla_1888 · Born: 1891-04-12 · Died: 1986-03-22 · Branch: Garcia · Gen: 4 · Region: AZ
 Father: Salustino Padilla (Salustino_Padilla) · Mother: Jesus Reynoso (Jesus_Reynoso)
 Confidence: confirmed
-Summary: The sister Jose Reynosa Padilla had, and the likeliest recipient of the 1924 family portrait
+Summary: Ninety-four years from Los Sauces to Superior, and a brother nobody here can name
 
 Vital information:
 - Full Name: Julia Padilla
 - Born: 12 April 1891, Los Sauces, Jalostotitlán, Jalisco, Mexico
+- Immigrated: 1916, from Mexico to Arizona
+- Died: 22 March 1986, Superior, Pinal County, Arizona
 - Father: Salustino Padilla
 - Mother: Jesus Reynoso
 - Spouse: Jose Casillas, son of Elias Casillas, married 27 November 1905 at Jalostotitlán
+- Occupation: Homemaker
+- Faith: St. Francis Catholic Church, Superior
 
 _Biography not yet written._
 
@@ -1289,6 +1309,28 @@ He died at Youngstown on **21 May 1936**, aged sixty-six, and was buried at **Ca
 
 **And he had a family before Josephine’s.** The 1903 application says only that his first wife died on 16 March 1898. Her name was **Winifred Maloney**, and there were two children: **John Thomas**, born at Du Bois in January 1893, and **Marie**, born there in December 1895. Both outlived him by twenty-five years. When he died, the Somerset paper called him *father of Mrs. E. A. Morin* — that is Marie.
 
+## Charles A. Schrock
+
+ID: Charles_A_Schrock · Born: 1892-01-06 · Died: 1966-04-09 · Branch: Moyer · Gen: 4 · Region: IN
+Father: Valentine Schrock (Valentine_Schrock) · Mother: Mary Garber (Mary_Garber)
+Confidence: confirmed
+Summary: A farmer who made maple sugar at Five Points for thirty-five years
+
+Vital information:
+- Full Name: Charles A. Schrock
+- Born: 6 January 1892, Harrison Township, Elkhart County, Indiana
+- Died: 9 April 1966, Elkhart General Hospital, Elkhart, Indiana
+- Burial: West Goshen Cemetery, Elkhart County, Indiana
+- Father: Valentine Schrock
+- Mother: Mary Garber
+- Spouse (1): Agnes Baker, married 1912; she died 1919
+- Spouse (2): Mabel Pletcher, married 1920; she died 21 November 1960
+- Occupation: Farmer, and kept a maple sugar camp at Five Points for thirty-five years
+- Residence: Route 3, Five Points, Goshen, Elkhart County, Indiana, for forty-four years
+- Faith: Olive Mennonite Church, north of Wakarusa
+
+_Biography not yet written._
+
 ## Clara Loucks
 
 ID: Clara_Loucks · Born: 1879-10-06 · Died: 1967-09-15 · Branch: Moyer · Gen: 4 · Direct ancestor: yes · Region: IN
@@ -1393,6 +1435,84 @@ He was ill for a year before he died, on Thursday 1 November 1962, at Elkhart Ge
 **The sixty years have a starting point.** In June 1900 he is nineteen, living at his father’s farm in Olive Township, and already entered as a **carpenter** — with three months of that year unemployed. Sixty years of contracting back from the end of his working life lands on exactly this census.
 
 **And his brother married her sister.** Solomon Moyer, born August 1882, married **Minerva Loucks**, so two daughters of John Loucks married two sons of Daniel F. Moyer.
+
+## Maud M Moyer
+
+ID: Maud_Moyer · Born: 1883-09-21 · Died: 1977-11-18 · Branch: Moyer · Gen: 4 · Region: IN
+Father: Daniel F Moyer (Daniel_F_Moyer) · Mother: Magdalena Culp (Magdalena_Culp)
+Confidence: confirmed
+Summary: The last of the eight, and she died in Maryland at ninety-four
+
+Vital information:
+- Full Name: Maud M Moyer
+- Born: 21 September 1883, Olive Township, Elkhart County, Indiana
+- Died: 18 November 1977, Washington County Hospital, Hagerstown, Maryland
+- Burial: Union Center Cemetery, Elkhart County, Indiana
+- Father: Daniel F Moyer
+- Mother: Magdalena Culp
+- Spouse: John D. Frederick, married 24 December 1903; he died 17 January 1957
+- Residence: 26131 County Road 46, Nappanee, Elkhart County, Indiana
+- Faith: Union Center Church of the Brethren; Women’s Christian Temperance Union and the Ladies Aide
+
+_Biography not yet written._
+
+## Nina M Moyer
+
+ID: Nina_Moyer · Born: 1890-05-30 · Died: 1976-03 · Branch: Moyer · Gen: 4 · Region: IN
+Father: Daniel F Moyer (Daniel_F_Moyer) · Mother: Magdalena Culp (Magdalena_Culp)
+Confidence: confirmed
+Summary: Found dead alone at eighty-five, on a date nobody could fix
+
+Vital information:
+- Full Name: Nina M Moyer
+- Born: 30 May 1890, northeast of Wakarusa, Elkhart County, Indiana
+- Died: March 1976, New Paris, Elkhart County, Indiana
+- Burial: Union Center Cemetery, Elkhart County, Indiana
+- Father: Daniel F Moyer
+- Mother: Magdalena Culp
+- Spouse: Milton Mishler, married 27 October 1917; he died 22 October 1965
+- Residence: County Road 46, New Paris, Elkhart County, Indiana
+- Faith: Union Center Church of the Brethren
+
+_Biography not yet written._
+
+## Sadie Belle Schrock
+
+ID: Sadie_Belle_Schrock · Born: 1884-11-01 · Died: 1967 · Branch: Moyer · Gen: 4 · Region: IN
+Father: Valentine Schrock (Valentine_Schrock) · Mother: Mary Garber (Mary_Garber)
+Confidence: confirmed
+Summary: Widowed at thirty-five with five children, and remarried the same year
+
+Vital information:
+- Full Name: Sadie Belle Schrock
+- Born: 1 November 1884, Goshen, Elkhart County, Indiana
+- Died: 1967
+- Father: Valentine Schrock
+- Mother: Mary Garber
+- Spouse (1): Elmer E. Stealy, married 27 October 1900; dead by January 1920
+- Spouse (2): Nathan N. Drake, married 17 September 1920
+- Residence: St Joseph County, Indiana, in 1920; Dunlap, Elkhart County, by 1966
+
+_Biography not yet written._
+
+## Sarah M Moyer
+
+ID: Sarah_Moyer · Born: 1885-04-09 · Died: 1940-08-02 · Branch: Moyer · Gen: 4 · Region: IN
+Father: Daniel F Moyer (Daniel_F_Moyer) · Mother: Magdalena Culp (Magdalena_Culp)
+Confidence: confirmed
+Summary: The only one of them whose parents are named in print
+
+Vital information:
+- Full Name: Sarah M Moyer
+- Born: 9 April 1885, near Wakarusa, Elkhart County, Indiana
+- Died: 2 August 1940, five miles northeast of Nappanee, Elkhart County, Indiana
+- Burial: Union Center Cemetery, Elkhart County, Indiana
+- Father: Daniel F Moyer
+- Mother: Magdalena Culp
+- Spouse: John W. Anglemyer, married 9 January 1904
+- Faith: Union Center Church of the Brethren
+
+_Biography not yet written._
 
 ## Clara D. Martindale
 
@@ -4575,14 +4695,19 @@ Nothing is known of her but that Marcus Oberholtzer had a wife and that she was 
 
 ## Angelita Villarreal
 
-ID: Angelita_Villarreal · Born: abt 1903 · Branch: Garcia · Region: Mexico
+ID: Angelita_Villarreal · Born: 1903-11-22 · Died: 1977-08-22 · Branch: Garcia · Region: AZ
 Confidence: confirmed
-Summary: Twenty years old and the mother of four when her fourth child was born at Miami, Arizona
+Summary: Widowed at twenty-four with seven children, remarried at twenty-nine, and twelve children living when she died
 
 Vital information:
 - Full Name: Angelita Villarreal
-- Born: about 1903, Sinaloa, Mexico
-- Spouse: Jose Felix
+- Born: 22 November 1903, Rosario, Sinaloa, Mexico
+- Immigrated: 1912, from Mexico to Arizona
+- Died: 22 August 1977, Miami Inspiration Hospital, Miami, Gila County, Arizona
+- Burial: Pinal Cemetery, Central Heights, Gila County, Arizona
+- Spouse (1): Jose Felix
+- Spouse (2): Miguel T. Lopez, married after 27 October 1932; he died 1991
+- Residence: Miami, Gila County, Arizona
 
 _Biography not yet written._
 
@@ -4689,15 +4814,18 @@ _Biography not yet written._
 
 ## Jose Felix
 
-ID: Jose_Felix · Born: abt 1892 · Branch: Garcia · Region: Mexico
+ID: Jose_Felix · Born: 1893-02-16 · Died: 1928-09-27 · Branch: Garcia · Region: AZ
 Confidence: confirmed
-Summary: A Sinaloan who kept a pool hall at Miami, Arizona, and was gone from his family by 1930
+Summary: Kept a pool hall and then a confectionery stand at Miami, and died of pneumonia at thirty-five
 
 Vital information:
 - Full Name: Jose Felix
-- Born: about 1892, Sinaloa, Mexico
+- Born: 16 February 1893, Sinaloa or Durango, Mexico
+- Died: 27 September 1928, Miami, Gila County, Arizona
+- Burial: Pinal Cemetery, Central Heights, Gila County, Arizona
 - Spouse: Angelita Villarreal
-- Occupation: Pool hall proprietor at Miami, Arizona, in 1923
+- Occupation: Pool-hall proprietor at Miami, Arizona, in 1923; a confectionery stand by 1928
+- Residence: Marion Canyon, near Miami, Gila County, Arizona
 
 _Biography not yet written._
 

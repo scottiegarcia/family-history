@@ -1,6 +1,6 @@
 # Garcia Family History: family tree as text
 
-Generated 2026-12-30 from the family-history website. 294 people, 25 of them living or recent and shown by name only.
+Generated 2026-12-30 from the family-history website. 300 people, 25 of them living or recent and shown by name only.
 
 One row per person. A companion file, family-history.md, adds each person's vital information and biography.
 
@@ -70,6 +70,7 @@ How to read it:
 | Thomas_A_Fallon | Thomas A. Fallon | M | 1907-03-07 | 1994-04-26 | Fallon | 3 |  | PA → OH → WA | Thomas_Fallon_1871 | Anna_O_Neill | confirmed | Youngstown steelworker who went west and ended an electrician on the Columbia river power system |
 | William_F_Brice | William F. Brice | M | 1887-11-30 | 1919-12-19 | Fallon | 3 |  | OH |  | Anna_O_Neill | confirmed | Anna O’Neill’s eldest son, a Youngstown steelworker, and the stepson who gave the information on Thomas Fallon’s death certificate |
 | Audrey_M_Shank | Audrey M Shank | F | 1908-10-09 | 1986-07-12 | Moyer | 3 | yes | IN | Edward_C_Shank | Esther_E_Schrock | confirmed | Wakarusa farmer's daughter who married at sixteen and raised four children |
+| Bernice_Moyer | Bernice Moyer | F | aft 1910 |  | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | probable | Named in print four times across forty-one years, and never with a date |
 | Cleo_Marie_Moyer | Cleo Marie Moyer | F | 1903-08-21 | 1983-07-13 | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | confirmed | Eldest of the four children of George B. Moyer and Clara Loucks; Howard's elder sister |
 | Howard_H_Moyer | Howard H Moyer | M | 1907-12-18 | 1993-03-18 | Moyer | 3 | yes | IN | George_B_Moyer | Clara_Loucks | confirmed | Builder at Wakarusa, Indiana, of Moyer & Son Construction |
 | Lowell_W_Moyer | Lowell W. Moyer | M | 1912-09-19 | 1977-11-04 | Moyer | 3 |  | IN | George_B_Moyer | Clara_Loucks | confirmed | A Uniroyal man and a farmer who retired six weeks before he died |
@@ -80,7 +81,7 @@ How to read it:
 | Eduviges_Ledesma | Eduviges Ledesma | F | abt 1904 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | probable | A daughter of Rufino Ledesma and Longina Diaz, alive in 1935, and the only candidate for the fourth sister named in both obituaries |
 | Jesus_F_Ledesma | Jesus F. Ledesma | M | abt 1906 |  | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | The only recorded son of Rufino Ledesma and Longina Diaz, alive at Superior in 1935 and almost certainly dead before his mother |
 | Jose_Reynosa_Padilla | Jose Reynosa Padilla | M | 1889-06-30 | 1924-06-24 | Garcia | 4 | yes | Mexico → AZ | Salustino_Padilla | Jesus_Reynoso | probable | Born in Mexico; his daughter was born in the Ray mining district of Arizona in 1914 |
-| Julia_Padilla_1888 | Julia Padilla | F | 1891-04-12 |  | Garcia | 4 |  | Mexico | Salustino_Padilla | Jesus_Reynoso | confirmed | The sister Jose Reynosa Padilla had, and the likeliest recipient of the 1924 family portrait |
+| Julia_Padilla_1888 | Julia Padilla | F | 1891-04-12 | 1986-03-22 | Garcia | 4 |  | AZ | Salustino_Padilla | Jesus_Reynoso | confirmed | Ninety-four years from Los Sauces to Superior, and a brother nobody here can name |
 | Maclovia_Ledesma | Maclovia Ledesma | F | 1902-09-02 | 1985-10 | Garcia | 4 |  | AZ | Rufino_Ledesma | Longina_Diaz | confirmed | A daughter of Rufino Ledesma and Longina Diaz, born in Arizona and living at Superior into her late sixties |
 | Manuel_Flores_Diaz | Manuel J. Flores Diaz | M | abt 1893 | 1967-09-13 | Garcia | 4 |  | Mexico |  | Rita_Diaz | confirmed | Rita Diaz’s son, a locksmith at Ciudad Juarez, and the proof that her 1910 census answer was wrong |
 | Maria_Escalante | Maria Escalante | F | 1888-12 | 1962 | Garcia | 4 | yes | AZ | Ramon_Escalante | Louisa_Escalante | probable | Born in Arizona in December 1888; mother of Ernesto Escalante Garcia, and later the wife of Felix Chaves |
@@ -96,10 +97,15 @@ How to read it:
 | Michael_Fallon | Michael Fallon | M | 1871-09-17 |  | Fallon | 4 |  | WV | Patrick_Fallon | Anne_Gannon | confirmed | A son of Patrick Fallon and Anne Gannon, and the only one of the seven with a birth record |
 | Thomas_Fallon_1871 | Thomas Fallon | M | abt 1869 | 1912-10-28 | Fallon | 4 | yes | WV → PA → OH | Patrick_Fallon | Anne_Gannon | confirmed | Railroader, born in West Virginia about 1870 to Irish parents; died at Youngstown, Ohio, in 1912 |
 | Thomas_R_O_Leary | Thomas R. O'Leary | M | 1869-08-27 | 1936-05-21 | Fallon | 4 | yes | PA → OH | Thomas_O_Leary_Sr | Hanora_O_Leary | probable | A Garrett, Pennsylvania coal miner who moved his family to Youngstown |
+| Charles_A_Schrock | Charles A. Schrock | M | 1892-01-06 | 1966-04-09 | Moyer | 4 |  | IN | Valentine_Schrock | Mary_Garber | confirmed | A farmer who made maple sugar at Five Points for thirty-five years |
 | Clara_Loucks | Clara Loucks | F | 1879-10-06 | 1967-09-15 | Moyer | 4 | yes | IN | John_Loucks | Mary_Metzler | probable | Of Wakarusa, Elkhart County, Indiana; a Yellow Creek Brethren churchwoman who outlived her husband by five years |
 | Edward_C_Shank | Edward C Shank | M | 1882-09-07 | 1968-05-15 | Moyer | 4 | yes | IN | Augustus_Shank | Minnie_Seitz | probable | Farmer and dairy employee of Harrison Township, Elkhart County |
 | Esther_E_Schrock | Esther E Schrock | F | 1887-01-13 | 1964-09-17 | Moyer | 4 | yes | IN | Valentine_Schrock | Mary_Garber | probable | Of Harrison Township, Elkhart County, Indiana |
 | George_B_Moyer | George B. Moyer | M | 1880-11-21 | 1962-11-01 | Moyer | 4 | yes | IN | Daniel_F_Moyer | Magdalena_Culp | confirmed | Building contractor of Wakarusa, Elkhart County, Indiana |
+| Maud_Moyer | Maud M Moyer | F | 1883-09-21 | 1977-11-18 | Moyer | 4 |  | IN | Daniel_F_Moyer | Magdalena_Culp | confirmed | The last of the eight, and she died in Maryland at ninety-four |
+| Nina_Moyer | Nina M Moyer | F | 1890-05-30 | 1976-03 | Moyer | 4 |  | IN | Daniel_F_Moyer | Magdalena_Culp | confirmed | Found dead alone at eighty-five, on a date nobody could fix |
+| Sadie_Belle_Schrock | Sadie Belle Schrock | F | 1884-11-01 | 1967 | Moyer | 4 |  | IN | Valentine_Schrock | Mary_Garber | confirmed | Widowed at thirty-five with five children, and remarried the same year |
+| Sarah_Moyer | Sarah M Moyer | F | 1885-04-09 | 1940-08-02 | Moyer | 4 |  | IN | Daniel_F_Moyer | Magdalena_Culp | confirmed | The only one of them whose parents are named in print |
 | Clara_D_Martindale | Clara D. Martindale | F | 1878-09-02 | 1952-06-30 | Hudkins | 4 | yes | IN | George_Bean_Martindale | Angeline_Cook | probable | Kept a restaurant at Knox, Indiana, with her husband for many years |
 | Estina_Catherine_Yarger | Estina Catherine Yarger | F | 1887-06-29 | 1974-01-16 | Hudkins | 4 | yes | IN | William_John_Yarger | Sophia_Mae_Schoch | probable | Mother of eleven children born between 1907 and 1930 |
 | John_C_Hudkins_1878 | John C. Hudkins | M | 1878-08-14 | 1950-05-05 | Hudkins | 4 | yes | IN | Archibald_E_Hudkins | Ella_Hudkins | probable | Restaurant owner at Kewanna and then Knox, Indiana |
@@ -284,7 +290,7 @@ How to read it:
 | Rev_Michael_Ziegler | Michael Ziegler | M | 1685-09-04 | 1765-10-29 | Moyer | 10 | yes | Germany → PA |  |  | probable | Preacher at Skippack Mennonite Meeting, weaver and farmer |
 | Sarah_Classen_Van_Sintern | Sarah Classen Van Sintern | F | 1690-01-06 | 1766-04-25 | Moyer | 10 | yes | Netherlands → PA |  |  | probable | Rotterdam-born; the first bride married in the Germantown meeting house |
 | Unknown_Wife_of_Marcus_Oberholtzer | Unknown Wife of Marcus Oberholtzer | F |  |  | Moyer | 10 | yes |  |  |  | uncertain | Wife of Marcus Oberholtzer; her name is not yet established |
-| Angelita_Villarreal | Angelita Villarreal | F | abt 1903 |  | Garcia |  |  | Mexico |  |  | confirmed | Twenty years old and the mother of four when her fourth child was born at Miami, Arizona |
+| Angelita_Villarreal | Angelita Villarreal | F | 1903-11-22 | 1977-08-22 | Garcia |  |  | AZ |  |  | confirmed | Widowed at twenty-four with seven children, remarried at twenty-nine, and twelve children living when she died |
 | Carmen_Rivera | Carmen Rivera | F | abt 1856 |  | Garcia |  |  | Mexico |  |  | probable | Of La Noria de Landavazo, Sonora; mother of Ventura Martinez |
 | Cayetano_Diaz | Cayetano Diaz | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Father of Pedro Diaz; named at the Guanacevi font in 1873 and again in 1884 |
 | Cheryl_Ann_Garcia | Cheryl Ann Garcia | F | (private) | (private) | Garcia |  |  |  |  |  |  |  |
@@ -294,7 +300,7 @@ How to read it:
 | Felix_Chaves | Felix Chaves | M | 1883-05-18 | 1952-10-01 | Garcia |  |  | Mexico |  |  | probable | Of Superior, Arizona; second husband of Maria Escalante and stepfather of Ernesto Escalante Garcia |
 | Filomeno_Martinez | Filomeno Martinez | M | abt 1844 |  | Garcia |  |  | Mexico |  |  | probable | Stock-raiser of La Noria de Landavazo, Sonora; father of Ventura Martinez |
 | Francisco_Padilla | Francisco Padilla | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Paternal grandfather of Jose Reynosa Padilla, named at a Jalostotitlán font in 1889 |
-| Jose_Felix | Jose Felix | M | abt 1892 |  | Garcia |  |  | Mexico |  |  | confirmed | A Sinaloan who kept a pool hall at Miami, Arizona, and was gone from his family by 1930 |
+| Jose_Felix | Jose Felix | M | 1893-02-16 | 1928-09-27 | Garcia |  |  | AZ |  |  | confirmed | Kept a pool hall and then a confectionery stand at Miami, and died of pneumonia at thirty-five |
 | Jose_Marquez | Jose Marquez | M |  |  | Garcia |  |  | Mexico |  |  | probable | Trinidad Peinado’s first husband, known only from her death registration |
 | Juan_Reynoso | Juan Reynoso | M |  |  | Garcia |  |  | Mexico |  |  | confirmed | Maternal grandfather of Jose Reynosa Padilla, and his godfather at the font |
 | Maria_Gutierrez | Maria Gutierrez | F |  |  | Garcia |  |  | Mexico |  |  | confirmed | Paternal grandmother of Jose Reynosa Padilla; the Gutierres of his father's double surname |
